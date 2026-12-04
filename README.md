@@ -34,5 +34,5 @@ Sectiunea 0 e inceputul prospectului, 1-6 sunt sectiunile normale.
 ## Probleme 
 
 - la 3 medicamente linkul PDF era diferit, le-am descarcat manual
-- la aproximativ 2% din prospecte lipseste cel putin o sectiune
-- la aproximativ 2% din prospecte a ramas lista cu reprezentantele din fiecare tara
+- la cateva din prospecte lipseste cel putin o sectiune
+- la cateva din prospecte a ramas lista cu reprezentantele din fiecare tara
