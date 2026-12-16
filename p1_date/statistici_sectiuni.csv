@@ -391,7 +391,7 @@ beromun,ro,False,True,6,[]
 beromun,eng,False,True,6,[]
 vizimpro,ro,False,True,6,[]
 vizimpro,eng,False,True,6,[]
-iressa,ro,False,True,6,[]
+iressa,ro,False,True,5,[2]
 iressa,eng,False,True,6,[]
 eylea,ro,True,True,6,[]
 eylea,eng,True,True,6,[]
@@ -1117,7 +1117,7 @@ uplizna,ro,False,True,6,[]
 uplizna,eng,False,True,6,[]
 piasky,ro,False,True,6,[]
 piasky,eng,False,True,6,[]
-yttriga,ro,False,False,4,"[2, 6]"
+yttriga,ro,False,False,2,"[2, 3, 5, 6]"
 yttriga,eng,False,False,4,"[2, 6]"
 yuvanci,ro,False,True,6,[]
 yuvanci,eng,False,True,6,[]
