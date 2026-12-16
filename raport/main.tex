@@ -1,90 +1,92 @@
-\documentclass[conference]{IEEEtran}
+\pdfoutput=1
+\documentclass[11pt]{article}
 
-\usepackage[utf8]{inputenc}
+% Fara optiunea [review], altfel numele voastre nu apar in PDF
+\usepackage{acl}
+
+\usepackage{times}
+\usepackage{latexsym}
 \usepackage[T1]{fontenc}
-\usepackage{cite}            
-\usepackage{amsmath}
-\usepackage{graphicx}        
-\usepackage{booktabs}      
-\usepackage{url}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
 
 \graphicspath{{figuri/}}
 
+\title{Medical Leaflets -- Are They Really Simple? \\
+\small{Archaeology of Intelligent Machines, 2026}}
+
+\author{Claudia-Mihaela Cazacu \\
+  \texttt{claudia-mihaela.cazacu} \\
+  \texttt{@s.unibuc.ro} \\\And
+  Melysa Sali \\
+  \texttt{melysa.sali} \\
+  \texttt{@s.unibuc.ro} \\\And
+  Mario-Alexandru Neica \\
+  \texttt{mario-alexandru.neica} \\
+  \texttt{@s.unibuc.ro}}
+
 \begin{document}
-
-\title{Medical Leaflets -- Are They Really Simple?}
-
-\author{
-\IEEEauthorblockN{Claudia-Mihaela Cazacu}
-\IEEEauthorblockA{Faculty of Mathematics\\
-and Computer Science\\
-University of Bucharest\\
-Bucharest, Romania\\
-claudia-mihaela.cazacu@s.unibuc.ro}
-\and
-\IEEEauthorblockN{Melysa Sali}
-\IEEEauthorblockA{Faculty of Mathematics\\
-and Computer Science\\
-University of Bucharest\\
-Bucharest, Romania\\
-melysa.sali@s.unibuc.ro}
-\and
-\IEEEauthorblockN{Mario-Alexandru Neica}
-\IEEEauthorblockA{Faculty of Mathematics\\
-and Computer Science\\
-University of Bucharest\\
-Bucharest, Romania\\
-mario-alexandru.neica@s.unibuc.ro}
-}
-
 \maketitle
 
 \begin{abstract}
-% de scris la final
+% OBLIGATORIU. Rezumat scurt al temei si al raportului. Se scrie la final.
 \end{abstract}
 
-% De completat, apoi sterge % din fata celor 3 linii:
-% \begin{IEEEkeywords}
-% medical leaflets, readability, Romanian, translationese, ...
-% \end{IEEEkeywords}
-
+% ================================================================
 \section{Introduction}
-% de scris impreuna
+\label{section:intro}
+% OBLIGATORIU. Trebuie sa contina:
+% - ce problema rezolvam
+% - lista cu bullet points: ce a contribuit fiecare membru
+% - rezumatul abordarii
+% - de ce am ales proiectul
+% - ce cercetari exista pe tema (trimitere la sectiunea Related Work)
+% - fiecare autor: ce a invatat si ce ar vrea sa invete
+%
+% \begin{itemize}
+%   \item \textbf{Claudia-Mihaela Cazacu}: ...
+%   \item \textbf{Melysa Sali}: ...
+%   \item \textbf{Mario-Alexandru Neica}: ...
+% \end{itemize}
 
+% ================================================================
 \section{Related Work}
 \label{sec:related}
 
 \subsection{Medical Leaflets and Corpora}
-Yermakov et al.~\cite{yermakov2021biomedical} explore the generation of biomedical text from medical entities, automatically extracted from EMA package leaflets using NER, and release the resulting dataset, BioLeaflets, containing 1336 English leaflets. They compare the Transformer-based models BART and T5 with an older LSTM-based model, with the Transformer models performing better. However, hallucinations and difficulties with rare medical terminology remain important limitations. The authors identify Section~4 (``Possible side effects'') as the most difficult to generate, which aligns with our finding that this section is the second longest and contains numerous specialized medical terms. This highlights the potential impact of vocabulary complexity and text length on the processing of medical leaflets.
 
-Tiedemann~\cite{tiedemann2012parallel} introduces OPUS, a collection of parallel corpora containing multilingual texts such as legislative and administrative documents, subtitles and software localization. These texts are generally aligned at sentence level, allowing corresponding segments in different languages to be compared. One relevant resource is EMEA, which contains multilingual medical documents from the European Medicines Agency. We constructed our own corpus to work with current medical leaflets, include ATC metadata and extract the leaflets separately from the rest of the EMA documents.
+\citet{yermakov2021biomedical} explore the generation of biomedical text from medical entities, automatically extracted from EMA package leaflets using NER, and release the resulting dataset, BioLeaflets, containing 1336 English leaflets. They compare the Transformer-based models BART and T5 with an older LSTM-based model, with the Transformer models performing better. However, hallucinations and difficulties with rare medical terminology remain important limitations. The authors identify Section~4 (``Possible side effects'') as the most difficult to generate, which aligns with our finding that this section is the second longest and contains numerous specialized medical terms. This highlights the potential impact of vocabulary complexity and text length on the processing of medical leaflets.
+
+\citet{tiedemann2012parallel} introduces OPUS, a collection of parallel corpora containing multilingual texts such as legislative and administrative documents, subtitles and software localization. These texts are generally aligned at sentence level, allowing corresponding segments in different languages to be compared. One relevant resource is EMEA, which contains multilingual medical documents from the European Medicines Agency. We constructed our own corpus to work with current medical leaflets, include ATC metadata and extract the leaflets separately from the rest of the EMA documents.
 
 \subsection{Statistical Methods and Translationese}
 
-Mosteller and Wallace~\cite{mosteller1963inference} investigate the authorship of 12 disputed Federalist Papers, trying to distinguish between Hamilton and Madison. They analyse the frequency of function words and use the Poisson distribution to model how often words occur in text passages. Their Bayesian analysis leads them to conclude that Madison wrote all 12 disputed essays, although the evidence is weaker for some, particularly essay 55. In our research, we use the Poisson distribution to compare word frequencies between sections 2 and 4 of medical leaflets.
+\citet{mosteller1963inference} investigate the authorship of 12 disputed Federalist Papers, trying to distinguish between Hamilton and Madison. They analyse the frequency of function words and use the Poisson distribution to model how often words occur in text passages. Their Bayesian analysis leads them to conclude that Madison wrote all 12 disputed essays, although the evidence is weaker for some, particularly essay 55. In our research, we use the Poisson distribution to compare word frequencies between sections 2 and 4 of medical leaflets.
 % TODO Claudia: o fraza cu cuvintele tale: folositi frecventele si ca sa clasificati texte noi (sectiunea 2 sau 4)
 Unlike their study, we do not use Bayesian inference or the negative binomial distribution, which can account for greater variability when the Poisson assumptions are not suitable.
 
-Baroni and Bernardini~\cite{baroni2006new} analyse original and translated Italian geopolitical articles using Support Vector Machines (SVMs) to identify linguistic differences. They experiment with word forms, lemmas, PoS tags and n-grams, achieving 86.7\% accuracy, outperforming the average performance of human participants. Their findings show that features such as personal pronouns can help distinguish translated texts from original ones. This is relevant to our research, as we also analyse pronoun usage, particularly forms of direct address, in Romanian and English medical leaflets.
+\citet{baroni2006new} analyse original and translated Italian geopolitical articles using Support Vector Machines (SVMs) to identify linguistic differences. They experiment with word forms, lemmas, PoS tags and n-grams, achieving 86.7\% accuracy, outperforming the average performance of human participants. Their findings show that features such as personal pronouns can help distinguish translated texts from original ones. This is relevant to our research, as we also analyse pronoun usage, particularly forms of direct address, in Romanian and English medical leaflets.
 
 \subsection{Complexity and Readability}
-% articolele lui P3
+% articolele despre complexitate
 
 \subsection{Resources for Romanian}
-% articolele lui P2
+% articolele despre resurse pentru romana
 
 % ================================================================
-\section{Dataset}
+\section{Approach}
+\label{section:approach}
+% OBLIGATORIU. Fiecare pas explicat pe intelesul cuiva care nu stie subiectul.
+% Trebuie sa contina: link catre repo, ce unelte software am folosit,
+% cat a durat antrenarea/procesarea, ce modele si arhitecturi, trucuri incercate,
+% evaluarea, tabele si figuri.
+% Link: \url{https://github.com/claudiacazacu/medical-leaflets}
+
+\subsection{Dataset}
 \label{sec:data}
-
-\subsection{Source and Collection}
-% EMA, 02.12.2026, filtrarea 2765 -> 1165
-
-\subsection{Processing and Validation}
-% extragere PDF, impartire pe sectiuni, problema cu cuprinsul, cele 10 excluse
-
-\subsection{Exploratory Data Analysis}
-% lungimi, propozitii, TTR, cuvinte rare, metadate
+% sursa si filtrarea, extragerea din PDF, sectiunile, cele 10 excluse, EDA
 
 % Figura pe o coloana:
 % \begin{figure}[htbp]
@@ -93,20 +95,10 @@ Baroni and Bernardini~\cite{baroni2006new} analyse original and translated Itali
 %   \caption{Section length in words, Romanian vs.\ English.}
 %   \label{fig:section_length}
 % \end{figure}
-% In text: ... (Fig.~\ref{fig:section_length}).
+% In text: ... (Figure~\ref{fig:section_length}).
 
-% Figura lata, peste ambele coloane (pentru grafice cu mai multe panouri):
-% \begin{figure*}[htbp]
-%   \centering
-%   \includegraphics[width=\textwidth]{fig_metadate.png}
-%   \caption{...}
-%   \label{fig:metadata}
-% \end{figure*}
-
-% Tabel (in IEEE, titlul tabelului vine DEASUPRA):
+% Tabel:
 % \begin{table}[htbp]
-%   \caption{Corpus Size After Each Filtering Step}
-%   \label{tab:filtering}
 %   \centering
 %   \begin{tabular}{lr}
 %     \toprule
@@ -115,35 +107,41 @@ Baroni and Bernardini~\cite{baroni2006new} analyse original and translated Itali
 %     ... & ... \\
 %     \bottomrule
 %   \end{tabular}
+%   \caption{Corpus size after each filtering step.}
+%   \label{tab:filtering}
 % \end{table}
 % In text: ... (Table~\ref{tab:filtering}).
 
-% ================================================================
-\section{Methods and Models}
-\label{sec:methods}
-% minim 4 modele in total (toata echipa)
-
 \subsection{Discriminative Words (Poisson)}
+
 \subsection{Translationese}
-\subsection{Classification and Topics}          % P2
-\subsection{Complexity with Language Models}    % P3
 
-% ================================================================
-\section{Evaluation}
+\subsection{Classification and Topics}
+
+\subsection{Complexity with Language Models}
+
+\subsection{Evaluation}
 \label{sec:evaluation}
-% minim 2 metode de evaluare
+% minimum 4 modele, minimum 2 metode de evaluare
+
+\subsection{Results and Discussion}
+\label{sec:results}
 
 % ================================================================
-\section{Results and Discussion}
+\section{Limitations}
+\label{section:limitations}
+% OBLIGATORIU. Limitari concrete, nu doar "am lucrat pe o singura limba".
 
 % ================================================================
-\section{Limitations and Future Work}
+\section{Conclusions and Future Work}
+\label{section:conclusions}
+% OBLIGATORIU, mai informal si sincer:
+% - ce am fi facut altfel si cum se poate imbunatati proiectul
+% - daca ne-a placut si ce am invatat
+% - sugestii pentru proiecte viitoare la curs
 
 % ================================================================
-\section{Conclusions}
-
-% ================================================================
-\bibliographystyle{IEEEtran}
+% Stilul bibliografiei (acl_natbib) e setat deja in acl.sty
 \bibliography{references}
 
 \end{document}
