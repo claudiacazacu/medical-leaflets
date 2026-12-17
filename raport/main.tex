@@ -86,35 +86,45 @@ Unlike their study, we do not use Bayesian inference or the negative binomial di
 
 \subsection{Dataset}
 \label{sec:data}
-% sursa si filtrarea, extragerea din PDF, sectiunile, cele 10 excluse, EDA
+We compiled a corpus using data from the European Medicines Agency (EMA), accessed on 02.12.2026. Starting from 2765 medicines, we applied several filtering steps, excluding entries outside the scope of our study, such as generics, biosimilars, and medicines with extraction issues. This resulted in a final dataset of 1155 medicines authorised for human use (Table~\ref{tab:filtering}).
 
-% Figura pe o coloana:
-% \begin{figure}[htbp]
-%   \centering
-%   \includegraphics[width=\columnwidth]{fig_lungime_sectiuni.png}
-%   \caption{Section length in words, Romanian vs.\ English.}
-%   \label{fig:section_length}
-% \end{figure}
-% In text: ... (Figure~\ref{fig:section_length}).
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{lr}
+    \toprule
+    Step & Medicines \\
+    \midrule
+    EMA table & 2765 \\
+    Human use, authorised & 1569 \\
+    No generics or biosimilars & 1166 \\
+    Vantobra removed & 1165 \\
+    Extraction problems removed & 1155 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Corpus size after each filtering step.}
+  \label{tab:filtering}
+\end{table}
 
-% Tabel:
-% \begin{table}[htbp]
-%   \centering
-%   \begin{tabular}{lr}
-%     \toprule
-%     Step & Medicines \\
-%     \midrule
-%     ... & ... \\
-%     \bottomrule
-%   \end{tabular}
-%   \caption{Corpus size after each filtering step.}
-%   \label{tab:filtering}
-% \end{table}
-% In text: ... (Table~\ref{tab:filtering}).
+We downloaded the corresponding patient leaflets in both Romanian and English and extracted their text from PDF files using PyMuPDF. After removing additional information, such as annexes and healthcare professional sections, we identified and extracted the six standard sections using regular expressions, based on their respective Romanian and English headings. We also adjusted the extraction process to avoid incorrectly identifying section headings from tables of contents.
+
+Out of the 2310 leaflets, 98.4\% contained all six sections. The leaflets had an average length of approximately 2610 words in English and 2730 words in Romanian. Section 2 was the longest, with a median of 711 words in English and 736 in Romanian, followed by Section 4, with 438 and 477 words, respectively (Figure~\ref{fig:section_length}).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{fig_lungime_sectiuni.png}
+  \caption{Section length in words, Romanian vs.\ English.}
+  \label{fig:section_length}
+\end{figure}
 
 \subsection{Discriminative Words (Poisson)}
 
+Since Sections 2 and 4 were the two longest sections, we selected them for further analysis. We compared word frequencies using the Poisson distribution, which assumes that each word occurs at a constant rate within a given section. The dataset was split into training and testing sets, with 20\% of the medicines reserved for testing.
+
+The analysis identified several discriminative words, including \emph{alăptați} and \emph{utilajelor} in Section 2, and \emph{raportând} in Section 4. The median dispersion values were relatively close to the expected Poisson value of 1, ranging from 1.09 to 1.26 across the sections and languages. Classification accuracy reached 1.0 when using all words, while using only the top 20 words resulted in an accuracy of 0.976 for Romanian and 1.0 for English. These results may be partly explained by the standardised headings and recurring expressions used in EMA leaflets.
+
 \subsection{Translationese}
+
+Romanian leaflets contain approximately 4\% more words than their English counterparts for a similar number of sentences. Pronoun usage also shows a notable difference: second-person forms of address occur approximately 38 times more frequently in Romanian leaflets than in general language use, compared to approximately 3.5 times in English. This may suggest the influence of English on Romanian translations. However, since our dataset does not include leaflets originally written in Romanian, we cannot directly distinguish translation-related patterns from other linguistic characteristics, such as the use of polite forms of address. We plan to investigate this further in the next stages of the project.
 
 \subsection{Classification and Topics}
 
