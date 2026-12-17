@@ -57,14 +57,14 @@
 
 \subsection{Medical Leaflets and Corpora}
 
-\citet{yermakov2021biomedical} explore the generation of biomedical text from medical entities, automatically extracted from EMA package leaflets using NER, and release the resulting dataset, BioLeaflets, containing 1336 English leaflets. They compare the Transformer-based models BART and T5 with an older LSTM-based model, with the Transformer models performing better. However, hallucinations and difficulties with rare medical terminology remain important limitations. The authors identify Section~4 (``Possible side effects'') as the most difficult to generate, which aligns with our finding that this section is the second longest and contains numerous specialized medical terms. This highlights the potential impact of vocabulary complexity and text length on the processing of medical leaflets.
+\citet{yermakov2021biomedical} explore the generation of biomedical text from medical entities, automatically extracted from EMA package leaflets using NER, and release the resulting dataset, BioLeaflets, containing 1336 English leaflets. They compare the Transformer-based models BART and T5 with an older LSTM-based model, with the Transformer models performing better. However, hallucinations and difficulties with rare medical terminology remain important limitations. The authors identify Section~4 (``Possible side effects'') as the most difficult to generate, which aligns with our finding that this section is the second longest. This highlights the potential impact of vocabulary complexity and text length on the processing of medical leaflets.
 
 \citet{tiedemann2012parallel} introduces OPUS, a collection of parallel corpora containing multilingual texts such as legislative and administrative documents, subtitles and software localization. These texts are generally aligned at sentence level, allowing corresponding segments in different languages to be compared. One relevant resource is EMEA, which contains multilingual medical documents from the European Medicines Agency. We constructed our own corpus to work with current medical leaflets, include ATC metadata and extract the leaflets separately from the rest of the EMA documents.
 
 \subsection{Statistical Methods and Translationese}
 
 \citet{mosteller1963inference} investigate the authorship of 12 disputed Federalist Papers, trying to distinguish between Hamilton and Madison. They analyse the frequency of function words and use the Poisson distribution to model how often words occur in text passages. Their Bayesian analysis leads them to conclude that Madison wrote all 12 disputed essays, although the evidence is weaker for some, particularly essay 55. In our research, we use the Poisson distribution to compare word frequencies between sections 2 and 4 of medical leaflets.
-% TODO Claudia: o fraza cu cuvintele tale: folositi frecventele si ca sa clasificati texte noi (sectiunea 2 sau 4)
+We also use these frequencies to classify new texts as belonging to Section 2 or Section 4.
 Unlike their study, we do not use Bayesian inference or the negative binomial distribution, which can account for greater variability when the Poisson assumptions are not suitable.
 
 \citet{baroni2006new} analyse original and translated Italian geopolitical articles using Support Vector Machines (SVMs) to identify linguistic differences. They experiment with word forms, lemmas, PoS tags and n-grams, achieving 86.7\% accuracy, outperforming the average performance of human participants. Their findings show that features such as personal pronouns can help distinguish translated texts from original ones. This is relevant to our research, as we also analyse pronoun usage, particularly forms of direct address, in Romanian and English medical leaflets.
@@ -86,7 +86,7 @@ Unlike their study, we do not use Bayesian inference or the negative binomial di
 
 \subsection{Dataset}
 \label{sec:data}
-We compiled a corpus using data from the European Medicines Agency (EMA), accessed on 02.12.2026. Starting from 2765 medicines, we applied several filtering steps, excluding entries outside the scope of our study, such as generics, biosimilars, and medicines with extraction issues. This resulted in a final dataset of 1155 medicines authorised for human use (Table~\ref{tab:filtering}).
+We compiled a corpus using data from the European Medicines Agency (EMA), accessed on 02.12.2026. Starting from 2765 medicines, we applied several filtering steps, excluding entries outside the scope of our study, such as veterinary and non-authorised medicines, generics, and biosimilars, as well as 10 medicines with extraction issues. This resulted in a final dataset of 1155 medicines authorised for human use (Table~\ref{tab:filtering}).
 
 \begin{table}[htbp]
   \centering
@@ -118,13 +118,13 @@ Out of the 2310 leaflets, 98.4\% contained all six sections. The leaflets had an
 
 \subsection{Discriminative Words (Poisson)}
 
-Since Sections 2 and 4 were the two longest sections, we selected them for further analysis. We compared word frequencies using the Poisson distribution, which assumes that each word occurs at a constant rate within a given section. The dataset was split into training and testing sets, with 20\% of the medicines reserved for testing.
+Since Sections 2 and 4 were the two longest sections, we selected them for further analysis. We compared word frequencies using the Poisson distribution, which assumes that each word occurs at a constant rate within a given section. The dataset was split into training and testing sets, with 20\% of the medicines reserved for testing. Based on its word frequencies, each test text was classified as belonging to either Section 2 or Section 4.
 
-The analysis identified several discriminative words, including \emph{alăptați} and \emph{utilajelor} in Section 2, and \emph{raportând} in Section 4. The median dispersion values were relatively close to the expected Poisson value of 1, ranging from 1.09 to 1.26 across the sections and languages. Classification accuracy reached 1.0 when using all words, while using only the top 20 words resulted in an accuracy of 0.976 for Romanian and 1.0 for English. These results may be partly explained by the standardised headings and recurring expressions used in EMA leaflets.
+The analysis identified several discriminative words, including, for Romanian, \emph{alăptați} (`breastfeed') and \emph{utilajelor} (`machinery') in Section 2, and \emph{raportând} (`reporting') in Section 4. The median dispersion values were relatively close to the expected Poisson value of 1, ranging from 1.09 to 1.26 across the sections and languages. Classification accuracy reached 1.0 when using all words, while using only the 20 most discriminative words resulted in an accuracy of 0.976 for Romanian and 1.0 for English. These results may be partly explained by the standardised headings and recurring expressions used in EMA leaflets.
 
 \subsection{Translationese}
 
-Romanian leaflets contain approximately 4\% more words than their English counterparts for a similar number of sentences. Pronoun usage also shows a notable difference: second-person forms of address occur approximately 38 times more frequently in Romanian leaflets than in general language use, compared to approximately 3.5 times in English. This may suggest the influence of English on Romanian translations. However, since our dataset does not include leaflets originally written in Romanian, we cannot directly distinguish translation-related patterns from other linguistic characteristics, such as the use of polite forms of address. We plan to investigate this further in the next stages of the project.
+Romanian leaflets contain approximately 4\% more words than their English counterparts for a similar number of sentences. Pronoun usage also shows a notable difference: second-person forms of address occur approximately 38 times more frequently in Romanian leaflets than in general language use (estimated with the \texttt{wordfreq} library), compared to approximately 3.5 times in English. This may suggest the influence of English on Romanian translations. However, since our dataset does not include leaflets originally written in Romanian, we cannot directly distinguish translation-related patterns from other linguistic characteristics, such as the use of polite forms of address. We plan to investigate this further in the next stages of the project.
 
 \subsection{Classification and Topics}
 
