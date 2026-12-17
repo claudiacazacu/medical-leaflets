@@ -128,19 +128,232 @@ Romanian leaflets contain approximately 4\% more words than their English counte
 
 \subsection{Classification and Topics}
 
+Using a corpus of 1,163 Romanian medical leaflets, from which we obtained 6,939 section texts, we asked which topics occur in these texts and whether they can be grouped according to their content and leaflet sections using topic modelling and clustering methods.
+
+Before applying the experiments, we prepared a clean dataset from the original corpus using the \texttt{baseline.py} preprocessing script. The preparation process consisted of the following steps:
+\begin{enumerate}
+    \item The script read the original \texttt{leaflets.jsonl} file line by line, with each line representing one structured leaflet section.
+    \item It kept only Romanian texts belonging to sections 1--6, excluding English texts and records outside the six standard sections.
+    \item It repaired common character-encoding problems affecting Romanian diacritics.
+    \item It removed numbered section headings from the beginning of the texts, so that the models could not identify a section only from its label.
+    \item It excluded texts containing fewer than ten words, since they provided too little information for the experiments.
+    \item For each remaining text, it stored the document identifier, the section number, and the cleaned text.
+\end{enumerate}
+
+
+\subsubsection{Experiment 1: Topic Modelling with LDA}
+
+Latent Dirichlet Allocation (LDA) is an unsupervised topic modelling method that attempts to discover topics in a collection of texts \citep{blei2003latent}. For simplicity, its operation can be summarized in four steps:
+\begin{enumerate}
+    \item Each document is represented as a collection of the words it contains, without considering their original order.
+    \item The model assumes a fixed number of topics and starts assigning words to these topics.
+    \item It analyses which words tend to occur together and estimates the relationships between words and topics, as well as between topics and documents.
+    \item It repeatedly adjusts these assignments until it obtains stable topic distributions.
+\end{enumerate}
+The resulting topics can be interpreted by examining their most frequent or most strongly associated words.
+
+For our experiment, each text was transformed into a representation based on word frequencies using \texttt{CountVectorizer}. Both individual words and bigrams were considered. Terms appearing in fewer than five texts or in more than 95\% of the texts were removed, as they provided little information for distinguishing between topics. We then applied the LDA model with the number of topics set to 10. After fitting the model, we extracted the most important words for each topic and assigned each text its dominant topic. The resulting topics are presented below.
+
+Table~\ref{tab:lda_topics} shows the most important terms associated with each topic. The topic names in the last column are our interpretations based on these terms; they were not generated automatically by the model.
+
+\begin{table*}[htbp]
+\centering
+\small
+\begin{tabular}{clp{5.2cm}}
+\toprule
+\textbf{Topic} & \textbf{Representative terms} & \textbf{Interpretation} \\
+\midrule
+0 & sau, dacă, dumneavoastră, în, cu, pentru, medicamente & General leaflet language \\
+1 & luați, medicul, dumneavoastră, doză, medicamente & Dosage and administration instructions \\
+2 & sânge, nivelul, durere, pot, din & Blood levels and treatment-related effects \\
+3 & cu, în, este, utilizați, dacă, se & General instructions and descriptions \\
+4 & ml, conține, flacon, mg, soluție & Solutions, containers, and concentration \\
+5 & mg, comprimate, conține, filmate, fiecare & Tablets and composition \\
+6 & utilizat, activă, conține, medicament & Active substance and general use \\
+7 & injector, în, pentru, nu, din & Injectors and administration devices \\
+8 & medicament, după, data, expirare, aruncați & Expiration and disposal instructions \\
+9 & reacții, adverse, frecvente, afecta, pot & Adverse reactions \\
+\bottomrule
+\end{tabular}
+\caption{The main terms associated with the ten LDA topics.}
+\label{tab:lda_topics}
+\end{table*}
+
+Several topics show a relatively clear medical interpretation. Topics 1, 4, 5, 8, and 9 are associated with dosage instructions, solutions and containers, tablets, expiration and disposal, and adverse reactions, respectively. Topics 0 and 3 are less specific because they contain mostly common function words and general leaflet expressions. This suggests that LDA was able to recover several recurring content areas, although not every discovered topic was equally informative.
+
+\subsubsection{Experiment 2: Clustering with TF--IDF and K-Means}
+
+K-Means is an unsupervised clustering method that attempts to divide texts into clusters, or groups, such that texts within the same cluster are as similar as possible. Its operation can be summarized in the following steps:
+\begin{enumerate}
+    \item Texts are converted into numerical representations and the value of $k$, representing the desired number of clusters, is selected.
+    \item A centre is initialized for each cluster.
+    \item Each text is assigned to the closest centre.
+    \item The centres are recalculated based on the texts assigned to each cluster.
+    \item The assignment and recalculation steps are repeated until the cluster centres no longer change significantly.
+\end{enumerate}
+
+For the K-Means experiment, we transformed each text into numerical values using TF--IDF. TF--IDF assigns a value to each word: words that are important for a particular text receive higher values, while words that appear in almost all texts receive lower values. We used both individual words and bigrams and removed terms that appeared very rarely or in almost all texts. We then applied K-Means to divide the texts into six clusters. We compared the resulting clusters with the actual leaflet sections and calculated the silhouette score to evaluate how well the clusters were separated. Finally, we reduced the numerical representation to two dimensions using TruncatedSVD in order to visualize the clusters. The silhouette score was 0.074894, indicating weak separation between the clusters and a substantial overlap between their contents.
+
+Figure~\ref{fig:kmeans_svd} shows the two-dimensional projection of the texts, with colours representing the clusters assigned by K-Means.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{kmeans_svd.png}
+  \caption{Two-dimensional TruncatedSVD projection of the TF--IDF representations, coloured by K-Means cluster.}
+  \label{fig:kmeans_svd}
+\end{figure}
+
+The silhouette score was low, indicating that the clusters were not very well separated geometrically. However, the comparison with the original leaflet sections revealed a different pattern: most clusters were strongly associated with particular sections. This suggests that the clusters captured some section-specific information, even though their numerical representations overlapped substantially in the feature space.
+
+\subsubsection{Experiment 3: BERTopic and UMAP}
+
+BERTopic is another unsupervised topic modelling method \citep{grootendorst2022bertopic}. Unlike LDA, which uses word frequencies directly, BERTopic first represents each text as a numerical embedding that captures aspects of its meaning. Texts with similar meanings should have similar embeddings. The method can be understood in four simple steps:
+\begin{enumerate}
+    \item Each text is converted into an embedding using a multilingual sentence-transformer model.
+    \item UMAP reduces the dimensionality of the embeddings while preserving information about their similarities.
+    \item BERTopic groups texts with similar embeddings into topics.
+    \item The most representative words are extracted for each topic so that the groups can be interpreted.
+\end{enumerate}
+
+For this experiment, we used the \texttt{paraphrase-multilingual-MiniLM-L12-v2} model to create embeddings for the 6,939 Romanian section texts. The embeddings were normalized before being processed by BERTopic. UMAP used 15 neighbouring points and cosine distance. We used a minimum topic size of 30 texts and requested 12 topic labels. The model produced 11 regular topics and one outlier group containing 111 texts. The separate two-dimensional UMAP projection was used only to visualize the resulting topics.
+
+Table~\ref{tab:bertopic_topics} presents the main terms and our interpretation of the topics identified by BERTopic.
+
+\begin{table*}[htbp]
+\centering
+\small
+\begin{tabular}{clp{5.2cm}}
+\toprule
+\textbf{Topic} & \textbf{Representative terms} & \textbf{Interpretation} \\
+\midrule
+0 & mg, comprimate, flacon, ml, injector & Pharmaceutical forms and containers \\
+1 & medicamente, medicului, luați, gravidă, alte medicamente & Medication use and pregnancy \\
+2 & medicină nucleară, radioactiv, procedură, specialist & Nuclear medicine \\
+3 & injector, insulină, stilou injector, diabet, zahăr & Insulin and diabetes \\
+4 & ochiului, reacții adverse, nivelul ochiului & Eye-related adverse reactions \\
+5 & reacții adverse, sânge, durere, frecvente & Adverse reactions \\
+6 & vaccin, expirare, păstra, aruncați & Vaccines and storage \\
+7 & data de expirare, utilizați, păstra & Expiration and storage instructions \\
+8 & luați, doză, mg, pe zi, medicului & Dosage instructions \\
+9 & injecție, vaccin, administra, săptămâni & Injections and vaccination \\
+10 & substanța activă, tratamentul, cancer, utilizează & Active substances and treatment \\
+-1 & outlier documents & Texts not assigned to a regular topic \\
+\bottomrule
+\end{tabular}
+\caption{Topics identified by BERTopic and their representative terms.}
+\label{tab:bertopic_topics}
+\end{table*}
+
+Figure~\ref{fig:bertopic_umap} shows the two-dimensional UMAP projection. Each point represents a section text, and the colour indicates the topic assigned by BERTopic. The topics are more semantically specific than the K-Means clusters in several cases, for example insulin and diabetes, nuclear medicine, eye-related reactions, and dosage. However, some topics remain broad or overlap with related topics, such as adverse reactions and storage instructions.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{bertopic_umap.png}
+  \caption{Two-dimensional UMAP projection of the Romanian medical-leaflet embeddings, coloured by BERTopic topic.}
+  \label{fig:bertopic_umap}
+\end{figure}
+
+Overall, BERTopic produced interpretable topics and identified several medically meaningful subgroups. Compared with LDA, it used semantic embeddings rather than only word frequencies. The presence of outliers and overlapping topics also shows that not every section can be represented by one clear topic.
+
+\subsubsection{Experiment 4: Section Classification}
+
+Unlike the previous experiments, which used unsupervised methods to discover topics and groups, this experiment uses supervised methods to predict the section to which a text belongs. We divided the data into training and test sets. The split was performed at the leaflet level, so that sections from the same leaflet would not appear in both sets. We again used TF--IDF to transform the texts into numerical representations and compared four models: Naive Bayes, Logistic Regression, Linear SVM, and Romanian BERT.
+
+\subsubsection{Naive Bayes}
+
+For Naive Bayes, we used the \texttt{MultinomialNB} model. It is a supervised probabilistic classifier. For each text, the model estimates the probability that it belongs to each possible section and assigns it to the section with the highest probability. On the test set, the model achieved an accuracy of 0.9827 and a macro-F1 score of 0.9828. To obtain a more stable evaluation, we used five-fold cross-validation, which resulted in a mean accuracy of 0.9823 and a mean macro-F1 score of 0.9824. These results show that Naive Bayes performed very well at classifying texts according to their leaflet section.
+
+\subsubsection{Logistic Regression}
+
+For Logistic Regression, we used the \texttt{LogisticRegression} model. It is a supervised classifier that uses the TF--IDF values to estimate the probability that each text belongs to a particular section. The model compares the probabilities for the six sections and assigns the text to the section with the highest score. On the test set, the model achieved an accuracy of 0.9914 and a macro-F1 score of 0.9914. We also used five-fold cross-validation, where the model achieved a mean accuracy of 0.9938 and a mean macro-F1 score of 0.9938. These results show that Logistic Regression performed very well and achieved slightly better results than Naive Bayes.
+
+\subsubsection{Linear SVM}
+
+For SVM, we used the \texttt{LinearSVC} model. It is a supervised classifier that attempts to find boundaries between the six sections, so that texts from the same section are separated as clearly as possible. The model uses the TF--IDF values to compare the texts and determine the section to which each text belongs. On the test set, the model achieved an accuracy of 0.9928 and a macro-F1 score of 0.9928. We also used five-fold cross-validation, where the model achieved a mean accuracy of 0.9954 and a mean macro-F1 score of 0.9954. Among the three completed models, SVM achieved the best results.
+
+\subsubsection{Romanian BERT}
+
+We also tested a Romanian BERT model, \texttt{dumitrescustefan/bert-base-romanian-cased-v1}, for the same section-classification task. The initial experiment was performed as a small balanced pilot on 360 texts, using one epoch on a CPU. In this experiment, the BERT encoder was kept frozen and only the classification head was trained. The model achieved an accuracy of 0.6232 and a macro-F1 score of 0.6068. We did not include these values in the comparison with the other classifiers because this was not a full fine-tuning experiment and it used a smaller dataset and a different training setup. A complete fine-tuning experiment remains future work.
+
 \subsection{Complexity with Language Models}
 
 \subsection{Evaluation}
 \label{sec:evaluation}
-% minimum 4 modele, minimum 2 metode de evaluare
+The classification results are summarized in Table~\ref{tab:classification_results}. The first three models were evaluated on the same test split and with the same five-fold grouped cross-validation procedure. The BERT result is reported separately as a preliminary pilot result.
+
+\begin{table*}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Model} & \textbf{Test accuracy} & \textbf{Test macro-F1} & \textbf{CV accuracy} & \textbf{CV macro-F1} \\
+\midrule
+Naive Bayes & 0.9827 & 0.9828 & 0.9823 & 0.9824 \\
+Logistic Regression & 0.9914 & 0.9914 & 0.9938 & 0.9938 \\
+Linear SVM & 0.9928 & 0.9928 & 0.9954 & 0.9954 \\
+Romanian BERT (pilot) & 0.6232 & 0.6068 & -- & -- \\
+\bottomrule
+\end{tabular}
+\caption{Section-classification results. CV denotes five-fold grouped cross-validation.}
+\label{tab:classification_results}
+\end{table*}
+
+Linear SVM achieved the best results among the three models evaluated under the same conditions, followed by Logistic Regression and Naive Bayes. The Romanian BERT result was considerably lower, but it should not be directly compared with the other models. It was obtained in a smaller balanced pilot containing 360 texts, after one epoch on a CPU, with the BERT encoder frozen and only the classification head trained. Therefore, this result reflects an incomplete fine-tuning experiment rather than the final performance of a fully fine-tuned BERT model.
+
+Figure~\ref{fig:svm_confusion} shows the confusion matrix for the Linear SVM classifier on the test set. The large values on the main diagonal indicate that most texts were assigned to their correct leaflet section, while the few off-diagonal values represent the remaining classification errors.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{linear_svm_confusion_matrix.png}
+  \caption{Confusion matrix for the Linear SVM section classifier.}
+  \label{fig:svm_confusion}
+\end{figure}
+
+\subsection{PoS Tagging and Dependency Parsing}
+
+To evaluate the PoS tagging and dependency parsing tools, we created a gold standard containing 60 Romanian sentences, with 10 sentences selected from each of the six leaflet sections. The sentences were manually checked and corrected. For each word, we verified its part-of-speech tag, while for dependency parsing we checked its relation to the other words and the type of dependency relation. This gold standard was used as the reference for comparing the annotations produced by the automatic tools.
+
+We evaluated three tools that could be run successfully in our environment: spaCy, Stanza, and UDPipe. Each tool received the same sentences from the gold standard and automatically predicted a part-of-speech tag and a dependency structure for each sentence.
+
+For PoS tagging, we measured UPOS accuracy, which is the proportion of words for which the predicted universal part-of-speech tag was correct. For dependency parsing, we used two measures. UAS (Unlabelled Attachment Score) measures whether a word was attached to the correct syntactic head, without considering the type of relation. LAS (Labelled Attachment Score) is stricter: it requires both the correct syntactic head and the correct dependency label.
+
+spaCy obtained a UPOS accuracy of 0.9507, a UAS of 0.9190, and a LAS of 0.8838. These results show that it identified most grammatical categories correctly, while dependency labels were more difficult to predict. Stanza obtained a UPOS accuracy of 1.0000, a UAS of 1.0000, and a LAS of 0.9990, making it the best-performing tool on this gold standard. UDPipe could not be evaluated quantitatively because its tokenization did not align with the manually corrected gold standard, so the resulting token-level comparisons would not have been reliable.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+\textbf{Tool} & \textbf{UPOS} & \textbf{UAS} & \textbf{LAS} \\
+\midrule
+spaCy & 0.9507 & 0.9190 & 0.8838 \\
+Stanza & 1.0000 & 1.0000 & 0.9990 \\
+UDPipe & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\caption{PoS tagging and dependency parsing results. UDPipe was not scored because its tokenization did not align with the gold standard.}
+\label{tab:pos_results}
+\end{table}
+
+
 
 \subsection{Results and Discussion}
 \label{sec:results}
+
+The four experiments provided complementary views of the Romanian medical-leaflet corpus. LDA identified recurring word-based topics, including dosage instructions, tablets, solutions, expiration information, and adverse reactions. However, some topics were less specific and contained mostly common leaflet language. TF--IDF with K-Means produced six clusters that were strongly associated with the original leaflet sections, although the low silhouette score of 0.074894 indicated that the clusters were not well separated in the numerical feature space. BERTopic identified more semantically specific topics, such as insulin and diabetes, nuclear medicine, eye-related reactions, and dosage. It also identified 111 outlier texts and some overlapping topics.
+
+The section-classification experiment showed that the original sections could be predicted with high accuracy from the text alone. Among the models evaluated under the same conditions, Linear SVM obtained the best cross-validation results, with an accuracy of 0.9954 and a macro-F1 score of 0.9954. Logistic Regression followed with a macro-F1 score of 0.9938, while Naive Bayes obtained 0.9824. The preliminary BERT pilot obtained lower scores, but it used a smaller dataset and an incomplete training setup, so it was not directly comparable with the other classifiers. Overall, these experiments show that the corpus contains clear recurring patterns and section-specific information, although some texts and topics remain difficult to separate.
 
 % ================================================================
 \section{Limitations}
 \label{section:limitations}
 % OBLIGATORIU. Limitari concrete, nu doar "am lucrat pe o singura limba".
+
+The PoS and dependency-parsing evaluation was performed on a relatively small gold standard containing 60 sentences. Therefore, the results may not represent the behaviour of the tools on all Romanian medical leaflets. In addition, UDPipe produced a different tokenization from the gold standard, which prevented a reliable automatic comparison. A better alignment procedure would be needed before including UDPipe in the numerical comparison.
+
+The initial plan included evaluating four Romanian NLP tools: spaCy, Stanza, UDPipe, and Trankit. However, Trankit could not be run because of a compatibility issue with the Python 3.12 environment. Therefore, the reported PoS and parsing results are based on the three tools that could be executed successfully: spaCy, Stanza, and UDPipe. Future work should reproduce the experiment in a compatible environment and include Trankit in the comparison.
+
+The classification results also have limitations. The Romanian BERT experiment was only a pilot: it used 360 texts, one CPU training epoch, and a frozen encoder, while only the classification head was trained. Consequently, its score cannot be compared directly with the fully trained TF--IDF classifiers. A complete fine-tuning experiment on the full training set is still needed.
 
 % ================================================================
 \section{Conclusions and Future Work}
