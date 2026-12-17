@@ -1,0 +1,9 @@
+{
+  "model": "dumitrescustefan/bert-base-romanian-cased-v1",
+  "device": "cpu",
+  "epochs": 1,
+  "examples": 360,
+  "mode": "frozen BERT encoder + trained classification head",
+  "accuracy": 0.6231884057971014,
+  "macro_f1": 0.606829152404904
+}

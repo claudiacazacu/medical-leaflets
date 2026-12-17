@@ -1,0 +1,8 @@
+{
+  "documents": 6939,
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "umap_neighbors": 15,
+  "umap_min_dist": 0.1,
+  "topics_including_outlier": 12,
+  "outlier_documents": 111
+}

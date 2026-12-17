@@ -1,0 +1,1275 @@
+# sent_id = 1
+# section = 3
+# text = Utilizați întotdeauna acest medicament exact așa cum v-a spus medicul dumneavoastră sau farmacistul.
+1	Utilizați	utiliza	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+2	întotdeauna	întotdeauna	ADV	Rgp	Degree=Pos	1	advmod	_	_
+3	acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	4	det	_	_
+4	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	1	obj	_	_
+5	exact	exact	ADV	Rgp	Degree=Pos	6	advmod	_	_
+6	așa	așa	ADV	Rgp	Degree=Pos	9	advmod	_	_
+7	cum	cum	ADV	Rw	PronType=Int,Rel	9	advmod	_	_
+8	v-a	v-a	ADP	Spsa	AdpType=Prep|Case=Acc	9	case	_	_
+9	spus	spune	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	1	advcl	_	_
+10	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	9	nsubj	_	_
+11	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	10	nmod	_	_
+12	sau	sau	CCONJ	Ccssp	Polarity=Pos	13	cc	_	_
+13	farmacistul.	farmacistul.	NOUN	Yn	Abbr=Yes	10	conj	_	_
+
+# sent_id = 2
+# section = 3
+# text = Discutați cu medicul dumneavoastră sau cu farmacistul dacă nu sunteți sigur.
+1	Discutați	discuta	VERB	Vmp--pm	Gender=Masc|Number=Plur|VerbForm=Part	0	root	_	_
+2	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	3	case	_	_
+3	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	1	obl	_	_
+4	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	3	nmod	_	_
+5	sau	sau	CCONJ	Ccssp	Polarity=Pos	7	cc	_	_
+6	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	7	case	_	_
+7	farmacistul	farmacist	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	3	conj	_	_
+8	dacă	dacă	SCONJ	Csssp	Polarity=Pos	11	mark	_	_
+9	nu	nu	PART	Qz	Polarity=Neg	11	advmod	_	_
+10	sunteți	fi	AUX	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	11	cop	_	_
+11	sigur.	sigur.	ADV	Yr	Abbr=Yes	1	advcl	_	_
+
+# sent_id = 3
+# section = 3
+# text = Doza recomandată este de o picătură într-un ochi sau în ambii, de două ori pe zi – dimineața și seara.
+1	Doza	doză	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	_
+2	recomandată	recomandat	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	1	amod	_	_
+3	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+4	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+5	o	un	DET	Tifsr	Case=Acc,Nom|Gender=Fem|Number=Sing|PronType=Ind	6	det	_	_
+6	picătură	picătură	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+7	într-un	într-un	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	ochi	ochi	NOUN	Ncm--n	Definite=Ind|Gender=Masc	6	nmod	_	_
+9	sau	sau	CCONJ	Ccssp	Polarity=Pos	11	cc	_	_
+10	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	11	case	_	_
+11	ambii,	ambii	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	6	conj	_	_
+12	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	14	case	_	_
+13	două	doi	NUM	Mcfp-l	Gender=Fem|Number=Plur|NumForm=Word|NumType=Card	14	nummod	_	_
+14	ori	oară	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	11	nmod	_	_
+15	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	14	advmod	_	_
+16	zi	zi	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	15	fixed	_	_
+17	–	–	PUNCT	DASH	_	18	punct	_	_
+18	dimineața	dimineață	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	14	nmod	_	_
+19	și	și	CCONJ	Crssp	Polarity=Pos	20	cc	_	_
+20	seara.	seara.	NOUN	Yn	Abbr=Yes	11	conj	_	_
+
+# sent_id = 4
+# section = 3
+# text = Administrați-vă în acest mod picăturile, dacă medicul nu v-a sfătuit să procedați altfel.
+1	Administrați-vă	Administrați-tu	PRON	Pp2-pa--y-----w	Case=Acc|Number=Plur|Person=2|PronType=Prs|Strength=Weak|Variant=Short	12	nsubj	_	_
+2	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	4	case	_	_
+3	acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	4	det	_	_
+4	mod	mod	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	_
+5	picăturile,	picăturile	NOUN	Ncf--n	Definite=Ind|Gender=Fem	4	nmod	_	_
+6	dacă	dacă	SCONJ	Csssp	Polarity=Pos	10	mark	_	_
+7	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	10	nsubj	_	_
+8	nu	nu	PART	Qz	Polarity=Neg	10	advmod	_	_
+9	v-a	v-	X	X	_	12	obj	_	_
+10	sfătuit	sfătui	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	12	advcl	_	_
+11	să	să	PART	Qs	Mood=Sub	12	mark	_	_
+12	procedați	proceda	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+13	altfel.	altfel.	ADV	Yr	Abbr=Yes	12	advmod	_	_
+
+# sent_id = 5
+# section = 3
+# text = Utilizați Opatanol pentru ambii ochi numai la indicația medicului.
+1	Utilizați	utiliza	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+2	Opatanol	Opatanol	PROPN	Np	_	1	obj	_	_
+3	pentru	pentru	ADP	Spsa	AdpType=Prep|Case=Acc	5	case	_	_
+4	ambii	ambii	NUM	Mlmpr	Case=Acc,Nom|Gender=Masc|Number=Plur|NumType=Card|PronType=Tot	5	nummod	_	_
+5	ochi	ochi	NOUN	Ncm--n	Definite=Ind|Gender=Masc	1	obl	_	_
+6	numai	numai	ADV	Rgp	Degree=Pos	8	advmod	_	_
+7	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	indicația	indicație	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	1	obl	_	_
+9	medicului.	medicului.	NOUN	Yn	Abbr=Yes	8	nmod	_	_
+
+# sent_id = 6
+# section = 3
+# text = Urmați tratamentul atâta timp cât medicul v-a sfătuit să o faceți.
+1	Urmați	urma	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+2	tratamentul	tratament	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	1	obj	_	_
+3	atâta	atât	DET	Di3-sr	Case=Acc,Nom|Number=Sing|Person=3|PronType=Ind	4	det	_	_
+4	timp	timp	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+5	cât	cât	ADV	Rw	PronType=Int,Rel	8	advmod	_	_
+6	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	8	nsubj	_	_
+7	v-a	v-	X	X	_	6	nmod	_	_
+8	sfătuit	sfătui	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	2	acl	_	_
+9	să	să	PART	Qs	Mood=Sub	11	mark	_	_
+10	o	un	PRON	Pp3fsa--------w	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs|Strength=Weak	11	expl	_	_
+11	faceți.	faceți.	NOUN	Yn	Abbr=Yes	8	ccomp	_	_
+
+# sent_id = 7
+# section = 3
+# text = Opatanol trebuie utilizat numai ca picături pentru ochi.
+1	Opatanol	Opatanol	PROPN	Np	_	3	nsubj	_	_
+2	trebuie	trebui	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	utilizat	utiliza	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	2	csubj	_	_
+4	numai	numai	ADV	Rgp	Degree=Pos	6	advmod	_	_
+5	ca	ca	ADV	Rc	_	6	advmod	_	_
+6	picături	picătură	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	3	obl	_	_
+7	pentru	pentru	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	ochi.	ochi.	NOUN	Yn	Abbr=Yes	6	nmod	_	_
+
+# sent_id = 8
+# section = 3
+# text = Cum să utilizați Opatanol (continuare) Cât Opatanol trebuie să vă administrați vezi partea 1 • Luați flaconul de Opatanol și o oglindă.
+1	Cum	cum	ADV	Rw	PronType=Int,Rel	3	advmod	_	_
+2	să	să	PART	Qs	Mood=Sub	3	mark	_	_
+3	utilizați	utiliza	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	8	advcl	_	_
+4	Opatanol	Opatanol	PROPN	Np	_	3	obj	_	_
+5	(continuare)	(continuare)	PUNCT	RPAR	_	8	punct	_	_
+6	Cât	cât	ADV	Rw	PronType=Int,Rel	8	advmod	_	_
+7	Opatanol	Opatanol	PROPN	Np	_	11	nsubj	_	_
+8	trebuie	trebui	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	să	să	PART	Qs	Mood=Sub	11	mark	_	_
+10	vă	tu	PRON	Pp2-pa--------w	Case=Acc|Number=Plur|Person=2|PronType=Prs|Strength=Weak	11	obj	_	_
+11	administrați	administra	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	8	csubj	_	_
+12	vezi	vedea	VERB	Vmip2s	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	11	advcl	_	_
+13	partea	parte	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	12	obj	_	_
+14	1	1	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	13	nummod	_	_
+15	•	•	PUNCT	BULLET	_	16	punct	_	_
+16	Luați	lua	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	8	parataxis	_	_
+17	flaconul	flacon	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	16	obj	_	_
+18	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	19	case	_	_
+19	Opatanol	Opatanol	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	17	nmod	_	_
+20	și	și	CCONJ	Crssp	Polarity=Pos	22	advmod	_	_
+21	o	un	DET	Tifsr	Case=Acc,Nom|Gender=Fem|Number=Sing|PronType=Ind	22	det	_	_
+22	oglindă.	oglindă.	NOUN	Yn	Abbr=Yes	16	nsubj	_	_
+
+# sent_id = 9
+# section = 3
+# text = • După îndepărtarea capacului, în cazul în care colierul de protecție este desprins, îndepărtați-l înainte de a utiliza medicamentul.
+1	•	•	PUNCT	BULLET	_	3	punct	_	_
+2	După	după	ADP	Spsa	AdpType=Prep|Case=Acc	3	case	_	_
+3	îndepărtarea	îndepărtare	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	0	root	_	_
+4	capacului,	capacului	NOUN	Ncf--n	Definite=Ind|Gender=Fem	3	nmod	_	_
+5	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+6	cazul	caz	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	_
+7	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	care	care	PRON	Pw3--r	Case=Acc,Nom|Person=3|PronType=Int,Rel	13	nmod	_	_
+9	colierul	colier	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	13	nsubj	_	_
+10	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	11	case	_	_
+11	protecție	protecție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+12	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+13	desprins,	desprins	NOUN	Ncf--n	Definite=Ind|Gender=Fem	6	acl	_	_
+14	îndepărtați-l	îndepărtați-l	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	fixed	_	_
+15	înainte	înainte	ADV	Rgp	Degree=Pos	18	mark	_	_
+16	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	15	fixed	_	_
+17	a	a	PART	Qn	PartType=Inf	18	mark	_	_
+18	utiliza	utiliza	VERB	Vmnp	Tense=Pres|VerbForm=Inf	13	advcl	_	_
+19	medicamentul.	medicamentul.	NOUN	Yn	Abbr=Yes	18	obj	_	_
+
+# sent_id = 10
+# section = 3
+# text = • Țineți flaconul între degetul mare și cel mijlociu, cu vârful în jos.
+1	•	•	PUNCT	BULLET	_	2	punct	_	_
+2	Țineți	ține	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	flaconul	flacon	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	2	obj	_	_
+4	între	între	ADP	Spsa	AdpType=Prep|Case=Acc	5	case	_	_
+5	degetul	deget	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	2	obl	_	_
+6	mare	mare	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+7	și	și	CCONJ	Crssp	Polarity=Pos	9	cc	_	_
+8	cel	cel	DET	Tdmsr	Case=Acc,Nom|Gender=Masc|Number=Sing|PronType=Dem	9	det	_	_
+9	mijlociu,	mijlociu	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	5	conj	_	_
+10	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	11	case	_	_
+11	vârful	vârf	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	_
+12	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	13	case	_	_
+13	jos.	jos.	NOUN	Yn	Abbr=Yes	11	nmod	_	_
+
+# sent_id = 11
+# section = 4
+# text = Ca toate medicamentele, acest medicament poate provoca reacții adverse, cu toate că nu apar la toate persoanele.
+1	Ca	ca	ADV	Rc	_	3	case	_	_
+2	toate	tot	DET	Di3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Ind	3	det	_	_
+3	medicamentele,	medicamentele	NOUN	Ncf--n	Definite=Ind|Gender=Fem	6	obl	_	_
+4	acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	5	det	_	_
+5	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+6	poate	putea	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	provoca	provoca	VERB	Vmnp	Tense=Pres|VerbForm=Inf	6	ccomp	_	_
+8	reacții	reacție	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	7	obj	_	_
+9	adverse,	adverse	NOUN	Ncf--n	Definite=Ind|Gender=Fem	7	obl	_	_
+10	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	14	mark	_	_
+11	toate	tot	PRON	Pi3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Ind	10	fixed	_	_
+12	că	că	SCONJ	Csssp	Polarity=Pos	10	fixed	_	_
+13	nu	nu	PART	Qz	Polarity=Neg	14	advmod	_	_
+14	apar	apărea	VERB	Vmip3p	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	_
+15	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	17	case	_	_
+16	toate	tot	DET	Di3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Ind	17	det	_	_
+17	persoanele.	persoanele.	NOUN	Yn	Abbr=Yes	14	obl	_	_
+
+# sent_id = 12
+# section = 4
+# text = Toate cele de mai sus pot fi semnele unui accident vascular cerebral.
+1	Toate	tot	PRON	Pi3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Ind	2	det	_	_
+2	cele	acela	PRON	Pd3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Dem	6	nsubj	_	_
+3	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	5	case	_	_
+4	mai	mai	ADV	Rp	_	5	advmod	_	_
+5	sus	sus	ADV	Rgp	Degree=Pos	2	advmod	_	_
+6	pot	putea	VERB	Vmip3p	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	fi	fi	AUX	Vanp	Tense=Pres|VerbForm=Inf	8	cop	_	_
+8	semnele	semn	NOUN	Ncfpry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Plur	6	obj	_	_
+9	unui	un	DET	Timso	Case=Dat,Gen|Gender=Masc|Number=Sing|PronType=Ind	10	det	_	_
+10	accident	accident	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+11	vascular	vascular	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+12	cerebral.	cerebral.	PRON	Yp	Abbr=Yes	10	nmod	_	_
+
+# sent_id = 13
+# section = 4
+# text = Accidentul vascular cerebral este o reacție adversă mai puțin frecventă a Efient la pacienții care nu au avut niciodată un accident vascular cerebral sau un accident ischemic tranzitor (AIT).
+1	Accidentul	accident	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+2	vascular	vascular	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	1	amod	_	_
+3	cerebral	cerebral	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	1	amod	_	_
+4	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	o	un	DET	Tifsr	Case=Acc,Nom|Gender=Fem|Number=Sing|PronType=Ind	6	det	_	_
+6	reacție	reacție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+7	adversă	advers	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+8	mai	mai	ADV	Rp	_	9	advmod	_	_
+9	puțin	puțin	ADV	Rgp	Degree=Pos	10	advmod	_	_
+10	frecventă	frecvent	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+11	a	avea	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	12	det	_	_
+12	Efient	Efienta	PROPN	Np	_	6	nmod	_	_
+13	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	14	case	_	_
+14	pacienții	pacient	NOUN	Ncmpry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Plur	6	nmod	_	_
+15	care	care	PRON	Pw3--r	Case=Acc,Nom|Person=3|PronType=Int,Rel	18	nsubj	_	_
+16	nu	nu	PART	Qz	Polarity=Neg	18	advmod	_	_
+17	au	avea	AUX	Va--3p	Number=Plur|Person=3	18	aux	_	_
+18	avut	avea	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	14	acl	_	_
+19	niciodată	niciodată	ADV	Rz	PronType=Neg	18	advmod	_	_
+20	un	un	DET	Timsr	Case=Acc,Nom|Gender=Masc|Number=Sing|PronType=Ind	21	det	_	_
+21	accident	accident	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	18	obj	_	_
+22	vascular	vascular	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+23	cerebral	cerebral	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+24	sau	sau	CCONJ	Ccssp	Polarity=Pos	26	cc	_	_
+25	un	un	DET	Timsr	Case=Acc,Nom|Gender=Masc|Number=Sing|PronType=Ind	26	det	_	_
+26	accident	accident	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	21	conj	_	_
+27	ischemic	ischemic	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+28	tranzitor	tranzitoriu	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+29	(AIT).	(AIT).	PROPN	Np	_	6	nmod	_	_
+
+# sent_id = 14
+# section = 4
+# text = De asemeni, contactați imediat medicul dumneavoastră dacă observați oricare dintre următoarele: • Febră, vânătăi sub piele care pot apare ca vânătăi roșii punctiforme, cu sau fără oboseală extremă inexplicabilă, confuzie, colorația galbenă a ochilor (icter) (vezi pct.
+1	De	de	ADP	Spsa	AdpType=Prep|Case=Acc	2	case	_	_
+2	asemeni,	asemeni,	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+3	contactați	contact	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+4	imediat	imediat	ADV	Rgp	Degree=Pos	3	advmod	_	_
+5	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	3	obj	_	_
+6	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	5	nmod	_	_
+7	dacă	dacă	SCONJ	Csssp	Polarity=Pos	8	mark	_	_
+8	observați	observa	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	advcl	_	_
+9	oricare	oricare	PRON	Pi3--r	Case=Acc,Nom|Person=3|PronType=Ind	8	obj	_	_
+10	dintre	dintre	ADP	Spsa	AdpType=Prep|Case=Acc	14	case	_	_
+11	următoarele:	următoarele:	PUNCT	COLON	_	14	punct	_	_
+12	•	•	PUNCT	BULLET	_	14	punct	_	_
+13	Febră,	Febră	PROPN	Np	_	14	nsubj	_	_
+14	vânătăi	vânătăi	VERB	Vmis3s	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	nmod	_	_
+15	sub	sub	ADP	Spsa	AdpType=Prep|Case=Acc	16	case	_	_
+16	piele	piele	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	14	obl	_	_
+17	care	care	PRON	Pw3--r	Case=Acc,Nom|Person=3|PronType=Int,Rel	18	nsubj	_	_
+18	pot	putea	VERB	Vmip3p	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	ccomp	_	_
+19	apare	apărea	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	advcl	_	_
+20	ca	ca	ADV	Rc	_	23	advmod	_	_
+21	vânătăi	vânătaie	DET	Ds2mp-s	Gender=Masc|Number=Plur|Number[psor]=Sing|Person=2|Poss=Yes|PronType=Prs	23	det	_	_
+22	roșii	roșu	ADJ	Afp-p-n	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+23	punctiforme,	punctiforme	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	19	obl	_	_
+24	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	27	case	_	_
+25	sau	sau	CCONJ	Ccssp	Polarity=Pos	27	cc	_	_
+26	fără	fără	ADP	Spsa	AdpType=Prep|Case=Acc	27	case	_	_
+27	oboseală	oboseală	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	23	nmod	_	_
+28	extremă	extrem	ADJ	Afsfsrn	Case=Acc,Nom|Definite=Ind|Degree=Sup|Gender=Fem|Number=Sing	27	amod	_	_
+29	inexplicabilă,	inexplicabilă	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	27	nmod	_	_
+30	confuzie,	confuzie	NOUN	Ncf--n	Definite=Ind|Gender=Fem	27	nmod	_	_
+31	colorația	colorație	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	30	nmod	_	_
+32	galbenă	galben	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	31	amod	_	_
+33	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	34	det	_	_
+34	ochilor	ochi	NOUN	Ncmpoy	Case=Dat,Gen|Definite=Def|Gender=Masc|Number=Plur	31	nmod	_	_
+35	(icter)	(icter)	PUNCT	RPAR	_	19	punct	_	_
+36	(vezi	(vedea	VERB	Vmip2s	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	18	ccomp	_	_
+37	pct.	pct.	NOUN	Yn	Abbr=Yes	14	nsubj	_	_
+
+# sent_id = 15
+# section = 4
+# text = 2 “Ce trebuie să știți înainte să luați Efient”).
+1	2	2	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	3	parataxis	_	_
+2	“Ce	“Ce	NUM	Mc-p-l	Number=Plur|NumForm=Word|NumType=Card	5	nsubj	_	_
+3	trebuie	trebui	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	să	să	PART	Qs	Mood=Sub	5	mark	_	_
+5	știți	ști	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	csubj	_	_
+6	înainte	înainte	ADV	Rgp	Degree=Pos	8	mark	_	_
+7	să	să	PART	Qs	Mood=Sub	6	fixed	_	_
+8	luați	lua	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	5	obj	_	_
+9	Efient”).	Efient”).	PROPN	Np	_	8	obj	_	_
+
+# sent_id = 16
+# section = 4
+# text = • Erupție trecătoare pe piele, mâncărime, față umflată, buze/limbă umflate, sau scurtarea respirației.
+1	•	•	PUNCT	BULLET	_	2	punct	_	_
+2	Erupție	erupție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+3	trecătoare	trecător	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+4	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	5	case	_	_
+5	piele,	piele	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	mâncărime,	mâncărime	NOUN	Ncf--n	Definite=Ind|Gender=Fem	5	nmod	_	_
+7	față	față	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+8	umflată,	umflată	NOUN	Ncf--n	Definite=Ind|Gender=Fem	7	fixed	_	_
+9	buze/limbă	buze/limb	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	fixed	_	_
+10	umflate,	umflate	NOUN	Ncf--n	Definite=Ind|Gender=Fem	7	fixed	_	_
+11	sau	sau	CCONJ	Ccssp	Polarity=Pos	12	cc	_	_
+12	scurtarea	scurtare	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	7	conj	_	_
+13	respirației.	respirației.	NOUN	Yn	Abbr=Yes	12	nmod	_	_
+
+# sent_id = 17
+# section = 4
+# text = Acestea pot fi semne ale unei reacții alergice severe (vezi pct.
+1	Acestea	acesta	PRON	Pd3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Dem	2	nsubj	_	_
+2	pot	putea	VERB	Vmip3p	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	fi	fi	AUX	Vanp	Tense=Pres|VerbForm=Inf	4	cop	_	_
+4	semne	semn	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	2	ccomp	_	_
+5	ale	al	DET	Tsfp	Gender=Fem|Number=Plur|Poss=Yes|PronType=Prs	7	det	_	_
+6	unei	un	DET	Tifso	Case=Dat,Gen|Gender=Fem|Number=Sing|PronType=Ind	7	det	_	_
+7	reacții	reacție	NOUN	Ncfson	Case=Dat,Gen|Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+8	alergice	alergic	ADJ	Afpfson	Case=Dat,Gen|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+9	severe	sever	ADJ	Afpfson	Case=Dat,Gen|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+10	(vezi	(vedea	VERB	Vmip2s	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+11	pct.	pct.	NOUN	Yn	Abbr=Yes	10	obj	_	_
+
+# sent_id = 18
+# section = 4
+# text = 2 “Ce trebuie să știți înainte să luați Efient”).
+1	2	2	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	3	parataxis	_	_
+2	“Ce	“Ce	NUM	Mc-p-l	Number=Plur|NumForm=Word|NumType=Card	5	nsubj	_	_
+3	trebuie	trebui	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	să	să	PART	Qs	Mood=Sub	5	mark	_	_
+5	știți	ști	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	csubj	_	_
+6	înainte	înainte	ADV	Rgp	Degree=Pos	8	mark	_	_
+7	să	să	PART	Qs	Mood=Sub	6	fixed	_	_
+8	luați	lua	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	5	obj	_	_
+9	Efient”).	Efient”).	PROPN	Np	_	8	obj	_	_
+
+# sent_id = 19
+# section = 4
+# text = Anunțați cât mai repede medicul dumneavoastră dacă observați oricare dintre următoarele: • Sânge în urină, • Sângerări de la nivelul rectului, sânge în fecale sau fecale de culoare neagră, • Sângerare ce nu poate fi oprită, de exemplu în urma unei tăieturi.
+1	Anunțați	anunța	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+2	cât	cât	ADV	Rw	PronType=Int,Rel	4	advmod	_	_
+3	mai	mai	ADV	Rp	_	4	advmod	_	_
+4	repede	repede	ADV	Rgp	Degree=Pos	1	advmod	_	_
+5	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	1	obj	_	_
+6	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	5	nmod	_	_
+7	dacă	dacă	SCONJ	Csssp	Polarity=Pos	8	mark	_	_
+8	observați	observa	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	1	advcl	_	_
+9	oricare	oricare	PRON	Pi3--r	Case=Acc,Nom|Person=3|PronType=Ind	8	obj	_	_
+10	dintre	dintre	ADP	Spsa	AdpType=Prep|Case=Acc	13	case	_	_
+11	următoarele:	următoarele:	PUNCT	COLON	_	13	punct	_	_
+12	•	•	PUNCT	BULLET	_	13	punct	_	_
+13	Sânge	sânge	PROPN	Np	_	9	nmod	_	_
+14	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	15	case	_	_
+15	urină,	urină	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	22	obl	_	_
+16	•	•	PUNCT	BULLET	_	15	punct	_	_
+17	Sângerări	Sângerare	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	22	nsubj	_	_
+18	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	20	case	_	_
+19	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	18	fixed	_	_
+20	nivelul	nivel	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	17	nmod	_	_
+21	rectului,	rectului	NOUN	Ncf--n	Definite=Ind|Gender=Fem	20	nmod	_	_
+22	sânge	sânge	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	acl	_	_
+23	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	24	case	_	_
+24	fecale	fecală	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	22	obl	_	_
+25	sau	sau	CCONJ	Ccssp	Polarity=Pos	26	cc	_	_
+26	fecale	fecală	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	24	conj	_	_
+27	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	28	case	_	_
+28	culoare	culoare	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	26	nmod	_	_
+29	neagră,	neagră	NOUN	Ncf--n	Definite=Ind|Gender=Fem	22	xcomp	_	_
+30	•	•	PUNCT	BULLET	_	31	punct	_	_
+31	Sângerare	sângerare	PROPN	Np	_	22	obl	_	_
+32	ce	ce	PRON	Pw3--r	Case=Acc,Nom|Person=3|PronType=Int,Rel	34	nsubj	_	_
+33	nu	nu	PART	Qz	Polarity=Neg	34	advmod	_	_
+34	poate	putea	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	acl	_	_
+35	fi	fi	AUX	Vanp	Tense=Pres|VerbForm=Inf	36	cop	_	_
+36	oprită,	oprită	NOUN	Ncf--n	Definite=Ind|Gender=Fem	34	obj	_	_
+37	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	36	advmod	_	_
+38	exemplu	exemplu	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	37	fixed	_	_
+39	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	42	case	_	_
+40	urma	urmă	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	39	fixed	_	_
+41	unei	un	DET	Tifso	Case=Dat,Gen|Gender=Fem|Number=Sing|PronType=Ind	42	det	_	_
+42	tăieturi.	tăieturi.	NOUN	Yn	Abbr=Yes	36	nmod	_	_
+
+# sent_id = 20
+# section = 4
+# text = Toate cele de mai sus pot fi semne de sângerare, cea mai frecventă reacție adversă a Efient.
+1	Toate	tot	PRON	Pi3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Ind	2	det	_	_
+2	cele	acela	PRON	Pd3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Dem	6	nsubj	_	_
+3	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	5	case	_	_
+4	mai	mai	ADV	Rp	_	5	advmod	_	_
+5	sus	sus	ADV	Rgp	Degree=Pos	2	advmod	_	_
+6	pot	putea	VERB	Vmip3p	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	fi	fi	AUX	Vanp	Tense=Pres|VerbForm=Inf	8	cop	_	_
+8	semne	semne	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	6	obj	_	_
+9	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	10	case	_	_
+10	sângerare,	sângerare	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+11	cea	cel	DET	Tdfsr	Case=Acc,Nom|Gender=Fem|Number=Sing|PronType=Dem	13	det	_	_
+12	mai	mai	ADV	Rp	_	13	advmod	_	_
+13	frecventă	frecvent	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+14	reacție	reacție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+15	adversă	advers	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+16	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	17	det	_	_
+17	Efient.	Efient.	NOUN	Yn	Abbr=Yes	14	nmod	_	_
+
+# sent_id = 21
+# section = 2
+# text = Nu luați Emtriva • Dacă sunteți alergic la emtricitabină sau la oricare dintre celelalte componente ale acestui medicament (enumerate la pct.
+1	Nu	nu	PART	Qz	Polarity=Neg	2	advmod	_	_
+2	luați	lua	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+3	Emtriva	Emtrivă	PROPN	Np	_	2	obj	_	_
+4	•	•	PUNCT	BULLET	_	2	punct	_	_
+5	Dacă	dacă	SCONJ	Csssp	Polarity=Pos	7	mark	_	_
+6	sunteți	fi	AUX	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	7	cop	_	_
+7	alergic	alergic	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	advcl	_	_
+8	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	9	case	_	_
+9	emtricitabină	emtricitabină	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+10	sau	sau	CCONJ	Ccssp	Polarity=Pos	12	cc	_	_
+11	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	12	case	_	_
+12	oricare	oricare	PRON	Pi3--r	Case=Acc,Nom|Person=3|PronType=Ind	7	conj	_	_
+13	dintre	dintre	ADP	Spsa	AdpType=Prep|Case=Acc	15	case	_	_
+14	celelalte	celălalt	DET	Dd3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Dem	15	det	_	_
+15	componente	componente	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	12	nmod	_	_
+16	ale	al	DET	Tsfp	Gender=Fem|Number=Plur|Poss=Yes|PronType=Prs	18	det	_	_
+17	acestui	acest	DET	Dd3mso---e	Case=Dat,Gen|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	18	det	_	_
+18	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	_
+19	(enumerate	(enumera	VERB	Vmp--pf	Gender=Fem|Number=Plur|VerbForm=Part	15	acl	_	_
+20	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	21	case	_	_
+21	pct.	pct.	NOUN	Yn	Abbr=Yes	19	obl	_	_
+
+# sent_id = 22
+# section = 2
+# text =  Dacă acest lucru este valabil în cazul dumneavoastră, spuneți imediat medicului dumneavoastră.
+1			PROPN	Np	_	10	parataxis	_	_
+2	Dacă	dacă	SCONJ	Csssp	Polarity=Pos	6	mark	_	_
+3	acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	4	det	_	_
+4	lucru	lucru	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+6	valabil	valabil	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	advcl	_	_
+7	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	cazul	caz	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	10	obl	_	_
+9	dumneavoastră,	dumneavoastră	NOUN	Ncf--n	Definite=Ind|Gender=Fem	10	nsubj	_	_
+10	spuneți	spune	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	imediat	imediat	ADV	Rgp	Degree=Pos	10	advmod	_	_
+12	medicului	medic	NOUN	Ncmsoy	Case=Dat,Gen|Definite=Def|Gender=Masc|Number=Sing	10	iobj	_	_
+13	dumneavoastră.	dumneavoastră.	PRON	Yp	Abbr=Yes	12	nmod	_	_
+
+# sent_id = 23
+# section = 2
+# text = Atenționări și precauții • Spuneți medicului dumneavoastră dacă ați suferit de boli de rinichi sau dacă analizele au indicat că aveți probleme cu rinichii.
+1	Atenționări	atenționare	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	5	parataxis	_	_
+2	și	și	CCONJ	Crssp	Polarity=Pos	3	cc	_	_
+3	precauții	precauție	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	1	conj	_	_
+4	•	•	PUNCT	BULLET	_	1	punct	_	_
+5	Spuneți	spune	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	medicului	medic	NOUN	Ncmsoy	Case=Dat,Gen|Definite=Def|Gender=Masc|Number=Sing	5	iobj	_	_
+7	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	6	nmod	_	_
+8	dacă	dacă	SCONJ	Csssp	Polarity=Pos	10	mark	_	_
+9	ați	avea	AUX	Va--2p	Number=Plur|Person=2	10	aux	_	_
+10	suferit	suferi	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	5	ccomp	_	_
+11	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	12	case	_	_
+12	boli	boală	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	10	nmod:pmod	_	_
+13	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	14	case	_	_
+14	rinichi	rinichi	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+15	sau	sau	CCONJ	Ccssp	Polarity=Pos	19	cc	_	_
+16	dacă	dacă	SCONJ	Csssp	Polarity=Pos	19	mark	_	_
+17	analizele	analiză	NOUN	Ncfpry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Plur	19	nsubj	_	_
+18	au	avea	AUX	Va--3p	Number=Plur|Person=3	19	aux	_	_
+19	indicat	indica	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	10	conj	_	_
+20	că	că	SCONJ	Csssp	Polarity=Pos	21	mark	_	_
+21	aveți	avea	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	19	ccomp	_	_
+22	probleme	problemă	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	21	obj	_	_
+23	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	24	case	_	_
+24	rinichii.	rinichii.	NOUN	Yn	Abbr=Yes	22	nmod	_	_
+
+# sent_id = 24
+# section = 2
+# text = Înainte de începerea tratamentului, medicul dumneavoastră vă poate solicita analize de sânge pentru evaluarea funcției rinichilor și vă poate recomanda să luați capsulele mai rar sau vă poate prescrie Emtriva soluție orală.
+1	Înainte	înainte	ADV	Rgp	Degree=Pos	3	case	_	_
+2	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	1	fixed	_	_
+3	începerea	începere	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	8	obl	_	_
+4	tratamentului,	tratamentului	NOUN	Ncf--n	Definite=Ind|Gender=Fem	3	nmod	_	_
+5	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	8	nsubj	_	_
+6	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	5	nmod	_	_
+7	vă	tu	PRON	Pp2-pa--------w	Case=Acc|Number=Plur|Person=2|PronType=Prs|Strength=Weak	9	iobj	_	_
+8	poate	putea	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	solicita	solicita	VERB	Vmnp	Tense=Pres|VerbForm=Inf	8	ccomp	_	_
+10	analize	analiză	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	9	obj	_	_
+11	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	12	case	_	_
+12	sânge	sânge	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	_
+13	pentru	pentru	ADP	Spsa	AdpType=Prep|Case=Acc	14	case	_	_
+14	evaluarea	evaluare	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	_
+15	funcției	funcție	NOUN	Ncfsoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Sing	14	nmod	_	_
+16	rinichilor	rinichi	NOUN	Ncmpoy	Case=Dat,Gen|Definite=Def|Gender=Masc|Number=Plur	15	nmod	_	_
+17	și	și	CCONJ	Crssp	Polarity=Pos	19	cc	_	_
+18	vă	tu	PRON	Pp2-pa--------w	Case=Acc|Number=Plur|Person=2|PronType=Prs|Strength=Weak	20	iobj	_	_
+19	poate	putea	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	_
+20	recomanda	recomanda	VERB	Vmnp	Tense=Pres|VerbForm=Inf	19	ccomp	_	_
+21	să	să	PART	Qs	Mood=Sub	22	mark	_	_
+22	luați	lua	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	20	ccomp	_	_
+23	capsulele	capsulă	NOUN	Ncfpry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Plur	22	obj	_	_
+24	mai	mai	ADV	Rp	_	25	advmod	_	_
+25	rar	rar	ADV	Rgp	Degree=Pos	22	advmod	_	_
+26	sau	sau	CCONJ	Ccssp	Polarity=Pos	28	cc	_	_
+27	vă	tu	PRON	Pp2-pa--------w	Case=Acc|Number=Plur|Person=2|PronType=Prs|Strength=Weak	29	obj	_	_
+28	poate	putea	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	_
+29	prescrie	prescrie	VERB	Vmnp	Tense=Pres|VerbForm=Inf	28	ccomp	_	_
+30	Emtriva	Emtriva	ADP	Spsg	AdpType=Prep|Case=Gen	31	case	_	_
+31	soluție	soluție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	29	obl	_	_
+32	orală.	orală.	PUNCT	PERIOD	_	8	punct	_	_
+
+# sent_id = 25
+# section = 2
+# text = De asemenea, medicul dumneavoastră poate solicita analize de sânge pe durata tratamentului, pentru a vă monitoriza rinichii.
+1	De	de	ADP	Spsa	AdpType=Prep|Case=Acc	2	case	_	_
+2	asemenea,	asemenea	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+3	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	_
+4	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	3	nmod	_	_
+5	poate	putea	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	solicita	solicita	VERB	Vmnp	Tense=Pres|VerbForm=Inf	5	ccomp	_	_
+7	analize	analiză	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	6	obj	_	_
+8	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	9	case	_	_
+9	sânge	sânge	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	_
+10	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	11	case	_	_
+11	durata	durată	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	6	obl	_	_
+12	tratamentului,	tratamentului	NOUN	Ncf--n	Definite=Ind|Gender=Fem	11	nmod	_	_
+13	pentru	pentru	ADP	Spsa	AdpType=Prep|Case=Acc	16	mark	_	_
+14	a	a	PART	Qn	PartType=Inf	16	mark	_	_
+15	vă	tu	PRON	Pp2-pa--------w	Case=Acc|Number=Plur|Person=2|PronType=Prs|Strength=Weak	16	obj	_	_
+16	monitoriza	monitoriza	VERB	Vmnp	Tense=Pres|VerbForm=Inf	6	advcl	_	_
+17	rinichii.	rinichii.	NOUN	Yn	Abbr=Yes	16	iobj	_	_
+
+# sent_id = 26
+# section = 2
+# text = • Discutați cu medicul dumneavoastră dacă aveți vârsta peste 65 ani.
+1	•	•	PUNCT	BULLET	_	2	punct	_	_
+2	Discutați	discuta	VERB	Vmp--pm	Gender=Masc|Number=Plur|VerbForm=Part	0	root	_	_
+3	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	4	case	_	_
+4	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	2	obl	_	_
+5	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	4	nmod	_	_
+6	dacă	dacă	SCONJ	Csssp	Polarity=Pos	7	mark	_	_
+7	aveți	avea	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+8	vârsta	vârsta	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	7	obj	_	_
+9	peste	peste	ADP	Spsa	AdpType=Prep|Case=Acc	10	case	_	_
+10	65	65	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	11	nummod	_	_
+11	ani.	ani.	NOUN	Yn	Abbr=Yes	7	obl	_	_
+
+# sent_id = 27
+# section = 2
+# text = Emtriva nu a fost studiată la pacienții cu vârsta peste 65 ani.
+1	Emtriva	Emtriva	PROPN	Np	_	5	nsubj:pass	_	_
+2	nu	nu	PART	Qz	Polarity=Neg	5	advmod	_	_
+3	a	avea	AUX	Va--3s	Number=Sing|Person=3	5	aux	_	_
+4	fost	fi	AUX	Vap--sm	Gender=Masc|Number=Sing|VerbForm=Part	5	aux:pass	_	_
+5	studiată	studia	VERB	Vmp--sf	Gender=Fem|Number=Sing|VerbForm=Part	0	root	_	_
+6	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	7	case	_	_
+7	pacienții	pacient	NOUN	Ncmpry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Plur	5	obl	_	_
+8	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	9	case	_	_
+9	vârsta	vârstă	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	_
+10	peste	peste	ADV	Rgp	Degree=Pos	11	advmod	_	_
+11	65	65	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	9	nummod	_	_
+12	ani.	ani.	NOUN	Yn	Abbr=Yes	5	nsubj:pass	_	_
+
+# sent_id = 28
+# section = 2
+# text = Dacă aveți vârsta peste 65 ani și vi se prescrie Emtriva, medicul dumneavoastră vă va monitoriza cu atenție.
+1	Dacă	dacă	SCONJ	Csssp	Polarity=Pos	2	mark	_	_
+2	aveți	avea	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	vârsta	vârsta	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	2	obj	_	_
+4	peste	peste	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+5	65	65	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	6	nummod	_	_
+6	ani	an	NOUN	Ncmp-n	Definite=Ind|Gender=Masc|Number=Plur	2	obl	_	_
+7	și	și	CCONJ	Crssp	Polarity=Pos	10	cc	_	_
+8	vi	tu	PRON	Pp2-pd--------w	Case=Dat|Number=Plur|Person=2|PronType=Prs|Strength=Weak	10	iobj	_	_
+9	se	sine	PRON	Px3--a--------w	Case=Acc|Person=3|PronType=Prs|Reflex=Yes|Strength=Weak	10	expl:pass	_	_
+10	prescrie	prescrie	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	_
+11	Emtriva,	Emtriva	PROPN	Np	_	10	nsubj:pass	_	_
+12	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	10	nsubj	_	_
+13	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	12	nmod	_	_
+14	vă	tu	PRON	Pp2-pa--------w	Case=Acc|Number=Plur|Person=2|PronType=Prs|Strength=Weak	16	obj	_	_
+15	va	vrea	AUX	Va--3s	Number=Sing|Person=3	16	aux	_	_
+16	monitoriza	monitoriza	VERB	Vmnp	Tense=Pres|VerbForm=Inf	10	ccomp	_	_
+17	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	18	case	_	_
+18	atenție.	atenție.	NOUN	Yn	Abbr=Yes	16	obl	_	_
+
+# sent_id = 29
+# section = 2
+# text = • Discutați cu medicul dumneavoastră dacă ați suferit de o boală de ficat în trecut, inclusiv hepatită.
+1	•	•	PUNCT	BULLET	_	2	punct	_	_
+2	Discutați	discuta	VERB	Vmp--pm	Gender=Masc|Number=Plur|VerbForm=Part	0	root	_	_
+3	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	4	case	_	_
+4	medicul	medic	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	2	obl	_	_
+5	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	4	nmod	_	_
+6	dacă	dacă	SCONJ	Csssp	Polarity=Pos	8	mark	_	_
+7	ați	avea	AUX	Va--2p	Number=Plur|Person=2	8	aux	_	_
+8	suferit	suferi	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	2	advcl	_	_
+9	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	11	case	_	_
+10	o	un	DET	Tifsr	Case=Acc,Nom|Gender=Fem|Number=Sing|PronType=Ind	11	det	_	_
+11	boală	boală	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	8	nmod:pmod	_	_
+12	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	13	case	_	_
+13	ficat	ficat	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	_
+14	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	15	case	_	_
+15	trecut,	trecut	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	_
+16	inclusiv	inclusiv	ADV	Rgp	Degree=Pos	17	advmod	_	_
+17	hepatită.	hepatită.	NOUN	Yn	Abbr=Yes	15	nmod	_	_
+
+# sent_id = 30
+# section = 2
+# text = Pacienții cu boli de ficat, inclusiv hepatită B sau C cronică, aflați în tratament cu medicamente antiretrovirale, prezintă un risc mai mare de complicații hepatice severe și care se pot finaliza cu deces.
+1	Pacienții	pacient	NOUN	Ncmpry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Plur	18	nsubj	_	_
+2	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	3	case	_	_
+3	boli	boală	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+4	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	5	case	_	_
+5	ficat,	ficat	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+6	inclusiv	inclusiv	ADV	Rgp	Degree=Pos	7	advmod	_	_
+7	hepatită	hepatit	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	1	amod	_	_
+8	B	B	NOUN	Ncm--n	Definite=Ind|Gender=Masc	1	nmod	_	_
+9	sau	sau	CCONJ	Ccssp	Polarity=Pos	10	cc	_	_
+10	C	C	NOUN	Ncm--n	Definite=Ind|Gender=Masc	8	conj	_	_
+11	cronică,	cronică	NOUN	Ncf--n	Definite=Ind|Gender=Fem	8	nmod	_	_
+12	aflați	afla	VERB	Vmp--pm	Gender=Masc|Number=Plur|VerbForm=Part	1	acl	_	_
+13	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	14	case	_	_
+14	tratament	tratament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	_
+15	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	16	case	_	_
+16	medicamente	medicament	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	12	obl	_	_
+17	antiretrovirale,	antiretrovirale	NOUN	Ncf--n	Definite=Ind|Gender=Fem	16	nmod	_	_
+18	prezintă	prezenta	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+19	un	un	DET	Timsr	Case=Acc,Nom|Gender=Masc|Number=Sing|PronType=Ind	20	det	_	_
+20	risc	risc	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	18	obj	_	_
+21	mai	mai	ADV	Rp	_	22	advmod	_	_
+22	mare	mare	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	20	amod	_	_
+23	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	24	case	_	_
+24	complicații	complicație	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	20	nmod	_	_
+25	hepatice	hepatic	ADJ	Afpfp-n	Definite=Ind|Degree=Pos|Gender=Fem|Number=Plur	24	amod	_	_
+26	severe	sever	ADJ	Afpfp-n	Definite=Ind|Degree=Pos|Gender=Fem|Number=Plur	24	amod	_	_
+27	și	și	CCONJ	Crssp	Polarity=Pos	30	cc	_	_
+28	care	care	PRON	Pw3--r	Case=Acc,Nom|Person=3|PronType=Int,Rel	30	nsubj:pass	_	_
+29	se	sine	PRON	Px3--a--------w	Case=Acc|Person=3|PronType=Prs|Reflex=Yes|Strength=Weak	30	expl:pass	_	_
+30	pot	putea	VERB	Vmip3p	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	acl	_	_
+31	finaliza	finaliza	VERB	Vmnp	Tense=Pres|VerbForm=Inf	30	ccomp	_	_
+32	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	33	case	_	_
+33	deces.	deces.	NOUN	Yn	Abbr=Yes	31	obl	_	_
+
+# sent_id = 31
+# section = 6
+# text = Ce conține Liprolog 100 unități/ml soluție injectabilă în flacon - Substanța activă este insulina lispro.
+1	Ce	ce	PRON	Pw3--r	Case=Acc,Nom|Person=3|PronType=Int,Rel	2	nsubj	_	_
+2	conține	conține	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	csubj	_	_
+3	Liprolog	Liprolog	PROPN	Np	_	2	obj	_	_
+4	100	100	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	5	nummod	_	_
+5	unități/ml	unități/ml	NOUN	Yn	Abbr=Yes	3	nmod	_	_
+6	soluție	soluție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+7	injectabilă	injectabil	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+8	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	9	case	_	_
+9	flacon	flacon	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+10	-	-	PUNCT	DASH	_	6	punct	_	_
+11	Substanța	substanță	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	6	conj	_	_
+12	activă	activ	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+13	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+14	insulina	insulina	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	0	root	_	_
+15	lispro.	lispro.	NOUN	Yn	Abbr=Yes	14	nmod	_	_
+
+# sent_id = 32
+# section = 6
+# text = Insulina lispro este produsă în laborator printr-un proces de ‘tehnologie ADN recombinant’.
+1	Insulina	insulină	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	4	nsubj:pass	_	_
+2	lispro	lispro	NOUN	Ncm--n	Definite=Ind|Gender=Masc	1	nmod	_	_
+3	este	fi	AUX	Vaip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	produsă	produce	VERB	Vmp--sf	Gender=Fem|Number=Sing|VerbForm=Part	0	root	_	_
+5	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+6	laborator	laborator	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	_
+7	printr-un	printr-unu	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	proces	proces	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+9	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	10	case	_	_
+10	‘tehnologie	‘tehnologie	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+11	ADN	ADN	NOUN	Yn	Abbr=Yes	4	nsubj:pass	_	_
+12	recombinant’.	recombinant’.	NOUN	Yn	Abbr=Yes	11	nmod	_	_
+
+# sent_id = 33
+# section = 6
+# text = Ea este o formă modificată a insulinei umane și, în acest fel, este diferită de alte insuline umane și animale.
+1	Ea	el	PRON	Pp3fsr--------s	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs|Strength=Strong	4	nsubj	_	_
+2	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	o	un	DET	Tifsr	Case=Acc,Nom|Gender=Fem|Number=Sing|PronType=Ind	4	det	_	_
+4	formă	formă	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	14	nsubj:pass	_	_
+5	modificată	modificat	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+6	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	7	det	_	_
+7	insulinei	insulină	NOUN	Ncfsoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Sing	4	nmod	_	_
+8	umane	uman	ADJ	Afpfson	Case=Dat,Gen|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+9	și,	și	NOUN	Ncf--n	Definite=Ind|Gender=Fem	7	nmod	_	_
+10	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	12	case	_	_
+11	acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	12	det	_	_
+12	fel,	fel	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	_
+13	este	fi	AUX	Vaip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux:pass	_	_
+14	diferită	diferi	VERB	Vmp--sf	Gender=Fem|Number=Sing|VerbForm=Part	0	root	_	_
+15	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	17	case	_	_
+16	alte	alt	DET	Di3fpr---e	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|Position=Prenom|PronType=Ind	17	det	_	_
+17	insuline	insulină	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	14	obl	_	_
+18	umane	uman	ADJ	Afpfp-n	Definite=Ind|Degree=Pos|Gender=Fem|Number=Plur	17	amod	_	_
+19	și	și	CCONJ	Crssp	Polarity=Pos	20	cc	_	_
+20	animale.	animale.	NOUN	Yn	Abbr=Yes	17	conj	_	_
+
+# sent_id = 34
+# section = 6
+# text = Insulina lispro este înrudită strâns cu insulina umană, care este un hormon natural produs de pancreas.
+1	Insulina	insulină	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	4	nsubj:pass	_	_
+2	lispro	lispro	NOUN	Ncm--n	Definite=Ind|Gender=Masc	1	nmod	_	_
+3	este	fi	AUX	Vaip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	înrudită	înrudi	VERB	Vmp--sf	Gender=Fem|Number=Sing|VerbForm=Part	0	root	_	_
+5	strâns	strâns	ADV	Rgp	Degree=Pos	4	advmod	_	_
+6	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	7	case	_	_
+7	insulina	insulină	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	4	obl	_	_
+8	umană,	umană	NOUN	Ncf--n	Definite=Ind|Gender=Fem	7	nmod	_	_
+9	care	care	PRON	Pw3--r	Case=Acc,Nom|Person=3|PronType=Int,Rel	12	nsubj	_	_
+10	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+11	un	un	DET	Timsr	Case=Acc,Nom|Gender=Masc|Number=Sing|PronType=Ind	12	det	_	_
+12	hormon	hormon	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	7	acl	_	_
+13	natural	natural	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+14	produs	produce	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+15	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	16	case	_	_
+16	pancreas.	pancreas.	NOUN	Yn	Abbr=Yes	14	nmod	_	_
+
+# sent_id = 35
+# section = 6
+# text = - Celelalte componente sunt metacrezol, glicerol, fosfat disodic 7H2O, oxid de zinc și apă pentru preparate injectabile.
+1	-	-	PUNCT	DASH	_	5	punct	_	_
+2	Celelalte	celălalt	DET	Dd3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Dem	3	det	_	_
+3	componente	componentă	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj	_	_
+4	sunt	fi	AUX	Vmip3p	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	metacrezol,	metacrezol	NOUN	Ncf--n	Definite=Ind|Gender=Fem	0	root	_	_
+6	glicerol,	glicerol	NOUN	Ncf--n	Definite=Ind|Gender=Fem	5	nmod	_	_
+7	fosfat	fosfat	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+8	disodic	disodic	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+9	7H2O,	7H2O	PROPN	Np	_	7	nmod	_	_
+10	oxid	oxide	VERB	Vmip3p	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	acl	_	_
+11	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	12	case	_	_
+12	zinc	zinc	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	10	nmod:pmod	_	_
+13	și	și	CCONJ	Crssp	Polarity=Pos	14	cc	_	_
+14	apă	apă	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	12	conj	_	_
+15	pentru	pentru	ADP	Spsa	AdpType=Prep|Case=Acc	16	case	_	_
+16	preparate	preparat	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	10	obl	_	_
+17	injectabile.	injectabile.	NOUN	Yn	Abbr=Yes	10	nsubj	_	_
+
+# sent_id = 36
+# section = 6
+# text = Este posibil să se fi folosit hidroxid de sodiu sau acid clorhidric pentru ajustarea acidității.
+1	Este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	posibil	posibil	ADV	Rgp	Degree=Pos	0	root	_	_
+3	să	să	PART	Qs	Mood=Sub	6	mark	_	_
+4	se	sine	PRON	Px3--a--------w	Case=Acc|Person=3|PronType=Prs|Reflex=Yes|Strength=Weak	6	expl:pass	_	_
+5	fi	fi	AUX	Vanp	Tense=Pres|VerbForm=Inf	6	aux:pass	_	_
+6	folosit	folosi	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	2	csubj	_	_
+7	hidroxid	hidroxid	ADV	Rgp	Degree=Pos	6	advmod	_	_
+8	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	9	case	_	_
+9	sodiu	sodiu	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	6	obl	_	_
+10	sau	sau	CCONJ	Ccssp	Polarity=Pos	11	cc	_	_
+11	acid	acid	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	9	conj	_	_
+12	clorhidric	clorhidric	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+13	pentru	pentru	ADP	Spsa	AdpType=Prep|Case=Acc	14	case	_	_
+14	ajustarea	ajustare	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	9	nmod	_	_
+15	acidității.	acidității.	NOUN	Yn	Abbr=Yes	14	nmod	_	_
+
+# sent_id = 37
+# section = 6
+# text = Cum arată Liprolog și conținutul ambalajului Liprolog 100 unități/ml, soluție injectabilă este o soluție apoasă, sterilă, limpede, incoloră și conține 100 unități de insulină lispro la fiecare mililitru (100 unități/ml) soluție injectabilă.
+1	Cum	cum	ADV	Rw	PronType=Int,Rel	2	advmod	_	_
+2	arată	arăta	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	14	advcl	_	_
+3	Liprolog	Liprolog	PROPN	Np	_	2	nsubj	_	_
+4	și	și	CCONJ	Crssp	Polarity=Pos	5	cc	_	_
+5	conținutul	conținut	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	3	conj	_	_
+6	ambalajului	ambalaj	NOUN	Ncmsoy	Case=Dat,Gen|Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	_
+7	Liprolog	Liprolog	PROPN	Np	_	6	nmod	_	_
+8	100	100	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	7	nummod	_	_
+9	unități/ml,	unități/ml	NOUN	Ncf--n	Definite=Ind|Gender=Fem	6	nmod	_	_
+10	soluție	soluție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+11	injectabilă	injectabil	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+12	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+13	o	un	DET	Tifsr	Case=Acc,Nom|Gender=Fem|Number=Sing|PronType=Ind	14	det	_	_
+14	soluție	soluție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+15	apoasă,	apoasă	NOUN	Ncf--n	Definite=Ind|Gender=Fem	14	nmod	_	_
+16	sterilă,	sterilă	NOUN	Ncf--n	Definite=Ind|Gender=Fem	15	nmod	_	_
+17	limpede,	limpede	NOUN	Ncf--n	Definite=Ind|Gender=Fem	15	nmod	_	_
+18	incoloră	incolor	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+19	și	și	CCONJ	Crssp	Polarity=Pos	20	cc	_	_
+20	conține	conține	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	conj	_	_
+21	100	100	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	22	nummod	_	_
+22	unități	unitate	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	20	obj	_	_
+23	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	24	case	_	_
+24	insulină	insulină	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	22	nmod	_	_
+25	lispro	lispro	ADJ	Afp	Degree=Pos	24	amod	_	_
+26	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	28	case	_	_
+27	fiecare	fiecare	DET	Di3-sr---e	Case=Acc,Nom|Number=Sing|Person=3|Position=Prenom|PronType=Ind	28	det	_	_
+28	mililitru	mililitru	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	20	obl	_	_
+29	(100	(100	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	31	nummod	_	_
+30	unități/ml)	unități/ml)	PUNCT	RPAR	_	31	punct	_	_
+31	soluție	soluție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	28	nmod	_	_
+32	injectabilă.	injectabilă.	NOUN	Yn	Abbr=Yes	14	nmod	_	_
+
+# sent_id = 38
+# section = 6
+# text = Liprolog 100 unități/ml, soluție injectabilă în flacon se livrează în ambalaje de câte 1 flacon, 2 flacoane sau în ambalaj multiplu de 5 x 1 flacon.
+1	Liprolog	Liprolog	PROPN	Np	_	9	nsubj:pass	_	_
+2	100	100	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	1	nummod	_	_
+3	unități/ml,	unități/ml	NOUN	Ncf--n	Definite=Ind|Gender=Fem	1	nmod	_	_
+4	soluție	soluție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+5	injectabilă	injectabil	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+6	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	7	case	_	_
+7	flacon	flacon	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+8	se	sine	PRON	Px3--a--------w	Case=Acc|Person=3|PronType=Prs|Reflex=Yes|Strength=Weak	9	expl:pass	_	_
+9	livrează	livra	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	11	case	_	_
+11	ambalaje	ambalaj	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	9	obl	_	_
+12	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	15	case	_	_
+13	câte	câte	ADV	Rgp	Degree=Pos	14	advmod	_	_
+14	1	1	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	15	nummod	_	_
+15	flacon,	flacon	NOUN	Ncf--n	Definite=Ind|Gender=Fem	11	nmod	_	_
+16	2	2	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	17	nummod	_	_
+17	flacoane	flacon	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	15	nmod	_	_
+18	sau	sau	CCONJ	Ccssp	Polarity=Pos	20	cc	_	_
+19	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	20	case	_	_
+20	ambalaj	ambalaj	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	15	conj	_	_
+21	multiplu	multiplu	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	20	amod	_	_
+22	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	24	case	_	_
+23	5	5	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	24	nummod	_	_
+24	x	x	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	20	nmod	_	_
+25	1	1	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	24	nummod	_	_
+26	flacon.	flacon.	NOUN	Yn	Abbr=Yes	9	nsubj:pass	_	_
+
+# sent_id = 39
+# section = 6
+# text = Este posibil ca nu toate mărimile de ambalaj să fie comercializate.
+1	Este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	posibil	posibil	ADV	Rgp	Degree=Pos	0	root	_	_
+3	ca	ca	ADV	Rc	_	11	advmod	_	_
+4	nu	nu	PART	Qz	Polarity=Neg	5	advmod	_	_
+5	toate	tot	DET	Di3fpr	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Ind	6	det	_	_
+6	mărimile	mărime	NOUN	Ncfpry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Plur	11	nsubj	_	_
+7	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	ambalaj	ambalaj	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+9	să	să	PART	Qs	Mood=Sub	11	mark	_	_
+10	fie	fi	AUX	Vasp3	Mood=Sub|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	_
+11	comercializate.	comercializate.	NOUN	Yn	Abbr=Yes	2	csubj	_	_
+
+# sent_id = 40
+# section = 6
+# text = Deținătorul autorizației de punere pe piață și producătorul Liprolog 100 unități/ml, soluție injectabilă în flacon este produs de: • Lilly S.A., Avda.
+1	Deținătorul	deținător	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	17	nsubj:pass	_	_
+2	autorizației	autorizație	NOUN	Ncfsoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Sing	1	nmod	_	_
+3	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	4	case	_	_
+4	punere	punere	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+5	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+6	piață	piață	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+7	și	și	CCONJ	Crssp	Polarity=Pos	8	cc	_	_
+8	producătorul	producător	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	2	conj	_	_
+9	Liprolog	Liprolog	PROPN	Np	_	8	nmod	_	_
+10	100	100	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	9	nummod	_	_
+11	unități/ml,	unități/ml	NOUN	Ncf--n	Definite=Ind|Gender=Fem	2	nmod	_	_
+12	soluție	soluție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	_
+13	injectabilă	injectabil	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+14	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	15	case	_	_
+15	flacon	flacon	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	_
+16	este	fi	AUX	Vaip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	aux:pass	_	_
+17	produs	produce	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	0	root	_	_
+18	de:	de:	PUNCT	COLON	_	20	punct	_	_
+19	•	•	PUNCT	BULLET	_	20	punct	_	_
+20	Lilly	Lilly	PROPN	Np	_	17	conj	_	_
+21	S.A.,	S.A.	PROPN	Np	_	20	flat	_	_
+22	Avda.	Avda.	PROPN	Np	_	20	flat	_	_
+
+# sent_id = 41
+# section = 1
+# text = Cenegermin este un tip de factor de creștere a celulelor nervoase (o proteină umană) prezent în mod natural pe suprafața ochiului.
+1	Cenegermin	Cenegermin	PROPN	Np	_	4	nsubj	_	_
+2	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	Timsr	Case=Acc,Nom|Gender=Masc|Number=Sing|PronType=Ind	4	det	_	_
+4	tip	tip	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+5	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+6	factor	factor	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+7	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	creștere	creștere	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+9	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	10	det	_	_
+10	celulelor	celulă	NOUN	Ncfpoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Plur	8	nmod	_	_
+11	nervoase	nervos	ADJ	Afpfp-n	Definite=Ind|Degree=Pos|Gender=Fem|Number=Plur	10	amod	_	_
+12	(o	(un	ADJ	Afp	Degree=Pos	10	amod	_	_
+13	proteină	proteină	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	10	nmod	_	_
+14	umană)	umană)	PUNCT	RPAR	_	15	punct	_	_
+15	prezent	prezent	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+16	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	17	case	_	_
+17	mod	mod	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	_
+18	natural	natural	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+19	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	20	case	_	_
+20	suprafața	suprafață	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	17	nmod	_	_
+21	ochiului.	ochiului.	NOUN	Yn	Abbr=Yes	20	nmod	_	_
+
+# sent_id = 42
+# section = 1
+# text = OXERVATE este utilizat pentru tratamentul adulților cu „cheratită neurotrofică” moderată sau severă.
+1	OXERVATE	OXERVATE	PROPN	Np	_	3	nsubj:pass	_	_
+2	este	fi	AUX	Vaip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:pass	_	_
+3	utilizat	utiliza	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	0	root	_	_
+4	pentru	pentru	ADP	Spsa	AdpType=Prep|Case=Acc	5	case	_	_
+5	tratamentul	tratament	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	3	obl	_	_
+6	adulților	adult	NOUN	Ncmpoy	Case=Dat,Gen|Definite=Def|Gender=Masc|Number=Plur	5	nmod	_	_
+7	cu	cu	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	„cheratită	„cheratită	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+9	neurotrofică”	neurotrofică”	PUNCT	DBLQ	_	8	punct	_	_
+10	moderată	moderat	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+11	sau	sau	CCONJ	Ccssp	Polarity=Pos	12	cc	_	_
+12	severă.	severă.	ADV	Yr	Abbr=Yes	10	conj	_	_
+
+# sent_id = 43
+# section = 1
+# text = Aceasta este o tulburare care afectează corneea (stratul transparent din partea anterioară a ochiului), provocând defecte pe suprafața externă a corneei care nu se vindecă în mod natural sau ulcere corneene.
+1	Aceasta	acesta	PRON	Pd3fsr	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	_
+2	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	o	un	DET	Tifsr	Case=Acc,Nom|Gender=Fem|Number=Sing|PronType=Ind	4	det	_	_
+4	tulburare	tulburare	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+5	care	care	PRON	Pw3--r	Case=Acc,Nom|Person=3|PronType=Int,Rel	6	nsubj	_	_
+6	afectează	afecta	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	4	acl	_	_
+7	corneea	cornee	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	6	obj	_	_
+8	(stratul	(strat	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	_
+9	transparent	transparent	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+10	din	din	ADP	Spsa	AdpType=Prep|Case=Acc	11	case	_	_
+11	partea	parte	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	8	nmod	_	_
+12	anterioară	anterior	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+13	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	14	det	_	_
+14	ochiului),	ochiului)	NOUN	Ncf--n	Definite=Ind|Gender=Fem	11	nmod	_	_
+15	provocând	provoca	VERB	Vmg	VerbForm=Ger	7	acl	_	_
+16	defecte	defecte	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	15	obj	_	_
+17	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	18	case	_	_
+18	suprafața	suprafață	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	15	obl	_	_
+19	externă	extern	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+20	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	21	det	_	_
+21	corneei	cornee	NOUN	Ncfsoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Sing	18	nmod	_	_
+22	care	care	PRON	Pw3--r	Case=Acc,Nom|Person=3|PronType=Int,Rel	25	nsubj	_	_
+23	nu	nu	PART	Qz	Polarity=Neg	25	advmod	_	_
+24	se	sine	PRON	Px3--a--------w	Case=Acc|Person=3|PronType=Prs|Reflex=Yes|Strength=Weak	25	expl:pass	_	_
+25	vindecă	vindeca	VERB	Vmis3s	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	18	acl	_	_
+26	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	27	case	_	_
+27	mod	mod	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	25	obl	_	_
+28	natural	natural	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	27	amod	_	_
+29	sau	sau	CCONJ	Ccssp	Polarity=Pos	30	cc	_	_
+30	ulcere	ulcer	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	conj	_	_
+31	corneene.	corneene.	NOUN	Yn	Abbr=Yes	25	nsubj:pass	_	_
+
+# sent_id = 44
+# section = 1
+# text = OXERVATE este administrat pentru a facilita vindecarea corneei.
+1	OXERVATE	OXERVATE	PROPN	Np	_	3	nsubj:pass	_	_
+2	este	fi	AUX	Vaip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:pass	_	_
+3	administrat	administra	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	0	root	_	_
+4	pentru	pentru	ADP	Spsa	AdpType=Prep|Case=Acc	6	mark	_	_
+5	a	a	PART	Qn	PartType=Inf	6	mark	_	_
+6	facilita	facilita	VERB	Vmnp	Tense=Pres|VerbForm=Inf	3	advcl	_	_
+7	vindecarea	vindecare	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	6	obj	_	_
+8	corneei.	corneei.	NOUN	Yn	Abbr=Yes	7	nmod	_	_
+
+# sent_id = 45
+# section = 5
+# text = Nu lăsați acest medicament la vederea și îndemâna copiilor.
+1	Nu	nu	PART	Qz	Polarity=Neg	2	advmod	_	_
+2	lăsați	lăsa	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+3	acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	4	det	_	_
+4	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+5	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+6	vederea	vedere	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	2	obl	_	_
+7	și	și	CCONJ	Crssp	Polarity=Pos	8	cc	_	_
+8	îndemâna	îndemână	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	6	conj	_	_
+9	copiilor.	copiilor.	NOUN	Yn	Abbr=Yes	6	nmod	_	_
+
+# sent_id = 46
+# section = 5
+# text = Nu utilizați acest medicament după data de expirare înscrisă pe cutie și blister după "EXP".
+1	Nu	nu	PART	Qz	Polarity=Neg	2	advmod	_	_
+2	utilizați	utiliza	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+3	acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	4	det	_	_
+4	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+5	după	după	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+6	data	dată	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	2	obl	_	_
+7	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	expirare	expirare	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+9	înscrisă	înscrie	VERB	Vmp--sf	Gender=Fem|Number=Sing|VerbForm=Part	6	acl	_	_
+10	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	11	case	_	_
+11	cutie	cutie	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	_
+12	și	și	CCONJ	Crssp	Polarity=Pos	13	cc	_	_
+13	blister	blister	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	11	conj	_	_
+14	după	după	ADP	Spsa	AdpType=Prep|Case=Acc	15	case	_	_
+15	"EXP".	"EXP".	NOUN	Yn	Abbr=Yes	2	obl	_	_
+
+# sent_id = 47
+# section = 5
+# text = Data de expirare se referă la ultima zi a lunii respective.
+1	Data	dată	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	3	case	_	_
+3	expirare	expirare	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+4	se	sine	PRON	Px3--a--------w	Case=Acc|Person=3|PronType=Prs|Reflex=Yes|Strength=Weak	5	expl:pv	_	_
+5	referă	referi	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+7	ultima	ultim	NUM	Mofsrly	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing|NumForm=Word|NumType=Ord	8	nummod	_	_
+8	zi	zi	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+9	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	10	det	_	_
+10	lunii	lună	NOUN	Ncfsoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Sing	8	nmod	_	_
+11	respective.	respective.	PUNCT	PERIOD	_	5	punct	_	_
+
+# sent_id = 48
+# section = 5
+# text = Acest medicament nu necesită condiții speciale de păstrare.
+1	Acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	2	det	_	_
+2	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	nu	nu	PART	Qz	Polarity=Neg	4	advmod	_	_
+4	necesită	necesita	VERB	Vmis3s	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+5	condiții	condiție	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	4	obj	_	_
+6	speciale	special	ADJ	Afpfp-n	Definite=Ind|Degree=Pos|Gender=Fem|Number=Plur	5	amod	_	_
+7	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	păstrare.	păstrare.	NOUN	Yn	Abbr=Yes	5	nmod	_	_
+
+# sent_id = 49
+# section = 5
+# text = Nu aruncați niciun medicament pe calea apei sau a reziduurilor menajere.
+1	Nu	nu	PART	Qz	Polarity=Neg	2	advmod	_	_
+2	aruncați	arunca	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	11	advcl	_	_
+3	niciun	nici_un	DET	Dz3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Neg	4	det	_	_
+4	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+5	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+6	calea	cale	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	2	obl	_	_
+7	apei	apă	NOUN	Ncfsoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	_
+8	sau	sau	CCONJ	Ccssp	Polarity=Pos	10	cc	_	_
+9	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	10	det	_	_
+10	reziduurilor	reziduu	NOUN	Ncfpoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Plur	7	conj	_	_
+11	menajere.	menajere.	NOUN	Yn	Abbr=Yes	0	root	_	_
+
+# sent_id = 50
+# section = 5
+# text = Întrebați farmacistul cum să aruncați medicamentele pe care nu le mai folosiți.
+1	Întrebați	întreba	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+2	farmacistul	farmacist	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	1	obj	_	_
+3	cum	cum	ADV	Rw	PronType=Int,Rel	5	advmod	_	_
+4	să	să	PART	Qs	Mood=Sub	5	mark	_	_
+5	aruncați	arunca	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	1	advcl	_	_
+6	medicamentele	medicament	NOUN	Ncfpry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Plur	5	obj	_	_
+7	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	care	care	PRON	Pw3--r	Case=Acc,Nom|Person=3|PronType=Int,Rel	11	obl	_	_
+9	nu	nu	PART	Qz	Polarity=Neg	11	advmod	_	_
+10	le	el	PRON	Pp3fpa--------w	Case=Acc|Gender=Fem|Number=Plur|Person=3|PronType=Prs|Strength=Weak	11	obj	_	_
+11	mai	mai	ADV	Rp	_	6	acl	_	_
+12	folosiți.	folosiți.	NOUN	Yn	Abbr=Yes	11	punct	_	_
+
+# sent_id = 51
+# section = 5
+# text = Nu lăsați acest medicament la vederea și îndemâna copiilor.
+1	Nu	nu	PART	Qz	Polarity=Neg	2	advmod	_	_
+2	lăsați	lăsa	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+3	acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	4	det	_	_
+4	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+5	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+6	vederea	vedere	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	2	obl	_	_
+7	și	și	CCONJ	Crssp	Polarity=Pos	8	cc	_	_
+8	îndemâna	îndemână	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	6	conj	_	_
+9	copiilor.	copiilor.	NOUN	Yn	Abbr=Yes	6	nmod	_	_
+
+# sent_id = 52
+# section = 5
+# text = Nu utilizați acest medicament după data de expirare înscrisă pe folia blisterului și pe cutie după „EXP”.
+1	Nu	nu	PART	Qz	Polarity=Neg	2	advmod	_	_
+2	utilizați	utiliza	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+3	acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	4	det	_	_
+4	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+5	după	după	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+6	data	dată	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	2	obl	_	_
+7	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	expirare	expirare	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+9	înscrisă	înscrie	VERB	Vmp--sf	Gender=Fem|Number=Sing|VerbForm=Part	6	acl	_	_
+10	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	11	case	_	_
+11	folia	folia	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	9	obl	_	_
+12	blisterului	blister	NOUN	Ncmsoy	Case=Dat,Gen|Definite=Def|Gender=Masc|Number=Sing	11	nmod	_	_
+13	și	și	CCONJ	Crssp	Polarity=Pos	15	cc	_	_
+14	pe	pe	ADP	Spsa	AdpType=Prep|Case=Acc	15	case	_	_
+15	cutie	cutie	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	11	conj	_	_
+16	după	după	ADP	Spsa	AdpType=Prep|Case=Acc	17	case	_	_
+17	„EXP”.	„EXP”.	NOUN	Yn	Abbr=Yes	9	obl	_	_
+
+# sent_id = 53
+# section = 5
+# text = Data de expirare se referă la ultima zi a lunii respective.
+1	Data	dată	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	3	case	_	_
+3	expirare	expirare	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+4	se	sine	PRON	Px3--a--------w	Case=Acc|Person=3|PronType=Prs|Reflex=Yes|Strength=Weak	5	expl:pv	_	_
+5	referă	referi	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+7	ultima	ultim	NUM	Mofsrly	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing|NumForm=Word|NumType=Ord	8	nummod	_	_
+8	zi	zi	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+9	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	10	det	_	_
+10	lunii	lună	NOUN	Ncfsoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Sing	8	nmod	_	_
+11	respective.	respective.	PUNCT	PERIOD	_	5	punct	_	_
+
+# sent_id = 54
+# section = 5
+# text = Acest medicament nu necesită condiții speciale de păstrare.
+1	Acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	2	det	_	_
+2	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	nu	nu	PART	Qz	Polarity=Neg	4	advmod	_	_
+4	necesită	necesita	VERB	Vmis3s	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+5	condiții	condiție	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	4	obj	_	_
+6	speciale	special	ADJ	Afpfp-n	Definite=Ind|Degree=Pos|Gender=Fem|Number=Plur	5	amod	_	_
+7	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	8	case	_	_
+8	păstrare.	păstrare.	NOUN	Yn	Abbr=Yes	5	nmod	_	_
+
+# sent_id = 55
+# section = 1
+# text = ellaOne este un contraceptiv destinat prevenirii sarcinii după un act sexual neprotejat sau dacă metoda dumneavoastră de contracepție a eșuat.
+1	ellaOne	ellaOne	PROPN	Np	_	4	nsubj	_	_
+2	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	Timsr	Case=Acc,Nom|Gender=Masc|Number=Sing|PronType=Ind	4	det	_	_
+4	contraceptiv	contraceptiv	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+5	destinat	destina	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+6	prevenirii	prevenire	NOUN	Ncfsoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Sing	4	nmod	_	_
+7	sarcinii	sarcină	NOUN	Ncfsoy	Case=Dat,Gen|Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	_
+8	după	după	ADP	Spsa	AdpType=Prep|Case=Acc	10	case	_	_
+9	un	un	DET	Timsr	Case=Acc,Nom|Gender=Masc|Number=Sing|PronType=Ind	10	det	_	_
+10	act	act	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+11	sexual	sexual	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+12	neprotejat	neprotejat	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+13	sau	sau	CCONJ	Ccssp	Polarity=Pos	15	cc	_	_
+14	dacă	dacă	SCONJ	Csssp	Polarity=Pos	15	mark	_	_
+15	metoda	metodă	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	4	conj	_	_
+16	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	15	nmod	_	_
+17	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	18	case	_	_
+18	contracepție	contracepție	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	_
+19	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	20	det	_	_
+20	eșuat.	eșuat.	NOUN	Yn	Abbr=Yes	18	nmod	_	_
+
+# sent_id = 56
+# section = 1
+# text = De exemplu: dacă ați avut raporturi sexuale fără protecție; dacă prezervativul dumneavoastră sau al partenerului dumneavoastră s-a rupt, a alunecat, s-a desprins sau dacă ați uitat să folosiți prezervativ; dacă nu v-ați luat comprimatul contraceptiv conform recomandărilor.
+1	De	de	ADP	Spsa	AdpType=Prep|Case=Acc	2	case	_	_
+2	exemplu:	exemplu:	PUNCT	COLON	_	11	punct	_	_
+3	dacă	dacă	SCONJ	Csssp	Polarity=Pos	5	mark	_	_
+4	ați	avea	AUX	Va--2p	Number=Plur|Person=2	5	aux	_	_
+5	avut	avea	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	11	advcl	_	_
+6	raporturi	raport	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	5	obj	_	_
+7	sexuale	sexual	ADJ	Afpfp-n	Definite=Ind|Degree=Pos|Gender=Fem|Number=Plur	6	amod	_	_
+8	fără	fără	ADP	Spsa	AdpType=Prep|Case=Acc	9	case	_	_
+9	protecție;	protecție;	PUNCT	SCOLON	AdpType=Prep	5	punct	_	_
+10	dacă	dacă	SCONJ	Csssp	Polarity=Pos	11	mark	_	_
+11	prezervativul	prezervativ	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	0	root	_	_
+12	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	11	nmod	_	_
+13	sau	sau	CCONJ	Ccssp	Polarity=Pos	15	cc	_	_
+14	al	al	DET	Tsms	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	15	det	_	_
+15	partenerului	partener	NOUN	Ncmsoy	Case=Dat,Gen|Definite=Def|Gender=Masc|Number=Sing	11	conj	_	_
+16	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	15	nmod	_	_
+17	s-a	s-a	ADP	Spsa	AdpType=Prep|Case=Acc	18	case	_	_
+18	rupt,	rupt	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	_
+19	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	20	det	_	_
+20	alunecat,	alunecat	NOUN	Ncf--n	Definite=Ind|Gender=Fem	18	nmod	_	_
+21	s-a	s-	DET	Tffs-y	Definite=Def|Gender=Fem|Number=Sing|PronType=Art|Variant=Short	22	det	_	_
+22	desprins	desprins	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	20	amod	_	_
+23	sau	sau	CCONJ	Ccssp	Polarity=Pos	26	cc	_	_
+24	dacă	dacă	SCONJ	Csssp	Polarity=Pos	26	mark	_	_
+25	ați	avea	AUX	Va--2p	Number=Plur|Person=2	26	aux	_	_
+26	uitat	uita	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	11	advcl	_	_
+27	să	să	PART	Qs	Mood=Sub	28	mark	_	_
+28	folosiți	folosi	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	26	ccomp	_	_
+29	prezervativ;	prezervativ;	PUNCT	SCOLON	AdpType=Prep	28	obj	_	_
+30	dacă	dacă	SCONJ	Csssp	Polarity=Pos	32	mark	_	_
+31	nu	nu	PART	Qz	Polarity=Neg	32	advmod	_	_
+32	v-ați	v-a	VERB	Vmii2p	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	28	advcl	_	_
+33	luat	lua	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	32	ccomp	_	_
+34	comprimatul	comprimat	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	33	obj	_	_
+35	contraceptiv	contraceptiv	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	34	amod	_	_
+36	conform	conform	ADP	Spsd	AdpType=Prep|Case=Dat	37	case	_	_
+37	recomandărilor.	recomandărilor.	NOUN	Yn	Abbr=Yes	33	obl	_	_
+
+# sent_id = 57
+# section = 1
+# text = Trebuie să luați comprimatul cât mai curând după actul sexual și în decurs de maxim 5 zile (120 de ore), deoarece acesta este mai eficace dacă îl luați cât mai curând posibil după contactul sexual neprotejat.
+1	Trebuie	trebui	VERB	Vmip3	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	să	să	PART	Qs	Mood=Sub	3	mark	_	_
+3	luați	lua	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	1	csubj	_	_
+4	comprimatul	comprimat	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	3	obj	_	_
+5	cât	cât	ADV	Rw	PronType=Int,Rel	7	advmod	_	_
+6	mai	mai	ADV	Rp	_	7	advmod	_	_
+7	curând	curând	ADV	Rgp	Degree=Pos	3	advmod	_	_
+8	după	după	ADP	Spsa	AdpType=Prep|Case=Acc	9	case	_	_
+9	actul	act	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	7	obl	_	_
+10	sexual	sexual	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+11	și	și	CCONJ	Crssp	Polarity=Pos	13	cc	_	_
+12	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	13	case	_	_
+13	decurs	decurs	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	9	conj	_	_
+14	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	15	case	_	_
+15	maxim	maxim	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+16	5	5	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	17	nummod	_	_
+17	zile	zi	NOUN	Ncfp-n	Definite=Ind|Gender=Fem|Number=Plur	15	nmod	_	_
+18	(120	(120	NUM	Mc-p-d	Number=Plur|NumForm=Digit|NumType=Card	20	nummod	_	_
+19	de	de	ADP	Spsa	AdpType=Prep|Case=Acc	18	case	_	_
+20	ore),	ore)	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	17	nmod	_	_
+21	deoarece	deoarece	SCONJ	Csssp	Polarity=Pos	25	mark	_	_
+22	acesta	acesta	PRON	Pd3msr	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Dem	25	nsubj	_	_
+23	este	fi	AUX	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	cop	_	_
+24	mai	mai	ADV	Rp	_	25	advmod	_	_
+25	eficace	eficace	ADJ	Afp	Degree=Pos	3	advcl	_	_
+26	dacă	dacă	SCONJ	Csssp	Polarity=Pos	28	mark	_	_
+27	îl	el	PRON	Pp3msa--------w	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Strength=Weak	28	obj	_	_
+28	luați	lua	VERB	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	25	advcl	_	_
+29	cât	cât	ADV	Rw	PronType=Int,Rel	31	advmod	_	_
+30	mai	mai	ADV	Rp	_	31	advmod	_	_
+31	curând	curând	ADV	Rgp	Degree=Pos	28	advmod	_	_
+32	posibil	posibil	ADV	Rgp	Degree=Pos	31	advmod	_	_
+33	după	după	ADP	Spsa	AdpType=Prep|Case=Acc	34	case	_	_
+34	contactul	contact	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	28	obl	_	_
+35	sexual	sexual	ADJ	Afpms-n	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	34	amod	_	_
+36	neprotejat.	neprotejat.	ADV	Yr	Abbr=Yes	34	advmod	_	_
+
+# sent_id = 58
+# section = 1
+# text = Acest medicament este adecvat pentru orice femeie aflată la vârsta fertilă, inclusiv adolescente.
+1	Acest	acest	DET	Dd3msr---e	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|Position=Prenom|PronType=Dem	2	det	_	_
+2	medicament	medicament	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+3	este	fi	AUX	Vaip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	adecvat	adecva	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	0	root	_	_
+5	pentru	pentru	ADP	Spsa	AdpType=Prep|Case=Acc	7	case	_	_
+6	orice	orice	DET	Di3--r---e	Case=Acc,Nom|Person=3|Position=Prenom|PronType=Ind	7	det	_	_
+7	femeie	femeie	NOUN	Ncfsrn	Case=Acc,Nom|Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+8	aflată	afla	VERB	Vmp--sf	Gender=Fem|Number=Sing|VerbForm=Part	7	acl	_	_
+9	la	la	ADP	Spsa	AdpType=Prep|Case=Acc	10	case	_	_
+10	vârsta	vârstă	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	8	obl	_	_
+11	fertilă,	fertilă	NOUN	Ncf--n	Definite=Ind|Gender=Fem	10	nmod	_	_
+12	inclusiv	inclusiv	ADV	Rgp	Degree=Pos	13	advmod	_	_
+13	adolescente.	adolescente.	NOUN	Yn	Abbr=Yes	10	nmod	_	_
+
+# sent_id = 59
+# section = 1
+# text = Puteți lua comprimatul în orice moment al ciclului menstrual.
+1	Puteți	putea	VERB	Vmm-2p	Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	0	root	_	_
+2	lua	lua	VERB	Vmnp	Tense=Pres|VerbForm=Inf	1	ccomp	_	_
+3	comprimatul	comprimat	NOUN	Ncmsry	Case=Acc,Nom|Definite=Def|Gender=Masc|Number=Sing	2	obj	_	_
+4	în	în	ADP	Spsa	AdpType=Prep|Case=Acc	6	case	_	_
+5	orice	orice	DET	Di3--r---e	Case=Acc,Nom|Person=3|Position=Prenom|PronType=Ind	6	det	_	_
+6	moment	moment	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	2	obl	_	_
+7	al	al	DET	Tsms	Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	8	det	_	_
+8	ciclului	ciclu	NOUN	Ncmsoy	Case=Dat,Gen|Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	_
+9	menstrual.	menstrual.	NOUN	Yn	Abbr=Yes	1	nsubj	_	_
+
+# sent_id = 60
+# section = 1
+# text = ellaOne nu are efect dacă sunteți deja gravidă Dacă menstruația dumneavoastră a întârziat, există posibilitatea să fi rămas gravidă.
+1	ellaOne	ellaOne	PROPN	Np	_	3	nsubj	_	_
+2	nu	nu	PART	Qz	Polarity=Neg	3	advmod	_	_
+3	are	avea	VERB	Vmip3s	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	efect	efect	NOUN	Ncms-n	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+5	dacă	dacă	SCONJ	Csssp	Polarity=Pos	18	mark	_	_
+6	sunteți	fi	AUX	Vmip2p	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	8	cop	_	_
+7	deja	deja	ADV	Rgp	Degree=Pos	8	advmod	_	_
+8	gravidă	gravidă	ADJ	Afpfsrn	Case=Acc,Nom|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	advcl	_	_
+9	Dacă	dacă	SCONJ	Csssp	Polarity=Pos	14	mark	_	_
+10	menstruația	menstruație	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	14	nsubj	_	_
+11	dumneavoastră	dumneavoastră	PRON	Pp2-----------s	Person=2|PronType=Prs|Strength=Strong	10	nmod	_	_
+12	a	al	DET	Tsfs	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	13	det	_	_
+13	întârziat,	întârziat	NOUN	Ncf--n	Definite=Ind|Gender=Fem	10	nmod	_	_
+14	există	exista	VERB	Vmis3s	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	18	advcl	_	_
+15	posibilitatea	posibilitate	NOUN	Ncfsry	Case=Acc,Nom|Definite=Def|Gender=Fem|Number=Sing	18	nsubj:pass	_	_
+16	să	să	PART	Qs	Mood=Sub	18	mark	_	_
+17	fi	fi	AUX	Vanp	Tense=Pres|VerbForm=Inf	18	aux:pass	_	_
+18	rămas	rămâne	VERB	Vmp--sm	Gender=Masc|Number=Sing|VerbForm=Part	3	advcl	_	_
+19	gravidă.	gravidă.	ADV	Yr	Abbr=Yes	18	advmod	_	_

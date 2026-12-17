@@ -1,0 +1,1 @@
+KMeans silhouette score: 0.074894
