@@ -1,7 +1,6 @@
 \pdfoutput=1
 \documentclass[11pt]{article}
 
-% Fara optiunea [review], altfel numele voastre nu apar in PDF
 \usepackage{acl}
 
 \usepackage{times}
@@ -34,16 +33,8 @@
 This paper explores the linguistic characteristics of Romanian and English medical leaflets published by the European Medicines Agency (EMA), as a first step towards assessing their readability. We compiled a bilingual corpus of 2310 leaflets and applied statistical and Natural Language Processing methods, including word frequency analysis, topic modelling, clustering, section classification, PoS tagging, and dependency parsing. The results revealed differences between the two languages, particularly in the use of second-person forms of address, and recurring patterns across leaflet sections. Linear SVM achieved a mean cross-validation accuracy of 99.54\% in section classification. Our findings provide a basis for further research into the accessibility and readability of medical information.
 \end{abstract}
 
-% ================================================================
 \section{Introduction}
 \label{section:intro}
-% OBLIGATORIU. Trebuie sa contina:
-% - ce problema rezolvam
-% - lista cu bullet points: ce a contribuit fiecare membru
-% - rezumatul abordarii
-% - de ce am ales proiectul
-% - ce cercetari exista pe tema (trimitere la sectiunea Related Work)
-% - fiecare autor: ce a invatat si ce ar vrea sa invete
 
 Medical leaflets are intended to provide patients with essential information about their medicines, but are they actually easy to read and understand? Motivated by the importance of accessible medical information, we study the linguistic characteristics of Romanian and English leaflets from the European Medicines Agency (EMA), as a step towards assessing their readability. Our work involved building a bilingual corpus, performing exploratory data analysis, analysing word frequencies using the Poisson distribution, investigating translationese patterns, and exploring NLP methods for topic modelling, section classification, PoS tagging, and dependency parsing. Previous research that informed our approach is discussed in Section~\ref{sec:related}. Through this project, we gained practical experience in PDF text extraction, data processing, and computational linguistic analysis, while identifying challenges that could be addressed through improved extraction methods and further readability research.
 
@@ -55,7 +46,6 @@ The contributions of each team member are as follows:
   \item \textbf{Mario}: carried out topic modelling with LDA and BERTopic, clustering with K-Means, section classification with Naive Bayes, Logistic Regression, Linear SVM, and a Romanian BERT pilot, and the evaluation of PoS tagging and dependency parsing tools.
 \end{itemize}
 
-% ================================================================
 \section{Related Work}
 \label{sec:related}
 
@@ -74,18 +64,11 @@ Unlike their study, we do not use Bayesian inference or the negative binomial di
 \citet{baroni2006new} analyse original and translated Italian geopolitical articles using Support Vector Machines (SVMs) to identify linguistic differences. They experiment with word forms, lemmas, PoS tags and n-grams, achieving 86.7\% accuracy, outperforming the average performance of human participants. Their findings show that features such as personal pronouns can help distinguish translated texts from original ones. This is relevant to our research, as we also analyse pronoun usage, particularly forms of direct address, in Romanian and English medical leaflets.
 
 \subsection{Complexity and Readability}
-% articolele despre complexitate
 
 \subsection{Resources for Romanian}
-% articolele despre resurse pentru romana
 
-% ================================================================
 \section{Approach}
 \label{section:approach}
-% OBLIGATORIU. Fiecare pas explicat pe intelesul cuiva care nu stie subiectul.
-% Trebuie sa contina: link catre repo, ce unelte software am folosit,
-% cat a durat antrenarea/procesarea, ce modele si arhitecturi, trucuri incercate,
-% evaluarea, tabele si figuri.
 
 The code for this project is available in our GitHub repository, which also links to the full corpus: \url{https://github.com/claudiacazacu/medical-leaflets}.
 
@@ -144,7 +127,6 @@ Before applying the experiments, we prepared a clean dataset from the original c
     \item It excluded texts containing fewer than ten words, since they provided too little information for the experiments.
     \item For each remaining text, it stored the document identifier, the section number, and the cleaned text.
 \end{enumerate}
-
 
 \subsubsection{Experiment 1: Topic Modelling with LDA}
 
@@ -220,7 +202,7 @@ BERTopic is another unsupervised topic modelling method \citep{grootendorst2022b
     \item The most representative words are extracted for each topic so that the groups can be interpreted.
 \end{enumerate}
 
-For this experiment, we used the \texttt{paraphrase-multilingual-MiniLM-L12-v2} model to create embeddings for the 6,939 Romanian section texts. The embeddings were normalized before being processed by BERTopic. UMAP used 15 neighbouring points and cosine distance. We used a minimum topic size of 30 texts and requested 12 topic labels. The model produced 11 regular topics and one outlier group containing 111 texts. The separate two-dimensional UMAP projection was used only to visualize the resulting topics.
+For this experiment, we used the \texttt{paraphrase-\allowbreak multilingual-\allowbreak MiniLM-\allowbreak L12-\allowbreak v2} model to create embeddings for the 6,939 Romanian section texts. The embeddings were normalized before being processed by BERTopic. UMAP used 15 neighbouring points and cosine distance. We used a minimum topic size of 30 texts and requested 12 topic labels. The model produced 11 regular topics and one outlier group containing 111 texts. The separate two-dimensional UMAP projection was used only to visualize the resulting topics.
 
 Table~\ref{tab:bertopic_topics} presents the main terms and our interpretation of the topics identified by BERTopic.
 
@@ -278,7 +260,7 @@ For SVM, we used the \texttt{LinearSVC} model. It is a supervised classifier tha
 
 \subsubsection{Romanian BERT}
 
-We also tested a Romanian BERT model, \texttt{dumitrescustefan/bert-base-romanian-cased-v1}, for the same section-classification task. The initial experiment was performed as a small balanced pilot on 360 texts, using one epoch on a CPU. In this experiment, the BERT encoder was kept frozen and only the classification head was trained. The model achieved an accuracy of 0.6232 and a macro-F1 score of 0.6068. We did not include these values in the comparison with the other classifiers because this was not a full fine-tuning experiment and it used a smaller dataset and a different training setup. A complete fine-tuning experiment remains future work.
+We also tested a Romanian BERT model, \texttt{dumitrescustefan/\allowbreak bert-\allowbreak base-\allowbreak romanian-\allowbreak cased-\allowbreak v1}, for the same section-classification task. The initial experiment was performed as a small balanced pilot on 360 texts, using one epoch on a CPU. In this experiment, the BERT encoder was kept frozen and only the classification head was trained. The model achieved an accuracy of 0.6232 and a macro-F1 score of 0.6068. We did not include these values in the comparison with the other classifiers because this was not a full fine-tuning experiment and it used a smaller dataset and a different training setup. A complete fine-tuning experiment remains future work.
 
 \subsection{Complexity with Language Models}
 
@@ -340,8 +322,6 @@ UDPipe & -- & -- & -- \\
 \label{tab:pos_results}
 \end{table}
 
-
-
 \subsection{Results and Discussion}
 \label{sec:results}
 
@@ -349,7 +329,6 @@ The four experiments provided complementary views of the Romanian medical-leafle
 
 The section-classification experiment showed that the original sections could be predicted with high accuracy from the text alone. Among the models evaluated under the same conditions, Linear SVM obtained the best cross-validation results, with an accuracy of 0.9954 and a macro-F1 score of 0.9954. Logistic Regression followed with a macro-F1 score of 0.9938, while Naive Bayes obtained 0.9824. The preliminary BERT pilot obtained lower scores, but it used a smaller dataset and an incomplete training setup, so it was not directly comparable with the other classifiers. Overall, these experiments show that the corpus contains clear recurring patterns and section-specific information, although some texts and topics remain difficult to separate.
 
-% ================================================================
 \section{Limitations}
 \label{section:limitations}
 
@@ -359,24 +338,15 @@ The automatic extraction was not perfect. We excluded 10 medicines, 38 of the re
 
 The Poisson classification is also an easy task. EMA leaflets share fixed phrases, and we kept the section headings in the texts, so the high accuracy does not show that the two sections differ only in their content.
 
-% OBLIGATORIU. Limitari concrete, nu doar "am lucrat pe o singura limba".
-
 The PoS and dependency-parsing evaluation was performed on a relatively small gold standard containing 60 sentences. Therefore, the results may not represent the behaviour of the tools on all Romanian medical leaflets. In addition, UDPipe produced a different tokenization from the gold standard, which prevented a reliable automatic comparison. A better alignment procedure would be needed before including UDPipe in the numerical comparison.
 
 The initial plan included evaluating four Romanian NLP tools: spaCy, Stanza, UDPipe, and Trankit. However, Trankit could not be run because of a compatibility issue with the Python 3.12 environment. Therefore, the reported PoS and parsing results are based on the three tools that could be executed successfully: spaCy, Stanza, and UDPipe. Future work should reproduce the experiment in a compatible environment and include Trankit in the comparison.
 
 The classification results also have limitations. The Romanian BERT experiment was only a pilot: it used 360 texts, one CPU training epoch, and a frozen encoder, while only the classification head was trained. Consequently, its score cannot be compared directly with the fully trained TF--IDF classifiers. A complete fine-tuning experiment on the full training set is still needed.
 
-% ================================================================
 \section{Conclusions and Future Work}
 \label{section:conclusions}
-% OBLIGATORIU, mai informal si sincer:
-% - ce am fi facut altfel si cum se poate imbunatati proiectul
-% - daca ne-a placut si ce am invatat
-% - sugestii pentru proiecte viitoare la curs
 
-% ================================================================
-% Stilul bibliografiei (acl_natbib) e setat deja in acl.sty
 \bibliography{references}
 
 \end{document}
