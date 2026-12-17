@@ -1,0 +1,61 @@
+﻿id,doc_id,drug,section,propozitie,nr_cuvinte,nr_prospecte
+P01,ema_humira,Humira,1,Boala Crohn este o afecțiune inflamatorie a tractului digestiv.,9,1
+P02,ema_edurant,Edurant,1,EDURANT conține rilpivirină care este utilizată în tratamentul infecției cu virusul imunodeficienței umane (HIV).,14,1
+P03,ema_tuzulby,Tuzulby,4,Acestea apar de obicei la începutul tratamentului și pot fi reduse prin administrarea medicamentului cu alimente.,16,1
+P04,ema_rizmoic,Rizmoic,5,A se păstra în ambalajul original pentru a proteja comprimatele de lumină și umiditate.,14,1
+P05,ema_mekinist,Mekinist,2,Medicul dumneavoastră ar putea preleva mostre de sânge pentru a vă monitoriza funcțiile hepatice pe durata administrării medicamentului.,18,1
+P06,ema_aranesp,Aranesp,6,"Substanța activă este darbepoetină alfa, r-HuEPO (eritropoietină obținută prin tehnologie genetică).",12,1
+P07,ema_xerava,Xerava,4,Spuneți imediat medicului dumneavoastră sau asistentei medicale dacă aveți diaree în timpul tratamentului sau după tratament.,16,1
+P08,ema_jivi,Jivi,5,"Acest medicament poate fi păstrat la temperatura camerei (până la 25 °C) pentru o perioadă de până la 6 luni, dacă îl păstrați în cutie.",25,1
+P09,ema_exjade,Exjade,2,"Pe măsură ce pacientul crește, medicul va modifica doza.",9,1
+P10,ema_zoely,Zoely,6,Zoely este disponibil în blistere a câte 28 comprimate filmate (24 comprimate filmate albe active și 4 comprimate filmate galbene placebo) ambalate într-o cutie pliabilă.,26,1
+P11,ema_strimvelis,Strimvelis,5,A se păstra punga de perfuzie în caseta metalică până când este pregătită pentru administrare.,15,1
+P12,ema_mepsevii,Mepsevii,6,Fiecare ml de concentrat conține vestronidază alfa 2 mg.,9,1
+P13,ema_foscan,Foscan,4,Această durere va fi controlată prin administrarea de medicamente împotriva durerii.,11,1
+P14,ema_sutent,Sutent,1,"Spuneți medicului dumneavoastră dacă vă simțiți foarte obosit, simțiți o scurtare a respirației sau aveți picioarele și gleznele umflate.",19,1
+P15,ema_rekovelle,Rekovelle,6,Substanța activă este folitropina delta.,5,1
+P16,ema_evenity,Evenity,2,"Adresați-vă medicului dumneavoastră dacă aveți sau ați avut vreodată probleme renale severe, insuficiență renală sau aveți nevoie de dializă, deoarece acest lucru vă poate crește riscul de scădere a calciului din sânge dacă nu luați suplimente de calciu.",39,1
+P17,ema_obizur,Obizur,1,"În cazul pacienților cu hemofilie dobândită, factorul VIII nu funcționează în mod corespunzător din cauza faptului că pacientul a dezvoltat anticorpi la propriul factor VIII, care neutralizează acest factor al coagulării.",31,1
+P18,ema_enspryng,Enspryng,1,"Afectarea măduvei spinării cauzează slăbiciune și pierderea mobilității membrelor, desensibilizare tactilă și tulburări ale funcției intestinului și vezicii urinare.",19,1
+P19,ema_baqsimi,Baqsimi,5,"Dacă tubul a fost deschis, înlocuiți medicamentul.",7,1
+P20,ema_emcitate,Emcitate,1,Emcitate se utilizează pentru tratamentul tireotoxicozei la pacienții cu deficit de MCT8 (sindrom Allan-Herndon-Dudley).,16,1
+P21,ema_sunosi,Sunosi,5,Nu utilizați acest medicament după data de expirare înscrisă pe cutie și pe flacon/blister după „EXP”.,17,1
+P22,ema_rapamune,Rapamune,2,"În cursul tratamentului cu Rapamune, medicul dumneavoastră va efectua, de asemenea, teste pentru a monitoriza funcționarea rinichilor, nivelurile de lipide (colesterol și/sau trigliceride) din sânge și, posibil, funcționarea ficatului.",30,1
+P23,ema_ultomiris,Ultomiris,4,"Dacă manifestați oricare dintre simptomele infecției meningococice (vezi pct. 2 Simptomele infecției meningococice), trebuie să îl informați imediat pe medicul dumneavoastră.",21,1
+P24,ema_myalepta,Myalepta,6,"Dacă este bine amestecată, soluția de Myalepta trebuie să fie limpede, fără aglomerări sau pulbere uscată, fără bule sau spumă.",20,1
+P25,ema_agamree,Agamree,3,"Găsiți gradația pentru a citi doza în mililitri (ml) de pe piston, așa cum se vede în imaginea din dreapta.",20,1
+P26,ema_ajovy,Ajovy,6,"Nu injectați AJOVY într-o zonă sensibilă, roșie, fierbinte, învinețită, întărită, tatuată sau care prezintă cicatrice sau vergeturi.",18,1
+P27,ema_modigraf,Modigraf,2,"Dacă este necesară efectuarea unor vaccinuri, vă rugăm să îl informați pe medicul dumneavoastră înainte de administrarea lor.",18,1
+P28,ema_akynzeo,Akynzeo,3,"Dacă decideți să nu luați Akynzeo (sau alt medicament similar), este posibil ca administrarea chimioterapiei să vă cauzeze greață și vărsături.",21,1
+P29,ema_pepaxti,Pepaxti,1,"Dacă vi s-a efectuat un transplant de celule stem (o procedură în care celulele care produc sângele sunt eliminate și înlocuite), perioada până la revenirea mielomului multiplu după transplant trebuie să fie de cel puțin 3 ani.",38,1
+P30,ema_lonquex,Lonquex,4,Creșterea numărului de globule albe din sânge.,7,1
+P31,ema_kalydeco,Kalydeco,3,"Luați doza de dimineață și cea de seară la interval de aproximativ 12 ore, împreună cu alimente care conțin grăsimi.",20,1
+P32,ema_ogsiveo,Ogsiveo,2,"De asemenea, veți face teste de sarcină în timpul tratamentului dacă nu mai aveți menstruație sau dacă aveți sângerări menstruale neobișnuite.",21,1
+P33,ema_aclasta,Aclasta,3,"Este important să luați suplimente de calciu și vitamina D (de exemplu, comprimate) conform recomandărilor medicului dumneavoastră.",17,1
+P34,ema_edarbi,Edarbi,6,Edarbi 40 mg: Fiecare comprimat conține azilsartan medoxomil 40 mg (sub formă de potasiu).,14,1
+P35,ema_exparel-liposomal,Exparel liposomal,2,EXPAREL liposomal poate cauza pierderea temporară a senzațiilor sau a mișcării.,11,1
+P36,ema_emselex,Emselex,4,Reacțiile adverse determinate de Emselex sunt de obicei ușoare și temporare.,11,1
+P37,ema_cinryze,Cinryze,6,Conținutul total de proteine al soluției reconstituite este de 15 ± 5 mg/ml.,13,1
+P38,ema_vyjuvek,Vyjuvek,5,Păstrați acest medicament astfel cum v-a recomandat farmacistul dumneavoastră.,10,1
+P39,ema_seffalair-spiromax,Seffalair Spiromax,4,"Pentru a reduce probabilitatea de apariție a reacțiilor adverse, medicul dumneavoastră vă va prescrie cea mai scăzută doză din această combinație de medicamente pentru controlul astmului.",26,1
+P40,ema_xromi,Xromi,3,"Veți utiliza această seringă în cazul în care cantitatea totală pe care trebuie să o luați este mai mică sau egală cu 3 ml (fiecare unitate gradată de 0,1 ml conține 10 mg de hidroxicarbamidă).",36,1
+P41,ema_zeydovio,Zeydovio,5,"Nu utilizați acest medicament dacă soluția nu pare limpede, incoloră și fără particule vizibile.",14,1
+P42,ema_revolade,Revolade,1,TIP este determinată de un număr scăzut de trombocite în sânge (trombocitopenie).,12,1
+P43,ema_skyrizi,Skyrizi,3,"Fiecare doză este de 150 mg, administrată sub forma unei singure injecții.",12,1
+P44,ema_pylclari,Pylclari,1,"Pylclari conține substanța activă piflufolastat (18F), care conține fluor radioactiv (18F).",11,1
+P45,ema_novomix,NovoMix,5,În timpul utilizării sau când este folosit ca rezervă: NovoMix 30 Penfill pe care îl utilizați sau care este transportat ca rezervă nu trebuie păstrat la frigider.,27,1
+P46,ema_erivedge,Erivedge,4,"De asemenea, acesta poate duce la decesul copilului înainte de a se naște sau la scurt timp după ce s-a născut.",22,1
+P47,ema_kimmtrak,Kimmtrak,4,Modificări ale activității electrice a inimii care pot duce la ritmuri ale inimii neregulate grave.,15,1
+P48,ema_nexviadyme,Nexviadyme,3,Nexviadyme vă va fi administrat sub supravegherea unui profesionist din domeniul sănătății cu experiență în tratamentul bolii Pompe.,18,1
+P49,ema_advate,Advate,5,"În acest caz, medicamentul expiră la sfârșitul acestei perioade de 6 luni sau la data de expirare înscrisă pe flaconul cu medicament, în funcție de data care este mai recentă.",30,1
+P50,ema_buprenorphine-neuraxpharm,Buprenorphine Neuraxpharm,2,Adresați-vă medicului dumneavoastră atunci când aveți astfel de simptome.,10,1
+P51,ema_cablivi,Cablivi,3,Puneți seringa cu acul în recipientul pentru eliminarea medicamentelor.,9,1
+P52,ema_twynsta,Twynsta,2,"Twynsta nu este recomandat femeilor care alăptează, iar medicul dumneavoastră poate alege un alt tratament pentru dumneavoastră dacă vreți să alăptați, mai ales în cazul în care copilul dumneavoastră e nou-născut sau a fost născut prematur.",37,2
+P53,ema_fiasp,Fiasp,6,Folosiți întotdeauna contorul de doză și indicatorul de doză pentru a vedea câte unități ați selectat înainte de a injecta insulina.,21,1
+P54,ema_hympavzi,Hympavzi,3,Apoi continuați să injectați medicamentul așa cum este programat.,9,1
+P55,ema_mysimba,Mysimba,1,Tratamentul cu Mysimba poate fi întrerupt de către medicul dumneavoastră după 16 săptămâni dacă nu ați scăzut cu cel puțin 5 procente din greutatea corporală inițială.,26,1
+P56,ema_mresvia,mResvia,5,Nu se refrigerează după păstrarea la 8 °C - 25 °C.,10,1
+P57,ema_deqsiga,Deqsiga,2,Medicul dumneavoastră va decide dacă trebuie să utilizați sau să continuați tratamentul cu diuretice de ansă.,16,1
+P58,ema_cevenfacta,Cevenfacta,3,"Furnizorul dumneavoastră de asistență medicală vă va spune cât medicament CEVENFACTA să utilizați și când să utilizați acest medicament pe baza greutății, stării și tipului dumneavoastră de sângerare.",28,1
+P59,ema_taltz,Taltz,6,Spălați-vă mâinile înainte de injectarea medicamentului.,7,1
+P60,ema_tresiba,Tresiba,4,"Poate fi necesar să vă măsurați concentrația de zahăr din sânge de mai multe ori deoarece în cazul tuturor insulinelor bazale, revenirea după o perioadă de scădere a concentrației de zahăr din sânge poate fi întârziată.",36,1
