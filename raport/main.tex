@@ -352,6 +352,13 @@ The section-classification experiment showed that the original sections could be
 % ================================================================
 \section{Limitations}
 \label{section:limitations}
+
+Our corpus contains only leaflets published by the EMA, without generics and biosimilars, so the results may not apply to all medicines available in Romania. It also has no leaflets originally written in Romanian. Because of this, we cannot tell whether the frequent use of second-person forms of address comes from the English versions or from the polite style of Romanian.
+
+The automatic extraction was not perfect. We excluded 10 medicines, 38 of the remaining 2310 leaflets are missing at least one section, and a few leaflets still contain the list of local representatives.
+
+The Poisson classification is also an easy task. EMA leaflets share fixed phrases, and we kept the section headings in the texts, so the high accuracy does not show that the two sections differ only in their content.
+
 % OBLIGATORIU. Limitari concrete, nu doar "am lucrat pe o singura limba".
 
 The PoS and dependency-parsing evaluation was performed on a relatively small gold standard containing 60 sentences. Therefore, the results may not represent the behaviour of the tools on all Romanian medical leaflets. In addition, UDPipe produced a different tokenization from the gold standard, which prevented a reliable automatic comparison. A better alignment procedure would be needed before including UDPipe in the numerical comparison.
