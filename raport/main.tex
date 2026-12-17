@@ -44,12 +44,16 @@
 % - de ce am ales proiectul
 % - ce cercetari exista pe tema (trimitere la sectiunea Related Work)
 % - fiecare autor: ce a invatat si ce ar vrea sa invete
-%
-% \begin{itemize}
-%   \item \textbf{Claudia-Mihaela Cazacu}: ...
-%   \item \textbf{Melysa Sali}: ...
-%   \item \textbf{Mario-Alexandru Neica}: ...
-% \end{itemize}
+
+Medical leaflets are intended to provide patients with essential information about their medicines, but are they actually easy to read and understand? Motivated by the importance of accessible medical information, we study the linguistic characteristics of Romanian and English leaflets from the European Medicines Agency (EMA), as a step towards assessing their readability. Our work involved building a bilingual corpus, performing exploratory data analysis, analysing word frequencies using the Poisson distribution, investigating translationese patterns, and exploring NLP methods for topic modelling, section classification, PoS tagging, and dependency parsing. Previous research that informed our approach is discussed in Section~\ref{sec:related}. Through this project, we gained practical experience in PDF text extraction, data processing, and computational linguistic analysis, while identifying challenges that could be addressed through improved extraction methods and further readability research.
+
+The contributions of each team member are as follows:
+
+\begin{itemize}
+  \item \textbf{Claudia-Mihaela Cazacu}: built the bilingual corpus (medicine selection, PDF download, text extraction, and section splitting) and carried out the exploratory data analysis, the Poisson analysis of discriminative words, and the translationese analysis.
+  \item \textbf{Melysa Sali}:
+  \item \textbf{Mario-Alexandru Neica}: carried out topic modelling with LDA and BERTopic, clustering with K-Means, section classification with Naive Bayes, Logistic Regression, Linear SVM, and a Romanian BERT pilot, and the evaluation of PoS tagging and dependency parsing tools.
+\end{itemize}
 
 % ================================================================
 \section{Related Work}
