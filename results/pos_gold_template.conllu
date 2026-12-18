@@ -1,0 +1,1397 @@
+# sent_id = 1
+# text = Utilizați întotdeauna acest medicament exact așa cum v-a spus medicul dumneavoastră sau farmacistul.
+1	Utilizați	_	_	_	_	_	_	_	_
+2	întotdeauna	_	_	_	_	_	_	_	_
+3	acest	_	_	_	_	_	_	_	_
+4	medicament	_	_	_	_	_	_	_	_
+5	exact	_	_	_	_	_	_	_	_
+6	așa	_	_	_	_	_	_	_	_
+7	cum	_	_	_	_	_	_	_	_
+8	v	_	_	_	_	_	_	_	_
+9	-	_	_	_	_	_	_	_	_
+10	a	_	_	_	_	_	_	_	_
+11	spus	_	_	_	_	_	_	_	_
+12	medicul	_	_	_	_	_	_	_	_
+13	dumneavoastră	_	_	_	_	_	_	_	_
+14	sau	_	_	_	_	_	_	_	_
+15	farmacistul	_	_	_	_	_	_	_	_
+16	.	_	_	_	_	_	_	_	_
+
+# sent_id = 2
+# text = Discutați cu medicul dumneavoastră sau cu farmacistul dacă nu sunteți sigur.
+1	Discutați	_	_	_	_	_	_	_	_
+2	cu	_	_	_	_	_	_	_	_
+3	medicul	_	_	_	_	_	_	_	_
+4	dumneavoastră	_	_	_	_	_	_	_	_
+5	sau	_	_	_	_	_	_	_	_
+6	cu	_	_	_	_	_	_	_	_
+7	farmacistul	_	_	_	_	_	_	_	_
+8	dacă	_	_	_	_	_	_	_	_
+9	nu	_	_	_	_	_	_	_	_
+10	sunteți	_	_	_	_	_	_	_	_
+11	sigur	_	_	_	_	_	_	_	_
+12	.	_	_	_	_	_	_	_	_
+
+# sent_id = 3
+# text = Doza recomandată este de o picătură într-un ochi sau în ambii, de două ori pe zi – dimineața și seara.
+1	Doza	_	_	_	_	_	_	_	_
+2	recomandată	_	_	_	_	_	_	_	_
+3	este	_	_	_	_	_	_	_	_
+4	de	_	_	_	_	_	_	_	_
+5	o	_	_	_	_	_	_	_	_
+6	picătură	_	_	_	_	_	_	_	_
+7	într	_	_	_	_	_	_	_	_
+8	-	_	_	_	_	_	_	_	_
+9	un	_	_	_	_	_	_	_	_
+10	ochi	_	_	_	_	_	_	_	_
+11	sau	_	_	_	_	_	_	_	_
+12	în	_	_	_	_	_	_	_	_
+13	ambii	_	_	_	_	_	_	_	_
+14	,	_	_	_	_	_	_	_	_
+15	de	_	_	_	_	_	_	_	_
+16	două	_	_	_	_	_	_	_	_
+17	ori	_	_	_	_	_	_	_	_
+18	pe	_	_	_	_	_	_	_	_
+19	zi	_	_	_	_	_	_	_	_
+20	–	_	_	_	_	_	_	_	_
+21	dimineața	_	_	_	_	_	_	_	_
+22	și	_	_	_	_	_	_	_	_
+23	seara	_	_	_	_	_	_	_	_
+24	.	_	_	_	_	_	_	_	_
+
+# sent_id = 4
+# text = Administrați-vă în acest mod picăturile, dacă medicul nu v-a sfătuit să procedați altfel.
+1	Administrați	_	_	_	_	_	_	_	_
+2	-	_	_	_	_	_	_	_	_
+3	vă	_	_	_	_	_	_	_	_
+4	în	_	_	_	_	_	_	_	_
+5	acest	_	_	_	_	_	_	_	_
+6	mod	_	_	_	_	_	_	_	_
+7	picăturile	_	_	_	_	_	_	_	_
+8	,	_	_	_	_	_	_	_	_
+9	dacă	_	_	_	_	_	_	_	_
+10	medicul	_	_	_	_	_	_	_	_
+11	nu	_	_	_	_	_	_	_	_
+12	v	_	_	_	_	_	_	_	_
+13	-	_	_	_	_	_	_	_	_
+14	a	_	_	_	_	_	_	_	_
+15	sfătuit	_	_	_	_	_	_	_	_
+16	să	_	_	_	_	_	_	_	_
+17	procedați	_	_	_	_	_	_	_	_
+18	altfel	_	_	_	_	_	_	_	_
+19	.	_	_	_	_	_	_	_	_
+
+# sent_id = 5
+# text = Utilizați Opatanol pentru ambii ochi numai la indicația medicului.
+1	Utilizați	_	_	_	_	_	_	_	_
+2	Opatanol	_	_	_	_	_	_	_	_
+3	pentru	_	_	_	_	_	_	_	_
+4	ambii	_	_	_	_	_	_	_	_
+5	ochi	_	_	_	_	_	_	_	_
+6	numai	_	_	_	_	_	_	_	_
+7	la	_	_	_	_	_	_	_	_
+8	indicația	_	_	_	_	_	_	_	_
+9	medicului	_	_	_	_	_	_	_	_
+10	.	_	_	_	_	_	_	_	_
+
+# sent_id = 6
+# text = Urmați tratamentul atâta timp cât medicul v-a sfătuit să o faceți.
+1	Urmați	_	_	_	_	_	_	_	_
+2	tratamentul	_	_	_	_	_	_	_	_
+3	atâta	_	_	_	_	_	_	_	_
+4	timp	_	_	_	_	_	_	_	_
+5	cât	_	_	_	_	_	_	_	_
+6	medicul	_	_	_	_	_	_	_	_
+7	v	_	_	_	_	_	_	_	_
+8	-	_	_	_	_	_	_	_	_
+9	a	_	_	_	_	_	_	_	_
+10	sfătuit	_	_	_	_	_	_	_	_
+11	să	_	_	_	_	_	_	_	_
+12	o	_	_	_	_	_	_	_	_
+13	faceți	_	_	_	_	_	_	_	_
+14	.	_	_	_	_	_	_	_	_
+
+# sent_id = 7
+# text = Opatanol trebuie utilizat numai ca picături pentru ochi.
+1	Opatanol	_	_	_	_	_	_	_	_
+2	trebuie	_	_	_	_	_	_	_	_
+3	utilizat	_	_	_	_	_	_	_	_
+4	numai	_	_	_	_	_	_	_	_
+5	ca	_	_	_	_	_	_	_	_
+6	picături	_	_	_	_	_	_	_	_
+7	pentru	_	_	_	_	_	_	_	_
+8	ochi	_	_	_	_	_	_	_	_
+9	.	_	_	_	_	_	_	_	_
+
+# sent_id = 8
+# text = Cum să utilizați Opatanol (continuare) Cât Opatanol trebuie să vă administrați vezi partea 1 • Luați flaconul de Opatanol și o oglindă.
+1	Cum	_	_	_	_	_	_	_	_
+2	să	_	_	_	_	_	_	_	_
+3	utilizați	_	_	_	_	_	_	_	_
+4	Opatanol	_	_	_	_	_	_	_	_
+5	(	_	_	_	_	_	_	_	_
+6	continuare	_	_	_	_	_	_	_	_
+7	)	_	_	_	_	_	_	_	_
+8	Cât	_	_	_	_	_	_	_	_
+9	Opatanol	_	_	_	_	_	_	_	_
+10	trebuie	_	_	_	_	_	_	_	_
+11	să	_	_	_	_	_	_	_	_
+12	vă	_	_	_	_	_	_	_	_
+13	administrați	_	_	_	_	_	_	_	_
+14	vezi	_	_	_	_	_	_	_	_
+15	partea	_	_	_	_	_	_	_	_
+16	1	_	_	_	_	_	_	_	_
+17	•	_	_	_	_	_	_	_	_
+18	Luați	_	_	_	_	_	_	_	_
+19	flaconul	_	_	_	_	_	_	_	_
+20	de	_	_	_	_	_	_	_	_
+21	Opatanol	_	_	_	_	_	_	_	_
+22	și	_	_	_	_	_	_	_	_
+23	o	_	_	_	_	_	_	_	_
+24	oglindă	_	_	_	_	_	_	_	_
+25	.	_	_	_	_	_	_	_	_
+
+# sent_id = 9
+# text = • După îndepărtarea capacului, în cazul în care colierul de protecție este desprins, îndepărtați-l înainte de a utiliza medicamentul.
+1	•	_	_	_	_	_	_	_	_
+2	După	_	_	_	_	_	_	_	_
+3	îndepărtarea	_	_	_	_	_	_	_	_
+4	capacului	_	_	_	_	_	_	_	_
+5	,	_	_	_	_	_	_	_	_
+6	în	_	_	_	_	_	_	_	_
+7	cazul	_	_	_	_	_	_	_	_
+8	în	_	_	_	_	_	_	_	_
+9	care	_	_	_	_	_	_	_	_
+10	colierul	_	_	_	_	_	_	_	_
+11	de	_	_	_	_	_	_	_	_
+12	protecție	_	_	_	_	_	_	_	_
+13	este	_	_	_	_	_	_	_	_
+14	desprins	_	_	_	_	_	_	_	_
+15	,	_	_	_	_	_	_	_	_
+16	îndepărtați	_	_	_	_	_	_	_	_
+17	-	_	_	_	_	_	_	_	_
+18	l	_	_	_	_	_	_	_	_
+19	înainte	_	_	_	_	_	_	_	_
+20	de	_	_	_	_	_	_	_	_
+21	a	_	_	_	_	_	_	_	_
+22	utiliza	_	_	_	_	_	_	_	_
+23	medicamentul	_	_	_	_	_	_	_	_
+24	.	_	_	_	_	_	_	_	_
+
+# sent_id = 10
+# text = • Țineți flaconul între degetul mare și cel mijlociu, cu vârful în jos.
+1	•	_	_	_	_	_	_	_	_
+2	Țineți	_	_	_	_	_	_	_	_
+3	flaconul	_	_	_	_	_	_	_	_
+4	între	_	_	_	_	_	_	_	_
+5	degetul	_	_	_	_	_	_	_	_
+6	mare	_	_	_	_	_	_	_	_
+7	și	_	_	_	_	_	_	_	_
+8	cel	_	_	_	_	_	_	_	_
+9	mijlociu	_	_	_	_	_	_	_	_
+10	,	_	_	_	_	_	_	_	_
+11	cu	_	_	_	_	_	_	_	_
+12	vârful	_	_	_	_	_	_	_	_
+13	în	_	_	_	_	_	_	_	_
+14	jos	_	_	_	_	_	_	_	_
+15	.	_	_	_	_	_	_	_	_
+
+# sent_id = 11
+# text = Ca toate medicamentele, acest medicament poate provoca reacții adverse, cu toate că nu apar la toate persoanele.
+1	Ca	_	_	_	_	_	_	_	_
+2	toate	_	_	_	_	_	_	_	_
+3	medicamentele	_	_	_	_	_	_	_	_
+4	,	_	_	_	_	_	_	_	_
+5	acest	_	_	_	_	_	_	_	_
+6	medicament	_	_	_	_	_	_	_	_
+7	poate	_	_	_	_	_	_	_	_
+8	provoca	_	_	_	_	_	_	_	_
+9	reacții	_	_	_	_	_	_	_	_
+10	adverse	_	_	_	_	_	_	_	_
+11	,	_	_	_	_	_	_	_	_
+12	cu	_	_	_	_	_	_	_	_
+13	toate	_	_	_	_	_	_	_	_
+14	că	_	_	_	_	_	_	_	_
+15	nu	_	_	_	_	_	_	_	_
+16	apar	_	_	_	_	_	_	_	_
+17	la	_	_	_	_	_	_	_	_
+18	toate	_	_	_	_	_	_	_	_
+19	persoanele	_	_	_	_	_	_	_	_
+20	.	_	_	_	_	_	_	_	_
+
+# sent_id = 12
+# text = Toate cele de mai sus pot fi semnele unui accident vascular cerebral.
+1	Toate	_	_	_	_	_	_	_	_
+2	cele	_	_	_	_	_	_	_	_
+3	de	_	_	_	_	_	_	_	_
+4	mai	_	_	_	_	_	_	_	_
+5	sus	_	_	_	_	_	_	_	_
+6	pot	_	_	_	_	_	_	_	_
+7	fi	_	_	_	_	_	_	_	_
+8	semnele	_	_	_	_	_	_	_	_
+9	unui	_	_	_	_	_	_	_	_
+10	accident	_	_	_	_	_	_	_	_
+11	vascular	_	_	_	_	_	_	_	_
+12	cerebral	_	_	_	_	_	_	_	_
+13	.	_	_	_	_	_	_	_	_
+
+# sent_id = 13
+# text = Accidentul vascular cerebral este o reacție adversă mai puțin frecventă a Efient la pacienții care nu au avut niciodată un accident vascular cerebral sau un accident ischemic tranzitor (AIT).
+1	Accidentul	_	_	_	_	_	_	_	_
+2	vascular	_	_	_	_	_	_	_	_
+3	cerebral	_	_	_	_	_	_	_	_
+4	este	_	_	_	_	_	_	_	_
+5	o	_	_	_	_	_	_	_	_
+6	reacție	_	_	_	_	_	_	_	_
+7	adversă	_	_	_	_	_	_	_	_
+8	mai	_	_	_	_	_	_	_	_
+9	puțin	_	_	_	_	_	_	_	_
+10	frecventă	_	_	_	_	_	_	_	_
+11	a	_	_	_	_	_	_	_	_
+12	Efient	_	_	_	_	_	_	_	_
+13	la	_	_	_	_	_	_	_	_
+14	pacienții	_	_	_	_	_	_	_	_
+15	care	_	_	_	_	_	_	_	_
+16	nu	_	_	_	_	_	_	_	_
+17	au	_	_	_	_	_	_	_	_
+18	avut	_	_	_	_	_	_	_	_
+19	niciodată	_	_	_	_	_	_	_	_
+20	un	_	_	_	_	_	_	_	_
+21	accident	_	_	_	_	_	_	_	_
+22	vascular	_	_	_	_	_	_	_	_
+23	cerebral	_	_	_	_	_	_	_	_
+24	sau	_	_	_	_	_	_	_	_
+25	un	_	_	_	_	_	_	_	_
+26	accident	_	_	_	_	_	_	_	_
+27	ischemic	_	_	_	_	_	_	_	_
+28	tranzitor	_	_	_	_	_	_	_	_
+29	(	_	_	_	_	_	_	_	_
+30	AIT	_	_	_	_	_	_	_	_
+31	)	_	_	_	_	_	_	_	_
+32	.	_	_	_	_	_	_	_	_
+
+# sent_id = 14
+# text = De asemeni, contactați imediat medicul dumneavoastră dacă observați oricare dintre următoarele: • Febră, vânătăi sub piele care pot apare ca vânătăi roșii punctiforme, cu sau fără oboseală extremă inexplicabilă, confuzie, colorația galbenă a ochilor (icter) (vezi pct.
+1	De	_	_	_	_	_	_	_	_
+2	asemeni	_	_	_	_	_	_	_	_
+3	,	_	_	_	_	_	_	_	_
+4	contactați	_	_	_	_	_	_	_	_
+5	imediat	_	_	_	_	_	_	_	_
+6	medicul	_	_	_	_	_	_	_	_
+7	dumneavoastră	_	_	_	_	_	_	_	_
+8	dacă	_	_	_	_	_	_	_	_
+9	observați	_	_	_	_	_	_	_	_
+10	oricare	_	_	_	_	_	_	_	_
+11	dintre	_	_	_	_	_	_	_	_
+12	următoarele	_	_	_	_	_	_	_	_
+13	:	_	_	_	_	_	_	_	_
+14	•	_	_	_	_	_	_	_	_
+15	Febră	_	_	_	_	_	_	_	_
+16	,	_	_	_	_	_	_	_	_
+17	vânătăi	_	_	_	_	_	_	_	_
+18	sub	_	_	_	_	_	_	_	_
+19	piele	_	_	_	_	_	_	_	_
+20	care	_	_	_	_	_	_	_	_
+21	pot	_	_	_	_	_	_	_	_
+22	apare	_	_	_	_	_	_	_	_
+23	ca	_	_	_	_	_	_	_	_
+24	vânătăi	_	_	_	_	_	_	_	_
+25	roșii	_	_	_	_	_	_	_	_
+26	punctiforme	_	_	_	_	_	_	_	_
+27	,	_	_	_	_	_	_	_	_
+28	cu	_	_	_	_	_	_	_	_
+29	sau	_	_	_	_	_	_	_	_
+30	fără	_	_	_	_	_	_	_	_
+31	oboseală	_	_	_	_	_	_	_	_
+32	extremă	_	_	_	_	_	_	_	_
+33	inexplicabilă	_	_	_	_	_	_	_	_
+34	,	_	_	_	_	_	_	_	_
+35	confuzie	_	_	_	_	_	_	_	_
+36	,	_	_	_	_	_	_	_	_
+37	colorația	_	_	_	_	_	_	_	_
+38	galbenă	_	_	_	_	_	_	_	_
+39	a	_	_	_	_	_	_	_	_
+40	ochilor	_	_	_	_	_	_	_	_
+41	(	_	_	_	_	_	_	_	_
+42	icter	_	_	_	_	_	_	_	_
+43	)	_	_	_	_	_	_	_	_
+44	(	_	_	_	_	_	_	_	_
+45	vezi	_	_	_	_	_	_	_	_
+46	pct	_	_	_	_	_	_	_	_
+47	.	_	_	_	_	_	_	_	_
+
+# sent_id = 15
+# text = 2 “Ce trebuie să știți înainte să luați Efient”).
+1	2	_	_	_	_	_	_	_	_
+2	“	_	_	_	_	_	_	_	_
+3	Ce	_	_	_	_	_	_	_	_
+4	trebuie	_	_	_	_	_	_	_	_
+5	să	_	_	_	_	_	_	_	_
+6	știți	_	_	_	_	_	_	_	_
+7	înainte	_	_	_	_	_	_	_	_
+8	să	_	_	_	_	_	_	_	_
+9	luați	_	_	_	_	_	_	_	_
+10	Efient	_	_	_	_	_	_	_	_
+11	”	_	_	_	_	_	_	_	_
+12	)	_	_	_	_	_	_	_	_
+13	.	_	_	_	_	_	_	_	_
+
+# sent_id = 16
+# text = • Erupție trecătoare pe piele, mâncărime, față umflată, buze/limbă umflate, sau scurtarea respirației.
+1	•	_	_	_	_	_	_	_	_
+2	Erupție	_	_	_	_	_	_	_	_
+3	trecătoare	_	_	_	_	_	_	_	_
+4	pe	_	_	_	_	_	_	_	_
+5	piele	_	_	_	_	_	_	_	_
+6	,	_	_	_	_	_	_	_	_
+7	mâncărime	_	_	_	_	_	_	_	_
+8	,	_	_	_	_	_	_	_	_
+9	față	_	_	_	_	_	_	_	_
+10	umflată	_	_	_	_	_	_	_	_
+11	,	_	_	_	_	_	_	_	_
+12	buze	_	_	_	_	_	_	_	_
+13	/	_	_	_	_	_	_	_	_
+14	limbă	_	_	_	_	_	_	_	_
+15	umflate	_	_	_	_	_	_	_	_
+16	,	_	_	_	_	_	_	_	_
+17	sau	_	_	_	_	_	_	_	_
+18	scurtarea	_	_	_	_	_	_	_	_
+19	respirației	_	_	_	_	_	_	_	_
+20	.	_	_	_	_	_	_	_	_
+
+# sent_id = 17
+# text = Acestea pot fi semne ale unei reacții alergice severe (vezi pct.
+1	Acestea	_	_	_	_	_	_	_	_
+2	pot	_	_	_	_	_	_	_	_
+3	fi	_	_	_	_	_	_	_	_
+4	semne	_	_	_	_	_	_	_	_
+5	ale	_	_	_	_	_	_	_	_
+6	unei	_	_	_	_	_	_	_	_
+7	reacții	_	_	_	_	_	_	_	_
+8	alergice	_	_	_	_	_	_	_	_
+9	severe	_	_	_	_	_	_	_	_
+10	(	_	_	_	_	_	_	_	_
+11	vezi	_	_	_	_	_	_	_	_
+12	pct	_	_	_	_	_	_	_	_
+13	.	_	_	_	_	_	_	_	_
+
+# sent_id = 18
+# text = 2 “Ce trebuie să știți înainte să luați Efient”).
+1	2	_	_	_	_	_	_	_	_
+2	“	_	_	_	_	_	_	_	_
+3	Ce	_	_	_	_	_	_	_	_
+4	trebuie	_	_	_	_	_	_	_	_
+5	să	_	_	_	_	_	_	_	_
+6	știți	_	_	_	_	_	_	_	_
+7	înainte	_	_	_	_	_	_	_	_
+8	să	_	_	_	_	_	_	_	_
+9	luați	_	_	_	_	_	_	_	_
+10	Efient	_	_	_	_	_	_	_	_
+11	”	_	_	_	_	_	_	_	_
+12	)	_	_	_	_	_	_	_	_
+13	.	_	_	_	_	_	_	_	_
+
+# sent_id = 19
+# text = Anunțați cât mai repede medicul dumneavoastră dacă observați oricare dintre următoarele: • Sânge în urină, • Sângerări de la nivelul rectului, sânge în fecale sau fecale de culoare neagră, • Sângerare ce nu poate fi oprită, de exemplu în urma unei tăieturi.
+1	Anunțați	_	_	_	_	_	_	_	_
+2	cât	_	_	_	_	_	_	_	_
+3	mai	_	_	_	_	_	_	_	_
+4	repede	_	_	_	_	_	_	_	_
+5	medicul	_	_	_	_	_	_	_	_
+6	dumneavoastră	_	_	_	_	_	_	_	_
+7	dacă	_	_	_	_	_	_	_	_
+8	observați	_	_	_	_	_	_	_	_
+9	oricare	_	_	_	_	_	_	_	_
+10	dintre	_	_	_	_	_	_	_	_
+11	următoarele	_	_	_	_	_	_	_	_
+12	:	_	_	_	_	_	_	_	_
+13	•	_	_	_	_	_	_	_	_
+14	Sânge	_	_	_	_	_	_	_	_
+15	în	_	_	_	_	_	_	_	_
+16	urină	_	_	_	_	_	_	_	_
+17	,	_	_	_	_	_	_	_	_
+18	•	_	_	_	_	_	_	_	_
+19	Sângerări	_	_	_	_	_	_	_	_
+20	de	_	_	_	_	_	_	_	_
+21	la	_	_	_	_	_	_	_	_
+22	nivelul	_	_	_	_	_	_	_	_
+23	rectului	_	_	_	_	_	_	_	_
+24	,	_	_	_	_	_	_	_	_
+25	sânge	_	_	_	_	_	_	_	_
+26	în	_	_	_	_	_	_	_	_
+27	fecale	_	_	_	_	_	_	_	_
+28	sau	_	_	_	_	_	_	_	_
+29	fecale	_	_	_	_	_	_	_	_
+30	de	_	_	_	_	_	_	_	_
+31	culoare	_	_	_	_	_	_	_	_
+32	neagră	_	_	_	_	_	_	_	_
+33	,	_	_	_	_	_	_	_	_
+34	•	_	_	_	_	_	_	_	_
+35	Sângerare	_	_	_	_	_	_	_	_
+36	ce	_	_	_	_	_	_	_	_
+37	nu	_	_	_	_	_	_	_	_
+38	poate	_	_	_	_	_	_	_	_
+39	fi	_	_	_	_	_	_	_	_
+40	oprită	_	_	_	_	_	_	_	_
+41	,	_	_	_	_	_	_	_	_
+42	de	_	_	_	_	_	_	_	_
+43	exemplu	_	_	_	_	_	_	_	_
+44	în	_	_	_	_	_	_	_	_
+45	urma	_	_	_	_	_	_	_	_
+46	unei	_	_	_	_	_	_	_	_
+47	tăieturi	_	_	_	_	_	_	_	_
+48	.	_	_	_	_	_	_	_	_
+
+# sent_id = 20
+# text = Toate cele de mai sus pot fi semne de sângerare, cea mai frecventă reacție adversă a Efient.
+1	Toate	_	_	_	_	_	_	_	_
+2	cele	_	_	_	_	_	_	_	_
+3	de	_	_	_	_	_	_	_	_
+4	mai	_	_	_	_	_	_	_	_
+5	sus	_	_	_	_	_	_	_	_
+6	pot	_	_	_	_	_	_	_	_
+7	fi	_	_	_	_	_	_	_	_
+8	semne	_	_	_	_	_	_	_	_
+9	de	_	_	_	_	_	_	_	_
+10	sângerare	_	_	_	_	_	_	_	_
+11	,	_	_	_	_	_	_	_	_
+12	cea	_	_	_	_	_	_	_	_
+13	mai	_	_	_	_	_	_	_	_
+14	frecventă	_	_	_	_	_	_	_	_
+15	reacție	_	_	_	_	_	_	_	_
+16	adversă	_	_	_	_	_	_	_	_
+17	a	_	_	_	_	_	_	_	_
+18	Efient	_	_	_	_	_	_	_	_
+19	.	_	_	_	_	_	_	_	_
+
+# sent_id = 21
+# text = Nu luați Emtriva • Dacă sunteți alergic la emtricitabină sau la oricare dintre celelalte componente ale acestui medicament (enumerate la pct.
+1	Nu	_	_	_	_	_	_	_	_
+2	luați	_	_	_	_	_	_	_	_
+3	Emtriva	_	_	_	_	_	_	_	_
+4	•	_	_	_	_	_	_	_	_
+5	Dacă	_	_	_	_	_	_	_	_
+6	sunteți	_	_	_	_	_	_	_	_
+7	alergic	_	_	_	_	_	_	_	_
+8	la	_	_	_	_	_	_	_	_
+9	emtricitabină	_	_	_	_	_	_	_	_
+10	sau	_	_	_	_	_	_	_	_
+11	la	_	_	_	_	_	_	_	_
+12	oricare	_	_	_	_	_	_	_	_
+13	dintre	_	_	_	_	_	_	_	_
+14	celelalte	_	_	_	_	_	_	_	_
+15	componente	_	_	_	_	_	_	_	_
+16	ale	_	_	_	_	_	_	_	_
+17	acestui	_	_	_	_	_	_	_	_
+18	medicament	_	_	_	_	_	_	_	_
+19	(	_	_	_	_	_	_	_	_
+20	enumerate	_	_	_	_	_	_	_	_
+21	la	_	_	_	_	_	_	_	_
+22	pct	_	_	_	_	_	_	_	_
+23	.	_	_	_	_	_	_	_	_
+
+# sent_id = 22
+# text =  Dacă acest lucru este valabil în cazul dumneavoastră, spuneți imediat medicului dumneavoastră.
+1		_	_	_	_	_	_	_	_
+2	Dacă	_	_	_	_	_	_	_	_
+3	acest	_	_	_	_	_	_	_	_
+4	lucru	_	_	_	_	_	_	_	_
+5	este	_	_	_	_	_	_	_	_
+6	valabil	_	_	_	_	_	_	_	_
+7	în	_	_	_	_	_	_	_	_
+8	cazul	_	_	_	_	_	_	_	_
+9	dumneavoastră	_	_	_	_	_	_	_	_
+10	,	_	_	_	_	_	_	_	_
+11	spuneți	_	_	_	_	_	_	_	_
+12	imediat	_	_	_	_	_	_	_	_
+13	medicului	_	_	_	_	_	_	_	_
+14	dumneavoastră	_	_	_	_	_	_	_	_
+15	.	_	_	_	_	_	_	_	_
+
+# sent_id = 23
+# text = Atenționări și precauții • Spuneți medicului dumneavoastră dacă ați suferit de boli de rinichi sau dacă analizele au indicat că aveți probleme cu rinichii.
+1	Atenționări	_	_	_	_	_	_	_	_
+2	și	_	_	_	_	_	_	_	_
+3	precauții	_	_	_	_	_	_	_	_
+4	•	_	_	_	_	_	_	_	_
+5	Spuneți	_	_	_	_	_	_	_	_
+6	medicului	_	_	_	_	_	_	_	_
+7	dumneavoastră	_	_	_	_	_	_	_	_
+8	dacă	_	_	_	_	_	_	_	_
+9	ați	_	_	_	_	_	_	_	_
+10	suferit	_	_	_	_	_	_	_	_
+11	de	_	_	_	_	_	_	_	_
+12	boli	_	_	_	_	_	_	_	_
+13	de	_	_	_	_	_	_	_	_
+14	rinichi	_	_	_	_	_	_	_	_
+15	sau	_	_	_	_	_	_	_	_
+16	dacă	_	_	_	_	_	_	_	_
+17	analizele	_	_	_	_	_	_	_	_
+18	au	_	_	_	_	_	_	_	_
+19	indicat	_	_	_	_	_	_	_	_
+20	că	_	_	_	_	_	_	_	_
+21	aveți	_	_	_	_	_	_	_	_
+22	probleme	_	_	_	_	_	_	_	_
+23	cu	_	_	_	_	_	_	_	_
+24	rinichii	_	_	_	_	_	_	_	_
+25	.	_	_	_	_	_	_	_	_
+
+# sent_id = 24
+# text = Înainte de începerea tratamentului, medicul dumneavoastră vă poate solicita analize de sânge pentru evaluarea funcției rinichilor și vă poate recomanda să luați capsulele mai rar sau vă poate prescrie Emtriva soluție orală.
+1	Înainte	_	_	_	_	_	_	_	_
+2	de	_	_	_	_	_	_	_	_
+3	începerea	_	_	_	_	_	_	_	_
+4	tratamentului	_	_	_	_	_	_	_	_
+5	,	_	_	_	_	_	_	_	_
+6	medicul	_	_	_	_	_	_	_	_
+7	dumneavoastră	_	_	_	_	_	_	_	_
+8	vă	_	_	_	_	_	_	_	_
+9	poate	_	_	_	_	_	_	_	_
+10	solicita	_	_	_	_	_	_	_	_
+11	analize	_	_	_	_	_	_	_	_
+12	de	_	_	_	_	_	_	_	_
+13	sânge	_	_	_	_	_	_	_	_
+14	pentru	_	_	_	_	_	_	_	_
+15	evaluarea	_	_	_	_	_	_	_	_
+16	funcției	_	_	_	_	_	_	_	_
+17	rinichilor	_	_	_	_	_	_	_	_
+18	și	_	_	_	_	_	_	_	_
+19	vă	_	_	_	_	_	_	_	_
+20	poate	_	_	_	_	_	_	_	_
+21	recomanda	_	_	_	_	_	_	_	_
+22	să	_	_	_	_	_	_	_	_
+23	luați	_	_	_	_	_	_	_	_
+24	capsulele	_	_	_	_	_	_	_	_
+25	mai	_	_	_	_	_	_	_	_
+26	rar	_	_	_	_	_	_	_	_
+27	sau	_	_	_	_	_	_	_	_
+28	vă	_	_	_	_	_	_	_	_
+29	poate	_	_	_	_	_	_	_	_
+30	prescrie	_	_	_	_	_	_	_	_
+31	Emtriva	_	_	_	_	_	_	_	_
+32	soluție	_	_	_	_	_	_	_	_
+33	orală	_	_	_	_	_	_	_	_
+34	.	_	_	_	_	_	_	_	_
+
+# sent_id = 25
+# text = De asemenea, medicul dumneavoastră poate solicita analize de sânge pe durata tratamentului, pentru a vă monitoriza rinichii.
+1	De	_	_	_	_	_	_	_	_
+2	asemenea	_	_	_	_	_	_	_	_
+3	,	_	_	_	_	_	_	_	_
+4	medicul	_	_	_	_	_	_	_	_
+5	dumneavoastră	_	_	_	_	_	_	_	_
+6	poate	_	_	_	_	_	_	_	_
+7	solicita	_	_	_	_	_	_	_	_
+8	analize	_	_	_	_	_	_	_	_
+9	de	_	_	_	_	_	_	_	_
+10	sânge	_	_	_	_	_	_	_	_
+11	pe	_	_	_	_	_	_	_	_
+12	durata	_	_	_	_	_	_	_	_
+13	tratamentului	_	_	_	_	_	_	_	_
+14	,	_	_	_	_	_	_	_	_
+15	pentru	_	_	_	_	_	_	_	_
+16	a	_	_	_	_	_	_	_	_
+17	vă	_	_	_	_	_	_	_	_
+18	monitoriza	_	_	_	_	_	_	_	_
+19	rinichii	_	_	_	_	_	_	_	_
+20	.	_	_	_	_	_	_	_	_
+
+# sent_id = 26
+# text = • Discutați cu medicul dumneavoastră dacă aveți vârsta peste 65 ani.
+1	•	_	_	_	_	_	_	_	_
+2	Discutați	_	_	_	_	_	_	_	_
+3	cu	_	_	_	_	_	_	_	_
+4	medicul	_	_	_	_	_	_	_	_
+5	dumneavoastră	_	_	_	_	_	_	_	_
+6	dacă	_	_	_	_	_	_	_	_
+7	aveți	_	_	_	_	_	_	_	_
+8	vârsta	_	_	_	_	_	_	_	_
+9	peste	_	_	_	_	_	_	_	_
+10	65	_	_	_	_	_	_	_	_
+11	ani	_	_	_	_	_	_	_	_
+12	.	_	_	_	_	_	_	_	_
+
+# sent_id = 27
+# text = Emtriva nu a fost studiată la pacienții cu vârsta peste 65 ani.
+1	Emtriva	_	_	_	_	_	_	_	_
+2	nu	_	_	_	_	_	_	_	_
+3	a	_	_	_	_	_	_	_	_
+4	fost	_	_	_	_	_	_	_	_
+5	studiată	_	_	_	_	_	_	_	_
+6	la	_	_	_	_	_	_	_	_
+7	pacienții	_	_	_	_	_	_	_	_
+8	cu	_	_	_	_	_	_	_	_
+9	vârsta	_	_	_	_	_	_	_	_
+10	peste	_	_	_	_	_	_	_	_
+11	65	_	_	_	_	_	_	_	_
+12	ani	_	_	_	_	_	_	_	_
+13	.	_	_	_	_	_	_	_	_
+
+# sent_id = 28
+# text = Dacă aveți vârsta peste 65 ani și vi se prescrie Emtriva, medicul dumneavoastră vă va monitoriza cu atenție.
+1	Dacă	_	_	_	_	_	_	_	_
+2	aveți	_	_	_	_	_	_	_	_
+3	vârsta	_	_	_	_	_	_	_	_
+4	peste	_	_	_	_	_	_	_	_
+5	65	_	_	_	_	_	_	_	_
+6	ani	_	_	_	_	_	_	_	_
+7	și	_	_	_	_	_	_	_	_
+8	vi	_	_	_	_	_	_	_	_
+9	se	_	_	_	_	_	_	_	_
+10	prescrie	_	_	_	_	_	_	_	_
+11	Emtriva	_	_	_	_	_	_	_	_
+12	,	_	_	_	_	_	_	_	_
+13	medicul	_	_	_	_	_	_	_	_
+14	dumneavoastră	_	_	_	_	_	_	_	_
+15	vă	_	_	_	_	_	_	_	_
+16	va	_	_	_	_	_	_	_	_
+17	monitoriza	_	_	_	_	_	_	_	_
+18	cu	_	_	_	_	_	_	_	_
+19	atenție	_	_	_	_	_	_	_	_
+20	.	_	_	_	_	_	_	_	_
+
+# sent_id = 29
+# text = • Discutați cu medicul dumneavoastră dacă ați suferit de o boală de ficat în trecut, inclusiv hepatită.
+1	•	_	_	_	_	_	_	_	_
+2	Discutați	_	_	_	_	_	_	_	_
+3	cu	_	_	_	_	_	_	_	_
+4	medicul	_	_	_	_	_	_	_	_
+5	dumneavoastră	_	_	_	_	_	_	_	_
+6	dacă	_	_	_	_	_	_	_	_
+7	ați	_	_	_	_	_	_	_	_
+8	suferit	_	_	_	_	_	_	_	_
+9	de	_	_	_	_	_	_	_	_
+10	o	_	_	_	_	_	_	_	_
+11	boală	_	_	_	_	_	_	_	_
+12	de	_	_	_	_	_	_	_	_
+13	ficat	_	_	_	_	_	_	_	_
+14	în	_	_	_	_	_	_	_	_
+15	trecut	_	_	_	_	_	_	_	_
+16	,	_	_	_	_	_	_	_	_
+17	inclusiv	_	_	_	_	_	_	_	_
+18	hepatită	_	_	_	_	_	_	_	_
+19	.	_	_	_	_	_	_	_	_
+
+# sent_id = 30
+# text = Pacienții cu boli de ficat, inclusiv hepatită B sau C cronică, aflați în tratament cu medicamente antiretrovirale, prezintă un risc mai mare de complicații hepatice severe și care se pot finaliza cu deces.
+1	Pacienții	_	_	_	_	_	_	_	_
+2	cu	_	_	_	_	_	_	_	_
+3	boli	_	_	_	_	_	_	_	_
+4	de	_	_	_	_	_	_	_	_
+5	ficat	_	_	_	_	_	_	_	_
+6	,	_	_	_	_	_	_	_	_
+7	inclusiv	_	_	_	_	_	_	_	_
+8	hepatită	_	_	_	_	_	_	_	_
+9	B	_	_	_	_	_	_	_	_
+10	sau	_	_	_	_	_	_	_	_
+11	C	_	_	_	_	_	_	_	_
+12	cronică	_	_	_	_	_	_	_	_
+13	,	_	_	_	_	_	_	_	_
+14	aflați	_	_	_	_	_	_	_	_
+15	în	_	_	_	_	_	_	_	_
+16	tratament	_	_	_	_	_	_	_	_
+17	cu	_	_	_	_	_	_	_	_
+18	medicamente	_	_	_	_	_	_	_	_
+19	antiretrovirale	_	_	_	_	_	_	_	_
+20	,	_	_	_	_	_	_	_	_
+21	prezintă	_	_	_	_	_	_	_	_
+22	un	_	_	_	_	_	_	_	_
+23	risc	_	_	_	_	_	_	_	_
+24	mai	_	_	_	_	_	_	_	_
+25	mare	_	_	_	_	_	_	_	_
+26	de	_	_	_	_	_	_	_	_
+27	complicații	_	_	_	_	_	_	_	_
+28	hepatice	_	_	_	_	_	_	_	_
+29	severe	_	_	_	_	_	_	_	_
+30	și	_	_	_	_	_	_	_	_
+31	care	_	_	_	_	_	_	_	_
+32	se	_	_	_	_	_	_	_	_
+33	pot	_	_	_	_	_	_	_	_
+34	finaliza	_	_	_	_	_	_	_	_
+35	cu	_	_	_	_	_	_	_	_
+36	deces	_	_	_	_	_	_	_	_
+37	.	_	_	_	_	_	_	_	_
+
+# sent_id = 31
+# text = Ce conține Liprolog 100 unități/ml soluție injectabilă în flacon - Substanța activă este insulina lispro.
+1	Ce	_	_	_	_	_	_	_	_
+2	conține	_	_	_	_	_	_	_	_
+3	Liprolog	_	_	_	_	_	_	_	_
+4	100	_	_	_	_	_	_	_	_
+5	unități	_	_	_	_	_	_	_	_
+6	/	_	_	_	_	_	_	_	_
+7	ml	_	_	_	_	_	_	_	_
+8	soluție	_	_	_	_	_	_	_	_
+9	injectabilă	_	_	_	_	_	_	_	_
+10	în	_	_	_	_	_	_	_	_
+11	flacon	_	_	_	_	_	_	_	_
+12	-	_	_	_	_	_	_	_	_
+13	Substanța	_	_	_	_	_	_	_	_
+14	activă	_	_	_	_	_	_	_	_
+15	este	_	_	_	_	_	_	_	_
+16	insulina	_	_	_	_	_	_	_	_
+17	lispro	_	_	_	_	_	_	_	_
+18	.	_	_	_	_	_	_	_	_
+
+# sent_id = 32
+# text = Insulina lispro este produsă în laborator printr-un proces de ‘tehnologie ADN recombinant’.
+1	Insulina	_	_	_	_	_	_	_	_
+2	lispro	_	_	_	_	_	_	_	_
+3	este	_	_	_	_	_	_	_	_
+4	produsă	_	_	_	_	_	_	_	_
+5	în	_	_	_	_	_	_	_	_
+6	laborator	_	_	_	_	_	_	_	_
+7	printr	_	_	_	_	_	_	_	_
+8	-	_	_	_	_	_	_	_	_
+9	un	_	_	_	_	_	_	_	_
+10	proces	_	_	_	_	_	_	_	_
+11	de	_	_	_	_	_	_	_	_
+12	‘	_	_	_	_	_	_	_	_
+13	tehnologie	_	_	_	_	_	_	_	_
+14	ADN	_	_	_	_	_	_	_	_
+15	recombinant	_	_	_	_	_	_	_	_
+16	’	_	_	_	_	_	_	_	_
+17	.	_	_	_	_	_	_	_	_
+
+# sent_id = 33
+# text = Ea este o formă modificată a insulinei umane și, în acest fel, este diferită de alte insuline umane și animale.
+1	Ea	_	_	_	_	_	_	_	_
+2	este	_	_	_	_	_	_	_	_
+3	o	_	_	_	_	_	_	_	_
+4	formă	_	_	_	_	_	_	_	_
+5	modificată	_	_	_	_	_	_	_	_
+6	a	_	_	_	_	_	_	_	_
+7	insulinei	_	_	_	_	_	_	_	_
+8	umane	_	_	_	_	_	_	_	_
+9	și	_	_	_	_	_	_	_	_
+10	,	_	_	_	_	_	_	_	_
+11	în	_	_	_	_	_	_	_	_
+12	acest	_	_	_	_	_	_	_	_
+13	fel	_	_	_	_	_	_	_	_
+14	,	_	_	_	_	_	_	_	_
+15	este	_	_	_	_	_	_	_	_
+16	diferită	_	_	_	_	_	_	_	_
+17	de	_	_	_	_	_	_	_	_
+18	alte	_	_	_	_	_	_	_	_
+19	insuline	_	_	_	_	_	_	_	_
+20	umane	_	_	_	_	_	_	_	_
+21	și	_	_	_	_	_	_	_	_
+22	animale	_	_	_	_	_	_	_	_
+23	.	_	_	_	_	_	_	_	_
+
+# sent_id = 34
+# text = Insulina lispro este înrudită strâns cu insulina umană, care este un hormon natural produs de pancreas.
+1	Insulina	_	_	_	_	_	_	_	_
+2	lispro	_	_	_	_	_	_	_	_
+3	este	_	_	_	_	_	_	_	_
+4	înrudită	_	_	_	_	_	_	_	_
+5	strâns	_	_	_	_	_	_	_	_
+6	cu	_	_	_	_	_	_	_	_
+7	insulina	_	_	_	_	_	_	_	_
+8	umană	_	_	_	_	_	_	_	_
+9	,	_	_	_	_	_	_	_	_
+10	care	_	_	_	_	_	_	_	_
+11	este	_	_	_	_	_	_	_	_
+12	un	_	_	_	_	_	_	_	_
+13	hormon	_	_	_	_	_	_	_	_
+14	natural	_	_	_	_	_	_	_	_
+15	produs	_	_	_	_	_	_	_	_
+16	de	_	_	_	_	_	_	_	_
+17	pancreas	_	_	_	_	_	_	_	_
+18	.	_	_	_	_	_	_	_	_
+
+# sent_id = 35
+# text = - Celelalte componente sunt metacrezol, glicerol, fosfat disodic 7H2O, oxid de zinc și apă pentru preparate injectabile.
+1	-	_	_	_	_	_	_	_	_
+2	Celelalte	_	_	_	_	_	_	_	_
+3	componente	_	_	_	_	_	_	_	_
+4	sunt	_	_	_	_	_	_	_	_
+5	metacrezol	_	_	_	_	_	_	_	_
+6	,	_	_	_	_	_	_	_	_
+7	glicerol	_	_	_	_	_	_	_	_
+8	,	_	_	_	_	_	_	_	_
+9	fosfat	_	_	_	_	_	_	_	_
+10	disodic	_	_	_	_	_	_	_	_
+11	7H2O	_	_	_	_	_	_	_	_
+12	,	_	_	_	_	_	_	_	_
+13	oxid	_	_	_	_	_	_	_	_
+14	de	_	_	_	_	_	_	_	_
+15	zinc	_	_	_	_	_	_	_	_
+16	și	_	_	_	_	_	_	_	_
+17	apă	_	_	_	_	_	_	_	_
+18	pentru	_	_	_	_	_	_	_	_
+19	preparate	_	_	_	_	_	_	_	_
+20	injectabile	_	_	_	_	_	_	_	_
+21	.	_	_	_	_	_	_	_	_
+
+# sent_id = 36
+# text = Este posibil să se fi folosit hidroxid de sodiu sau acid clorhidric pentru ajustarea acidității.
+1	Este	_	_	_	_	_	_	_	_
+2	posibil	_	_	_	_	_	_	_	_
+3	să	_	_	_	_	_	_	_	_
+4	se	_	_	_	_	_	_	_	_
+5	fi	_	_	_	_	_	_	_	_
+6	folosit	_	_	_	_	_	_	_	_
+7	hidroxid	_	_	_	_	_	_	_	_
+8	de	_	_	_	_	_	_	_	_
+9	sodiu	_	_	_	_	_	_	_	_
+10	sau	_	_	_	_	_	_	_	_
+11	acid	_	_	_	_	_	_	_	_
+12	clorhidric	_	_	_	_	_	_	_	_
+13	pentru	_	_	_	_	_	_	_	_
+14	ajustarea	_	_	_	_	_	_	_	_
+15	acidității	_	_	_	_	_	_	_	_
+16	.	_	_	_	_	_	_	_	_
+
+# sent_id = 37
+# text = Cum arată Liprolog și conținutul ambalajului Liprolog 100 unități/ml, soluție injectabilă este o soluție apoasă, sterilă, limpede, incoloră și conține 100 unități de insulină lispro la fiecare mililitru (100 unități/ml) soluție injectabilă.
+1	Cum	_	_	_	_	_	_	_	_
+2	arată	_	_	_	_	_	_	_	_
+3	Liprolog	_	_	_	_	_	_	_	_
+4	și	_	_	_	_	_	_	_	_
+5	conținutul	_	_	_	_	_	_	_	_
+6	ambalajului	_	_	_	_	_	_	_	_
+7	Liprolog	_	_	_	_	_	_	_	_
+8	100	_	_	_	_	_	_	_	_
+9	unități	_	_	_	_	_	_	_	_
+10	/	_	_	_	_	_	_	_	_
+11	ml	_	_	_	_	_	_	_	_
+12	,	_	_	_	_	_	_	_	_
+13	soluție	_	_	_	_	_	_	_	_
+14	injectabilă	_	_	_	_	_	_	_	_
+15	este	_	_	_	_	_	_	_	_
+16	o	_	_	_	_	_	_	_	_
+17	soluție	_	_	_	_	_	_	_	_
+18	apoasă	_	_	_	_	_	_	_	_
+19	,	_	_	_	_	_	_	_	_
+20	sterilă	_	_	_	_	_	_	_	_
+21	,	_	_	_	_	_	_	_	_
+22	limpede	_	_	_	_	_	_	_	_
+23	,	_	_	_	_	_	_	_	_
+24	incoloră	_	_	_	_	_	_	_	_
+25	și	_	_	_	_	_	_	_	_
+26	conține	_	_	_	_	_	_	_	_
+27	100	_	_	_	_	_	_	_	_
+28	unități	_	_	_	_	_	_	_	_
+29	de	_	_	_	_	_	_	_	_
+30	insulină	_	_	_	_	_	_	_	_
+31	lispro	_	_	_	_	_	_	_	_
+32	la	_	_	_	_	_	_	_	_
+33	fiecare	_	_	_	_	_	_	_	_
+34	mililitru	_	_	_	_	_	_	_	_
+35	(	_	_	_	_	_	_	_	_
+36	100	_	_	_	_	_	_	_	_
+37	unități	_	_	_	_	_	_	_	_
+38	/	_	_	_	_	_	_	_	_
+39	ml	_	_	_	_	_	_	_	_
+40	)	_	_	_	_	_	_	_	_
+41	soluție	_	_	_	_	_	_	_	_
+42	injectabilă	_	_	_	_	_	_	_	_
+43	.	_	_	_	_	_	_	_	_
+
+# sent_id = 38
+# text = Liprolog 100 unități/ml, soluție injectabilă în flacon se livrează în ambalaje de câte 1 flacon, 2 flacoane sau în ambalaj multiplu de 5 x 1 flacon.
+1	Liprolog	_	_	_	_	_	_	_	_
+2	100	_	_	_	_	_	_	_	_
+3	unități	_	_	_	_	_	_	_	_
+4	/	_	_	_	_	_	_	_	_
+5	ml	_	_	_	_	_	_	_	_
+6	,	_	_	_	_	_	_	_	_
+7	soluție	_	_	_	_	_	_	_	_
+8	injectabilă	_	_	_	_	_	_	_	_
+9	în	_	_	_	_	_	_	_	_
+10	flacon	_	_	_	_	_	_	_	_
+11	se	_	_	_	_	_	_	_	_
+12	livrează	_	_	_	_	_	_	_	_
+13	în	_	_	_	_	_	_	_	_
+14	ambalaje	_	_	_	_	_	_	_	_
+15	de	_	_	_	_	_	_	_	_
+16	câte	_	_	_	_	_	_	_	_
+17	1	_	_	_	_	_	_	_	_
+18	flacon	_	_	_	_	_	_	_	_
+19	,	_	_	_	_	_	_	_	_
+20	2	_	_	_	_	_	_	_	_
+21	flacoane	_	_	_	_	_	_	_	_
+22	sau	_	_	_	_	_	_	_	_
+23	în	_	_	_	_	_	_	_	_
+24	ambalaj	_	_	_	_	_	_	_	_
+25	multiplu	_	_	_	_	_	_	_	_
+26	de	_	_	_	_	_	_	_	_
+27	5	_	_	_	_	_	_	_	_
+28	x	_	_	_	_	_	_	_	_
+29	1	_	_	_	_	_	_	_	_
+30	flacon	_	_	_	_	_	_	_	_
+31	.	_	_	_	_	_	_	_	_
+
+# sent_id = 39
+# text = Este posibil ca nu toate mărimile de ambalaj să fie comercializate.
+1	Este	_	_	_	_	_	_	_	_
+2	posibil	_	_	_	_	_	_	_	_
+3	ca	_	_	_	_	_	_	_	_
+4	nu	_	_	_	_	_	_	_	_
+5	toate	_	_	_	_	_	_	_	_
+6	mărimile	_	_	_	_	_	_	_	_
+7	de	_	_	_	_	_	_	_	_
+8	ambalaj	_	_	_	_	_	_	_	_
+9	să	_	_	_	_	_	_	_	_
+10	fie	_	_	_	_	_	_	_	_
+11	comercializate	_	_	_	_	_	_	_	_
+12	.	_	_	_	_	_	_	_	_
+
+# sent_id = 40
+# text = Deținătorul autorizației de punere pe piață și producătorul Liprolog 100 unități/ml, soluție injectabilă în flacon este produs de: • Lilly S.A., Avda.
+1	Deținătorul	_	_	_	_	_	_	_	_
+2	autorizației	_	_	_	_	_	_	_	_
+3	de	_	_	_	_	_	_	_	_
+4	punere	_	_	_	_	_	_	_	_
+5	pe	_	_	_	_	_	_	_	_
+6	piață	_	_	_	_	_	_	_	_
+7	și	_	_	_	_	_	_	_	_
+8	producătorul	_	_	_	_	_	_	_	_
+9	Liprolog	_	_	_	_	_	_	_	_
+10	100	_	_	_	_	_	_	_	_
+11	unități	_	_	_	_	_	_	_	_
+12	/	_	_	_	_	_	_	_	_
+13	ml	_	_	_	_	_	_	_	_
+14	,	_	_	_	_	_	_	_	_
+15	soluție	_	_	_	_	_	_	_	_
+16	injectabilă	_	_	_	_	_	_	_	_
+17	în	_	_	_	_	_	_	_	_
+18	flacon	_	_	_	_	_	_	_	_
+19	este	_	_	_	_	_	_	_	_
+20	produs	_	_	_	_	_	_	_	_
+21	de	_	_	_	_	_	_	_	_
+22	:	_	_	_	_	_	_	_	_
+23	•	_	_	_	_	_	_	_	_
+24	Lilly	_	_	_	_	_	_	_	_
+25	S	_	_	_	_	_	_	_	_
+26	.	_	_	_	_	_	_	_	_
+27	A	_	_	_	_	_	_	_	_
+28	.	_	_	_	_	_	_	_	_
+29	,	_	_	_	_	_	_	_	_
+30	Avda	_	_	_	_	_	_	_	_
+31	.	_	_	_	_	_	_	_	_
+
+# sent_id = 41
+# text = Cenegermin este un tip de factor de creștere a celulelor nervoase (o proteină umană) prezent în mod natural pe suprafața ochiului.
+1	Cenegermin	_	_	_	_	_	_	_	_
+2	este	_	_	_	_	_	_	_	_
+3	un	_	_	_	_	_	_	_	_
+4	tip	_	_	_	_	_	_	_	_
+5	de	_	_	_	_	_	_	_	_
+6	factor	_	_	_	_	_	_	_	_
+7	de	_	_	_	_	_	_	_	_
+8	creștere	_	_	_	_	_	_	_	_
+9	a	_	_	_	_	_	_	_	_
+10	celulelor	_	_	_	_	_	_	_	_
+11	nervoase	_	_	_	_	_	_	_	_
+12	(	_	_	_	_	_	_	_	_
+13	o	_	_	_	_	_	_	_	_
+14	proteină	_	_	_	_	_	_	_	_
+15	umană	_	_	_	_	_	_	_	_
+16	)	_	_	_	_	_	_	_	_
+17	prezent	_	_	_	_	_	_	_	_
+18	în	_	_	_	_	_	_	_	_
+19	mod	_	_	_	_	_	_	_	_
+20	natural	_	_	_	_	_	_	_	_
+21	pe	_	_	_	_	_	_	_	_
+22	suprafața	_	_	_	_	_	_	_	_
+23	ochiului	_	_	_	_	_	_	_	_
+24	.	_	_	_	_	_	_	_	_
+
+# sent_id = 42
+# text = OXERVATE este utilizat pentru tratamentul adulților cu „cheratită neurotrofică” moderată sau severă.
+1	OXERVATE	_	_	_	_	_	_	_	_
+2	este	_	_	_	_	_	_	_	_
+3	utilizat	_	_	_	_	_	_	_	_
+4	pentru	_	_	_	_	_	_	_	_
+5	tratamentul	_	_	_	_	_	_	_	_
+6	adulților	_	_	_	_	_	_	_	_
+7	cu	_	_	_	_	_	_	_	_
+8	„	_	_	_	_	_	_	_	_
+9	cheratită	_	_	_	_	_	_	_	_
+10	neurotrofică	_	_	_	_	_	_	_	_
+11	”	_	_	_	_	_	_	_	_
+12	moderată	_	_	_	_	_	_	_	_
+13	sau	_	_	_	_	_	_	_	_
+14	severă	_	_	_	_	_	_	_	_
+15	.	_	_	_	_	_	_	_	_
+
+# sent_id = 43
+# text = Aceasta este o tulburare care afectează corneea (stratul transparent din partea anterioară a ochiului), provocând defecte pe suprafața externă a corneei care nu se vindecă în mod natural sau ulcere corneene.
+1	Aceasta	_	_	_	_	_	_	_	_
+2	este	_	_	_	_	_	_	_	_
+3	o	_	_	_	_	_	_	_	_
+4	tulburare	_	_	_	_	_	_	_	_
+5	care	_	_	_	_	_	_	_	_
+6	afectează	_	_	_	_	_	_	_	_
+7	corneea	_	_	_	_	_	_	_	_
+8	(	_	_	_	_	_	_	_	_
+9	stratul	_	_	_	_	_	_	_	_
+10	transparent	_	_	_	_	_	_	_	_
+11	din	_	_	_	_	_	_	_	_
+12	partea	_	_	_	_	_	_	_	_
+13	anterioară	_	_	_	_	_	_	_	_
+14	a	_	_	_	_	_	_	_	_
+15	ochiului	_	_	_	_	_	_	_	_
+16	)	_	_	_	_	_	_	_	_
+17	,	_	_	_	_	_	_	_	_
+18	provocând	_	_	_	_	_	_	_	_
+19	defecte	_	_	_	_	_	_	_	_
+20	pe	_	_	_	_	_	_	_	_
+21	suprafața	_	_	_	_	_	_	_	_
+22	externă	_	_	_	_	_	_	_	_
+23	a	_	_	_	_	_	_	_	_
+24	corneei	_	_	_	_	_	_	_	_
+25	care	_	_	_	_	_	_	_	_
+26	nu	_	_	_	_	_	_	_	_
+27	se	_	_	_	_	_	_	_	_
+28	vindecă	_	_	_	_	_	_	_	_
+29	în	_	_	_	_	_	_	_	_
+30	mod	_	_	_	_	_	_	_	_
+31	natural	_	_	_	_	_	_	_	_
+32	sau	_	_	_	_	_	_	_	_
+33	ulcere	_	_	_	_	_	_	_	_
+34	corneene	_	_	_	_	_	_	_	_
+35	.	_	_	_	_	_	_	_	_
+
+# sent_id = 44
+# text = OXERVATE este administrat pentru a facilita vindecarea corneei.
+1	OXERVATE	_	_	_	_	_	_	_	_
+2	este	_	_	_	_	_	_	_	_
+3	administrat	_	_	_	_	_	_	_	_
+4	pentru	_	_	_	_	_	_	_	_
+5	a	_	_	_	_	_	_	_	_
+6	facilita	_	_	_	_	_	_	_	_
+7	vindecarea	_	_	_	_	_	_	_	_
+8	corneei	_	_	_	_	_	_	_	_
+9	.	_	_	_	_	_	_	_	_
+
+# sent_id = 45
+# text = Nu lăsați acest medicament la vederea și îndemâna copiilor.
+1	Nu	_	_	_	_	_	_	_	_
+2	lăsați	_	_	_	_	_	_	_	_
+3	acest	_	_	_	_	_	_	_	_
+4	medicament	_	_	_	_	_	_	_	_
+5	la	_	_	_	_	_	_	_	_
+6	vederea	_	_	_	_	_	_	_	_
+7	și	_	_	_	_	_	_	_	_
+8	îndemâna	_	_	_	_	_	_	_	_
+9	copiilor	_	_	_	_	_	_	_	_
+10	.	_	_	_	_	_	_	_	_
+
+# sent_id = 46
+# text = Nu utilizați acest medicament după data de expirare înscrisă pe cutie și blister după "EXP".
+1	Nu	_	_	_	_	_	_	_	_
+2	utilizați	_	_	_	_	_	_	_	_
+3	acest	_	_	_	_	_	_	_	_
+4	medicament	_	_	_	_	_	_	_	_
+5	după	_	_	_	_	_	_	_	_
+6	data	_	_	_	_	_	_	_	_
+7	de	_	_	_	_	_	_	_	_
+8	expirare	_	_	_	_	_	_	_	_
+9	înscrisă	_	_	_	_	_	_	_	_
+10	pe	_	_	_	_	_	_	_	_
+11	cutie	_	_	_	_	_	_	_	_
+12	și	_	_	_	_	_	_	_	_
+13	blister	_	_	_	_	_	_	_	_
+14	după	_	_	_	_	_	_	_	_
+15	"	_	_	_	_	_	_	_	_
+16	EXP	_	_	_	_	_	_	_	_
+17	"	_	_	_	_	_	_	_	_
+18	.	_	_	_	_	_	_	_	_
+
+# sent_id = 47
+# text = Data de expirare se referă la ultima zi a lunii respective.
+1	Data	_	_	_	_	_	_	_	_
+2	de	_	_	_	_	_	_	_	_
+3	expirare	_	_	_	_	_	_	_	_
+4	se	_	_	_	_	_	_	_	_
+5	referă	_	_	_	_	_	_	_	_
+6	la	_	_	_	_	_	_	_	_
+7	ultima	_	_	_	_	_	_	_	_
+8	zi	_	_	_	_	_	_	_	_
+9	a	_	_	_	_	_	_	_	_
+10	lunii	_	_	_	_	_	_	_	_
+11	respective	_	_	_	_	_	_	_	_
+12	.	_	_	_	_	_	_	_	_
+
+# sent_id = 48
+# text = Acest medicament nu necesită condiții speciale de păstrare.
+1	Acest	_	_	_	_	_	_	_	_
+2	medicament	_	_	_	_	_	_	_	_
+3	nu	_	_	_	_	_	_	_	_
+4	necesită	_	_	_	_	_	_	_	_
+5	condiții	_	_	_	_	_	_	_	_
+6	speciale	_	_	_	_	_	_	_	_
+7	de	_	_	_	_	_	_	_	_
+8	păstrare	_	_	_	_	_	_	_	_
+9	.	_	_	_	_	_	_	_	_
+
+# sent_id = 49
+# text = Nu aruncați niciun medicament pe calea apei sau a reziduurilor menajere.
+1	Nu	_	_	_	_	_	_	_	_
+2	aruncați	_	_	_	_	_	_	_	_
+3	niciun	_	_	_	_	_	_	_	_
+4	medicament	_	_	_	_	_	_	_	_
+5	pe	_	_	_	_	_	_	_	_
+6	calea	_	_	_	_	_	_	_	_
+7	apei	_	_	_	_	_	_	_	_
+8	sau	_	_	_	_	_	_	_	_
+9	a	_	_	_	_	_	_	_	_
+10	reziduurilor	_	_	_	_	_	_	_	_
+11	menajere	_	_	_	_	_	_	_	_
+12	.	_	_	_	_	_	_	_	_
+
+# sent_id = 50
+# text = Întrebați farmacistul cum să aruncați medicamentele pe care nu le mai folosiți.
+1	Întrebați	_	_	_	_	_	_	_	_
+2	farmacistul	_	_	_	_	_	_	_	_
+3	cum	_	_	_	_	_	_	_	_
+4	să	_	_	_	_	_	_	_	_
+5	aruncați	_	_	_	_	_	_	_	_
+6	medicamentele	_	_	_	_	_	_	_	_
+7	pe	_	_	_	_	_	_	_	_
+8	care	_	_	_	_	_	_	_	_
+9	nu	_	_	_	_	_	_	_	_
+10	le	_	_	_	_	_	_	_	_
+11	mai	_	_	_	_	_	_	_	_
+12	folosiți	_	_	_	_	_	_	_	_
+13	.	_	_	_	_	_	_	_	_
+
+# sent_id = 51
+# text = Nu lăsați acest medicament la vederea și îndemâna copiilor.
+1	Nu	_	_	_	_	_	_	_	_
+2	lăsați	_	_	_	_	_	_	_	_
+3	acest	_	_	_	_	_	_	_	_
+4	medicament	_	_	_	_	_	_	_	_
+5	la	_	_	_	_	_	_	_	_
+6	vederea	_	_	_	_	_	_	_	_
+7	și	_	_	_	_	_	_	_	_
+8	îndemâna	_	_	_	_	_	_	_	_
+9	copiilor	_	_	_	_	_	_	_	_
+10	.	_	_	_	_	_	_	_	_
+
+# sent_id = 52
+# text = Nu utilizați acest medicament după data de expirare înscrisă pe folia blisterului și pe cutie după „EXP”.
+1	Nu	_	_	_	_	_	_	_	_
+2	utilizați	_	_	_	_	_	_	_	_
+3	acest	_	_	_	_	_	_	_	_
+4	medicament	_	_	_	_	_	_	_	_
+5	după	_	_	_	_	_	_	_	_
+6	data	_	_	_	_	_	_	_	_
+7	de	_	_	_	_	_	_	_	_
+8	expirare	_	_	_	_	_	_	_	_
+9	înscrisă	_	_	_	_	_	_	_	_
+10	pe	_	_	_	_	_	_	_	_
+11	folia	_	_	_	_	_	_	_	_
+12	blisterului	_	_	_	_	_	_	_	_
+13	și	_	_	_	_	_	_	_	_
+14	pe	_	_	_	_	_	_	_	_
+15	cutie	_	_	_	_	_	_	_	_
+16	după	_	_	_	_	_	_	_	_
+17	„	_	_	_	_	_	_	_	_
+18	EXP	_	_	_	_	_	_	_	_
+19	”	_	_	_	_	_	_	_	_
+20	.	_	_	_	_	_	_	_	_
+
+# sent_id = 53
+# text = Data de expirare se referă la ultima zi a lunii respective.
+1	Data	_	_	_	_	_	_	_	_
+2	de	_	_	_	_	_	_	_	_
+3	expirare	_	_	_	_	_	_	_	_
+4	se	_	_	_	_	_	_	_	_
+5	referă	_	_	_	_	_	_	_	_
+6	la	_	_	_	_	_	_	_	_
+7	ultima	_	_	_	_	_	_	_	_
+8	zi	_	_	_	_	_	_	_	_
+9	a	_	_	_	_	_	_	_	_
+10	lunii	_	_	_	_	_	_	_	_
+11	respective	_	_	_	_	_	_	_	_
+12	.	_	_	_	_	_	_	_	_
+
+# sent_id = 54
+# text = Acest medicament nu necesită condiții speciale de păstrare.
+1	Acest	_	_	_	_	_	_	_	_
+2	medicament	_	_	_	_	_	_	_	_
+3	nu	_	_	_	_	_	_	_	_
+4	necesită	_	_	_	_	_	_	_	_
+5	condiții	_	_	_	_	_	_	_	_
+6	speciale	_	_	_	_	_	_	_	_
+7	de	_	_	_	_	_	_	_	_
+8	păstrare	_	_	_	_	_	_	_	_
+9	.	_	_	_	_	_	_	_	_
+
+# sent_id = 55
+# text = ellaOne este un contraceptiv destinat prevenirii sarcinii după un act sexual neprotejat sau dacă metoda dumneavoastră de contracepție a eșuat.
+1	ellaOne	_	_	_	_	_	_	_	_
+2	este	_	_	_	_	_	_	_	_
+3	un	_	_	_	_	_	_	_	_
+4	contraceptiv	_	_	_	_	_	_	_	_
+5	destinat	_	_	_	_	_	_	_	_
+6	prevenirii	_	_	_	_	_	_	_	_
+7	sarcinii	_	_	_	_	_	_	_	_
+8	după	_	_	_	_	_	_	_	_
+9	un	_	_	_	_	_	_	_	_
+10	act	_	_	_	_	_	_	_	_
+11	sexual	_	_	_	_	_	_	_	_
+12	neprotejat	_	_	_	_	_	_	_	_
+13	sau	_	_	_	_	_	_	_	_
+14	dacă	_	_	_	_	_	_	_	_
+15	metoda	_	_	_	_	_	_	_	_
+16	dumneavoastră	_	_	_	_	_	_	_	_
+17	de	_	_	_	_	_	_	_	_
+18	contracepție	_	_	_	_	_	_	_	_
+19	a	_	_	_	_	_	_	_	_
+20	eșuat	_	_	_	_	_	_	_	_
+21	.	_	_	_	_	_	_	_	_
+
+# sent_id = 56
+# text = De exemplu: dacă ați avut raporturi sexuale fără protecție; dacă prezervativul dumneavoastră sau al partenerului dumneavoastră s-a rupt, a alunecat, s-a desprins sau dacă ați uitat să folosiți prezervativ; dacă nu v-ați luat comprimatul contraceptiv conform recomandărilor.
+1	De	_	_	_	_	_	_	_	_
+2	exemplu	_	_	_	_	_	_	_	_
+3	:	_	_	_	_	_	_	_	_
+4	dacă	_	_	_	_	_	_	_	_
+5	ați	_	_	_	_	_	_	_	_
+6	avut	_	_	_	_	_	_	_	_
+7	raporturi	_	_	_	_	_	_	_	_
+8	sexuale	_	_	_	_	_	_	_	_
+9	fără	_	_	_	_	_	_	_	_
+10	protecție	_	_	_	_	_	_	_	_
+11	;	_	_	_	_	_	_	_	_
+12	dacă	_	_	_	_	_	_	_	_
+13	prezervativul	_	_	_	_	_	_	_	_
+14	dumneavoastră	_	_	_	_	_	_	_	_
+15	sau	_	_	_	_	_	_	_	_
+16	al	_	_	_	_	_	_	_	_
+17	partenerului	_	_	_	_	_	_	_	_
+18	dumneavoastră	_	_	_	_	_	_	_	_
+19	s	_	_	_	_	_	_	_	_
+20	-	_	_	_	_	_	_	_	_
+21	a	_	_	_	_	_	_	_	_
+22	rupt	_	_	_	_	_	_	_	_
+23	,	_	_	_	_	_	_	_	_
+24	a	_	_	_	_	_	_	_	_
+25	alunecat	_	_	_	_	_	_	_	_
+26	,	_	_	_	_	_	_	_	_
+27	s	_	_	_	_	_	_	_	_
+28	-	_	_	_	_	_	_	_	_
+29	a	_	_	_	_	_	_	_	_
+30	desprins	_	_	_	_	_	_	_	_
+31	sau	_	_	_	_	_	_	_	_
+32	dacă	_	_	_	_	_	_	_	_
+33	ați	_	_	_	_	_	_	_	_
+34	uitat	_	_	_	_	_	_	_	_
+35	să	_	_	_	_	_	_	_	_
+36	folosiți	_	_	_	_	_	_	_	_
+37	prezervativ	_	_	_	_	_	_	_	_
+38	;	_	_	_	_	_	_	_	_
+39	dacă	_	_	_	_	_	_	_	_
+40	nu	_	_	_	_	_	_	_	_
+41	v	_	_	_	_	_	_	_	_
+42	-	_	_	_	_	_	_	_	_
+43	ați	_	_	_	_	_	_	_	_
+44	luat	_	_	_	_	_	_	_	_
+45	comprimatul	_	_	_	_	_	_	_	_
+46	contraceptiv	_	_	_	_	_	_	_	_
+47	conform	_	_	_	_	_	_	_	_
+48	recomandărilor	_	_	_	_	_	_	_	_
+49	.	_	_	_	_	_	_	_	_
+
+# sent_id = 57
+# text = Trebuie să luați comprimatul cât mai curând după actul sexual și în decurs de maxim 5 zile (120 de ore), deoarece acesta este mai eficace dacă îl luați cât mai curând posibil după contactul sexual neprotejat.
+1	Trebuie	_	_	_	_	_	_	_	_
+2	să	_	_	_	_	_	_	_	_
+3	luați	_	_	_	_	_	_	_	_
+4	comprimatul	_	_	_	_	_	_	_	_
+5	cât	_	_	_	_	_	_	_	_
+6	mai	_	_	_	_	_	_	_	_
+7	curând	_	_	_	_	_	_	_	_
+8	după	_	_	_	_	_	_	_	_
+9	actul	_	_	_	_	_	_	_	_
+10	sexual	_	_	_	_	_	_	_	_
+11	și	_	_	_	_	_	_	_	_
+12	în	_	_	_	_	_	_	_	_
+13	decurs	_	_	_	_	_	_	_	_
+14	de	_	_	_	_	_	_	_	_
+15	maxim	_	_	_	_	_	_	_	_
+16	5	_	_	_	_	_	_	_	_
+17	zile	_	_	_	_	_	_	_	_
+18	(	_	_	_	_	_	_	_	_
+19	120	_	_	_	_	_	_	_	_
+20	de	_	_	_	_	_	_	_	_
+21	ore	_	_	_	_	_	_	_	_
+22	)	_	_	_	_	_	_	_	_
+23	,	_	_	_	_	_	_	_	_
+24	deoarece	_	_	_	_	_	_	_	_
+25	acesta	_	_	_	_	_	_	_	_
+26	este	_	_	_	_	_	_	_	_
+27	mai	_	_	_	_	_	_	_	_
+28	eficace	_	_	_	_	_	_	_	_
+29	dacă	_	_	_	_	_	_	_	_
+30	îl	_	_	_	_	_	_	_	_
+31	luați	_	_	_	_	_	_	_	_
+32	cât	_	_	_	_	_	_	_	_
+33	mai	_	_	_	_	_	_	_	_
+34	curând	_	_	_	_	_	_	_	_
+35	posibil	_	_	_	_	_	_	_	_
+36	după	_	_	_	_	_	_	_	_
+37	contactul	_	_	_	_	_	_	_	_
+38	sexual	_	_	_	_	_	_	_	_
+39	neprotejat	_	_	_	_	_	_	_	_
+40	.	_	_	_	_	_	_	_	_
+
+# sent_id = 58
+# text = Acest medicament este adecvat pentru orice femeie aflată la vârsta fertilă, inclusiv adolescente.
+1	Acest	_	_	_	_	_	_	_	_
+2	medicament	_	_	_	_	_	_	_	_
+3	este	_	_	_	_	_	_	_	_
+4	adecvat	_	_	_	_	_	_	_	_
+5	pentru	_	_	_	_	_	_	_	_
+6	orice	_	_	_	_	_	_	_	_
+7	femeie	_	_	_	_	_	_	_	_
+8	aflată	_	_	_	_	_	_	_	_
+9	la	_	_	_	_	_	_	_	_
+10	vârsta	_	_	_	_	_	_	_	_
+11	fertilă	_	_	_	_	_	_	_	_
+12	,	_	_	_	_	_	_	_	_
+13	inclusiv	_	_	_	_	_	_	_	_
+14	adolescente	_	_	_	_	_	_	_	_
+15	.	_	_	_	_	_	_	_	_
+
+# sent_id = 59
+# text = Puteți lua comprimatul în orice moment al ciclului menstrual.
+1	Puteți	_	_	_	_	_	_	_	_
+2	lua	_	_	_	_	_	_	_	_
+3	comprimatul	_	_	_	_	_	_	_	_
+4	în	_	_	_	_	_	_	_	_
+5	orice	_	_	_	_	_	_	_	_
+6	moment	_	_	_	_	_	_	_	_
+7	al	_	_	_	_	_	_	_	_
+8	ciclului	_	_	_	_	_	_	_	_
+9	menstrual	_	_	_	_	_	_	_	_
+10	.	_	_	_	_	_	_	_	_
+
+# sent_id = 60
+# text = ellaOne nu are efect dacă sunteți deja gravidă Dacă menstruația dumneavoastră a întârziat, există posibilitatea să fi rămas gravidă.
+1	ellaOne	_	_	_	_	_	_	_	_
+2	nu	_	_	_	_	_	_	_	_
+3	are	_	_	_	_	_	_	_	_
+4	efect	_	_	_	_	_	_	_	_
+5	dacă	_	_	_	_	_	_	_	_
+6	sunteți	_	_	_	_	_	_	_	_
+7	deja	_	_	_	_	_	_	_	_
+8	gravidă	_	_	_	_	_	_	_	_
+9	Dacă	_	_	_	_	_	_	_	_
+10	menstruația	_	_	_	_	_	_	_	_
+11	dumneavoastră	_	_	_	_	_	_	_	_
+12	a	_	_	_	_	_	_	_	_
+13	întârziat	_	_	_	_	_	_	_	_
+14	,	_	_	_	_	_	_	_	_
+15	există	_	_	_	_	_	_	_	_
+16	posibilitatea	_	_	_	_	_	_	_	_
+17	să	_	_	_	_	_	_	_	_
+18	fi	_	_	_	_	_	_	_	_
+19	rămas	_	_	_	_	_	_	_	_
+20	gravidă	_	_	_	_	_	_	_	_
+21	.	_	_	_	_	_	_	_	_
